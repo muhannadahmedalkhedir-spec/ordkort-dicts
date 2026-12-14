@@ -1,22 +1,35 @@
 {
   "sv": [
     {
-      "id": "nursing",
-      "icon": "🩺",
-      "ar": "التمريض والرعاية الصحية",
-      "en": "Nursing & Healthcare",
-      "sw": "Omvårdnad & Sjuksköterska",
-      "packs": [
+      "id": "sfi-b",
+      "icon": "🎓",
+      "ar": "مقرر SFI B (المرحلة ب)",
+      "en": "Course SFI B",
+      "sw": "Kurs SFI B",
+      "books": [
         {
-          "id": "nursing-wounds",
-          "level": "B2",
-          "ar": "التمريض: العناية بالجروح والعمليات",
-          "en": "Nursing: Wound Care & Surgery",
-          "sw": "Omvårdnad: Sårvård & Kirurgi",
-          "count": 25,
-          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/nursing-wounds.json"
+          "id": "sprakvagen-b",
+          "icon": "📘",
+          "ar": "كتاب Språkvägen SFI B",
+          "en": "Book: Språkvägen SFI B",
+          "sw": "Bok: Språkvägen SFI B",
+          "topics": [
+            {
+              "id": "sv-b-stressig-dag",
+              "sw": "En stressig dag",
+              "count": 47,
+              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/courses/sv-b-stressig-dag.json"
+            },
+            {
+              "id": "sv-b-basta-vanner",
+              "sw": "Bästa vänner",
+              "count": 17,
+              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/courses/sv-b-basta-vanner.json"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "en": []
 }
