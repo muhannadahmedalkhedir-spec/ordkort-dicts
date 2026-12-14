@@ -4,127 +4,119 @@
       "id": "sfi-kurs-b",
       "ar": "كروت كلمات SFI B",
       "en": "SFI B Word Cards",
-      "sw": "Ordkort SFI B",
-      "books": [
+      "sw": "كروت كلمات SFI B",
+      "topics": [
         {
-          "id": "sfi-b-themes",
-          "ar": "كروت كلمات SFI B",
-          "en": "SFI B Word Cards",
-          "sw": "Ordkort SFI B",
-          "topics": [
-            {
-              "id": "sfi-b-family",
-              "ar": "Familj & släkt — العائلة والأقارب",
-              "en": "Family & Relatives",
-              "sw": "Familj och släkt",
-              "count": 36,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/family.json"
-            },
-            {
-              "id": "sfi-b-body-health",
-              "ar": "Kropp & hälsa — الجسم والصحة",
-              "en": "Body & Health",
-              "sw": "Kroppen och hälsa",
-              "count": 62,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/body-health.json"
-            },
-            {
-              "id": "sfi-b-clothes-colors",
-              "ar": "Kläder & färger — الملابس والألوان",
-              "en": "Clothes & Colors",
-              "sw": "Kläder och färger",
-              "count": 35,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/clothes-colors.json"
-            },
-            {
-              "id": "sfi-b-housing",
-              "ar": "Boende & hem — السكن والمنزل",
-              "en": "Housing & Home",
-              "sw": "Boende och hem",
-              "count": 32,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/housing.json"
-            },
-            {
-              "id": "sfi-b-school-studies",
-              "ar": "Skola & studier — الدراسة والمدرسة",
-              "en": "School & Studies",
-              "sw": "Skola och studier",
-              "count": 37,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/school-studies.json"
-            },
-            {
-              "id": "sfi-b-work-economy",
-              "ar": "Arbete & ekonomi — العمل والاقتصاد",
-              "en": "Work & Economy",
-              "sw": "Arbete och ekonomi",
-              "count": 28,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/work-economy.json"
-            },
-            {
-              "id": "sfi-b-food-fika",
-              "ar": "Mat & fika — الطعام والمقهى",
-              "en": "Food & Fika",
-              "sw": "Mat och fika",
-              "count": 22,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/food-fika.json"
-            },
-            {
-              "id": "sfi-b-transport-places",
-              "ar": "Trafik & resor — المواصلات والسفر",
-              "en": "Transport & Travel",
-              "sw": "Trafik och resor",
-              "count": 34,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/transport-places.json"
-            },
-            {
-              "id": "sfi-b-nature-weather",
-              "ar": "Natur & miljö — الطبيعة والبيئة",
-              "en": "Nature & Environment",
-              "sw": "Natur och miljö",
-              "count": 55,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/nature-weather.json"
-            },
-            {
-              "id": "sfi-b-time-routine",
-              "ar": "Tid & vardag — الوقت والروتين",
-              "en": "Time & Routine",
-              "sw": "Tid och vardag",
-              "count": 31,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/time-routine.json"
-            },
-            {
-              "id": "sfi-b-feelings-adjectives",
-              "ar": "Känslor & ord — المشاعر والصفات",
-              "en": "Feelings & Adjectives",
-              "sw": "Känslor och egenskaper",
-              "count": 30,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/feelings-adjectives.json"
-            },
-            {
-              "id": "sfi-b-daily-actions",
-              "ar": "Vardagsverb — أفعال يومية",
-              "en": "Everyday Actions",
-              "sw": "Vardagsverb",
-              "count": 33,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/daily-actions.json"
-            },
-            {
-              "id": "sfi-b-communication",
-              "ar": "Samtal & kontakt — التواصل",
-              "en": "Communication",
-              "sw": "Samtal och kontakt",
-              "count": 34,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/communication.json"
-            },
-            {
-              "id": "sfi-b-essential-words",
-              "ar": "Viktiga ord — كلمات أساسية",
-              "en": "Essential Words",
-              "sw": "Viktiga ord",
-              "count": 49,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/essential-words.json"
-            }
-          ]
+          "id": "sfi-b-family",
+          "ar": "Familj & släkt — العائلة والأقارب",
+          "en": "Family & Relatives",
+          "sw": "Familj & släkt — العائلة والأقارب",
+          "count": 36,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/family.json"
+        },
+        {
+          "id": "sfi-b-body-health",
+          "ar": "Kropp & hälsa — الجسم والصحة",
+          "en": "Body & Health",
+          "sw": "Kropp & hälsa — الجسم والصحة",
+          "count": 62,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/body-health.json"
+        },
+        {
+          "id": "sfi-b-clothes-colors",
+          "ar": "Kläder & färger — الملابس والألوان",
+          "en": "Clothes & Colors",
+          "sw": "Kläder & färger — الملابس والألوان",
+          "count": 35,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/clothes-colors.json"
+        },
+        {
+          "id": "sfi-b-housing",
+          "ar": "Boende & hem — السكن والمنزل",
+          "en": "Housing & Home",
+          "sw": "Boende & hem — السكن والمنزل",
+          "count": 32,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/housing.json"
+        },
+        {
+          "id": "sfi-b-school-studies",
+          "ar": "Skola & studier — الدراسة والمدرسة",
+          "en": "School & Studies",
+          "sw": "Skola & studier — الدراسة والمدرسة",
+          "count": 37,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/school-studies.json"
+        },
+        {
+          "id": "sfi-b-work-economy",
+          "ar": "Arbete & ekonomi — العمل والاقتصاد",
+          "en": "Work & Economy",
+          "sw": "Arbete & ekonomi — العمل والاقتصاد",
+          "count": 28,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/work-economy.json"
+        },
+        {
+          "id": "sfi-b-food-fika",
+          "ar": "Mat & fika — الطعام والمقهى",
+          "en": "Food & Fika",
+          "sw": "Mat & fika — الطعام والمقهى",
+          "count": 22,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/food-fika.json"
+        },
+        {
+          "id": "sfi-b-transport-places",
+          "ar": "Trafik & resor — المواصلات والسفر",
+          "en": "Transport & Travel",
+          "sw": "Trafik & resor — المواصلات والسفر",
+          "count": 34,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/transport-places.json"
+        },
+        {
+          "id": "sfi-b-nature-weather",
+          "ar": "Natur & miljö — الطبيعة والبيئة",
+          "en": "Nature & Environment",
+          "sw": "Natur & miljö — الطبيعة والبيئة",
+          "count": 55,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/nature-weather.json"
+        },
+        {
+          "id": "sfi-b-time-routine",
+          "ar": "Tid & vardag — الوقت والروتين",
+          "en": "Time & Routine",
+          "sw": "Tid & vardag — الوقت والروتين",
+          "count": 31,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/time-routine.json"
+        },
+        {
+          "id": "sfi-b-feelings-adjectives",
+          "ar": "Känslor & ord — المشاعر والصفات",
+          "en": "Feelings & Adjectives",
+          "sw": "Känslor & ord — المشاعر والصفات",
+          "count": 30,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/feelings-adjectives.json"
+        },
+        {
+          "id": "sfi-b-daily-actions",
+          "ar": "Vardagsverb — أفعال يومية",
+          "en": "Everyday Actions",
+          "sw": "Vardagsverb — أفعال يومية",
+          "count": 33,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/daily-actions.json"
+        },
+        {
+          "id": "sfi-b-communication",
+          "ar": "Samtal & kontakt — التواصل",
+          "en": "Communication",
+          "sw": "Samtal & kontakt — التواصل",
+          "count": 34,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/communication.json"
+        },
+        {
+          "id": "sfi-b-essential-words",
+          "ar": "Viktiga ord — كلمات أساسية",
+          "en": "Essential Words",
+          "sw": "Viktiga ord — كلمات أساسية",
+          "count": 49,
+          "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/essential-words.json"
         }
       ]
     }
