@@ -1,0 +1,200 @@
+[
+  {
+    "sv": "bjuder",
+    "ar": "يدعو / يقدّم ضيافة",
+    "en": "invites / treats / offers",
+    "sw": "bjuder",
+    "ex": "Hon bjuder sin granne på kaffe och kaka.",
+    "exAr": "هي تدعو جارتها لتناول القهوة والكعك.",
+    "exEn": "She treats her neighbor to coffee and cake."
+  },
+  {
+    "sv": "dricker",
+    "ar": "يشرب",
+    "en": "drinks",
+    "sw": "dricker",
+    "ex": "Han dricker kaffe på morgonen.",
+    "exAr": "هو يشرب القهوة في الصباح.",
+    "exEn": "He drinks coffee in the morning."
+  },
+  {
+    "sv": "en bulle",
+    "ar": "كعكة صغيرة / معجنات",
+    "en": "a bun / pastry",
+    "sw": "en bulle",
+    "ex": "Grannen bjuder på en nybakad bulle.",
+    "exAr": "الجارة تقدم كعكة مخبوزة طازجة.",
+    "exEn": "The neighbor offers a freshly baked bun."
+  },
+  {
+    "sv": "en grönsak",
+    "ar": "خضار",
+    "en": "a vegetable",
+    "sw": "en grönsak",
+    "ex": "Det är nyttigt att äta en grönsak till varje måltid.",
+    "exAr": "من الصحي أكل الخضروات مع كل وجبة.",
+    "exEn": "It is healthy to eat a vegetable with every meal."
+  },
+  {
+    "sv": "en kanelbulle",
+    "ar": "لفافة القرفة السويدية",
+    "en": "a cinnamon bun",
+    "sw": "en kanelbulle",
+    "ex": "Kanelbulle är mycket populärt i Sverige.",
+    "exAr": "لفافة القرفة مشهورة جداً في السويد.",
+    "exEn": "Cinnamon bun is very popular in Sweden."
+  },
+  {
+    "sv": "en kyckling",
+    "ar": "دجاج",
+    "en": "a chicken",
+    "sw": "en kyckling",
+    "ex": "Till lunch äter han kokt kyckling med ris.",
+    "exAr": "على الغداء يأكل دجاجاً مسلوقاً مع الأرز.",
+    "exEn": "For lunch he eats boiled chicken with rice."
+  },
+  {
+    "sv": "en lunch",
+    "ar": "وجبة غداء",
+    "en": "a lunch",
+    "sw": "en lunch",
+    "ex": "Efter träningen äter de en nyttig lunch.",
+    "exAr": "بعد التمرين يتناولون غداءً صحياً.",
+    "exEn": "After the workout they eat a healthy lunch."
+  },
+  {
+    "sv": "en ost",
+    "ar": "جبن",
+    "en": "a cheese",
+    "sw": "en ost",
+    "ex": "Hon köper ett paket smör och en bit ost.",
+    "exAr": "هي تشتري علبة زبدة وقطعة جبن.",
+    "exEn": "She buys a pack of butter and a piece of cheese."
+  },
+  {
+    "sv": "en smörgås",
+    "ar": "شطيرة (ساندويتش)",
+    "en": "a sandwich",
+    "sw": "en smörgås",
+    "ex": "Jag äter en smörgås med ost till frukost.",
+    "exAr": "آكل شطيرة بالجبن على الإفطار.",
+    "exEn": "I eat a sandwich with cheese for breakfast."
+  },
+  {
+    "sv": "ett bröd",
+    "ar": "خبز",
+    "en": "a bread",
+    "sw": "ett bröd",
+    "ex": "Vi köper färskt bröd i mataffären.",
+    "exAr": "نشتري خبزاً طازجاً من السوبر ماركت.",
+    "exEn": "We buy fresh bread at the grocery store."
+  },
+  {
+    "sv": "ett kafé",
+    "ar": "مقهى",
+    "en": "a café",
+    "sw": "ett kafé",
+    "ex": "Det ligger ett mysigt kafé i centrum.",
+    "exAr": "يقع مقهى مريح في وسط المدينة.",
+    "exEn": "There is a cozy café downtown."
+  },
+  {
+    "sv": "fikar",
+    "ar": "يستريح مع القهوة والحلوى (فيكا)",
+    "en": "has a coffee break (fika)",
+    "sw": "fikar",
+    "ex": "Vännerna träffas och fikar varje lördag.",
+    "exAr": "يلتقي الأصدقاء ويتناولون القهوة والحلوى كل سبت.",
+    "exEn": "The friends meet and have fika every Saturday."
+  },
+  {
+    "sv": "häller upp",
+    "ar": "يسكب / يصبّ",
+    "en": "pours",
+    "sw": "häller upp",
+    "ex": "Hon häller upp varmt te i två koppar.",
+    "exAr": "هي تصب الشاي الساخن في كوبين.",
+    "exEn": "She pours warm tea into two cups."
+  },
+  {
+    "sv": "kaffe",
+    "ar": "قهوة",
+    "en": "coffee",
+    "sw": "kaffe",
+    "ex": "Vill du ha en kopp kaffe?",
+    "exAr": "هل تريد كوباً من القهوة؟",
+    "exEn": "Would you like a cup of coffee?"
+  },
+  {
+    "sv": "kokt",
+    "ar": "مسلوق / مطبوخ",
+    "en": "boiled / cooked",
+    "sw": "kokt",
+    "ex": "Kokt potatis är gott till fisk.",
+    "exAr": "البطاطا المسلوقة لذيذة مع السمك.",
+    "exEn": "Boiled potatoes are tasty with fish."
+  },
+  {
+    "sv": "lagar mat",
+    "ar": "يطبخ الطعام",
+    "en": "cooks food",
+    "sw": "lagar mat",
+    "ex": "Hon lagar mat åt sin sjuka granne.",
+    "exAr": "هي تطبخ الطعام لجارتها المريضة.",
+    "exEn": "She cooks food for her sick neighbor."
+  },
+  {
+    "sv": "mat",
+    "ar": "طعام",
+    "en": "food",
+    "sw": "mat",
+    "ex": "Svensk mat är enkel och god.",
+    "exAr": "الطعام السويدي بسيط ولذيذ.",
+    "exEn": "Swedish food is simple and tasty."
+  },
+  {
+    "sv": "mjölk",
+    "ar": "حليب",
+    "en": "milk",
+    "sw": "mjölk",
+    "ex": "Hon har lite mjölk i sitt kaffe.",
+    "exAr": "هي تضع القليل من الحليب في قهوتها.",
+    "exEn": "She puts a little milk in her coffee."
+  },
+  {
+    "sv": "smör",
+    "ar": "زبدة",
+    "en": "butter",
+    "sw": "smör",
+    "ex": "Man brer smör på brödet.",
+    "exAr": "ندهن الزبدة على الخبز.",
+    "exEn": "You spread butter on the bread."
+  },
+  {
+    "sv": "socker",
+    "ar": "سكر",
+    "en": "sugar",
+    "sw": "socker",
+    "ex": "Han tar aldrig socker i teet.",
+    "exAr": "هو لا يضع السكر أبداً في الشاي.",
+    "exEn": "He never takes sugar in his tea."
+  },
+  {
+    "sv": "te",
+    "ar": "شاي",
+    "en": "tea",
+    "sw": "te",
+    "ex": "På vintern dricker jag gärna varmt te.",
+    "exAr": "في الشتاء أحب شرب الشاي الساخن.",
+    "exEn": "In winter I like to drink warm tea."
+  },
+  {
+    "sv": "äter",
+    "ar": "يأكل",
+    "en": "eats",
+    "sw": "äter",
+    "ex": "Vi äter middag tillsammans klockan sex.",
+    "exAr": "نتناول العشاء معاً الساعة السادسة.",
+    "exEn": "We eat dinner together at six o'clock."
+  }
+]

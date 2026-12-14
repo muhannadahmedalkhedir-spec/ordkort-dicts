@@ -1,0 +1,317 @@
+[
+  {
+    "sv": "blommig",
+    "ar": "مشجّر / مزهر",
+    "en": "floral",
+    "sw": "blommig",
+    "ex": "Det är en fin blommig klänning.",
+    "exAr": "إنه فستان مشجّر جميل.",
+    "exEn": "It is a nice floral dress."
+  },
+  {
+    "sv": "blå",
+    "ar": "أزرق",
+    "en": "blue",
+    "sw": "blå",
+    "ex": "Himlen är blå idag.",
+    "exAr": "السماء زرقاء اليوم.",
+    "exEn": "The sky is blue today."
+  },
+  {
+    "sv": "brun",
+    "ar": "بني",
+    "en": "brown",
+    "sw": "brun",
+    "ex": "Han köpte ett par bruna skor.",
+    "exAr": "اشترى زوجاً من الأحذية البنية.",
+    "exEn": "He bought a pair of brown shoes."
+  },
+  {
+    "sv": "byxor",
+    "ar": "بنطال",
+    "en": "trousers / pants",
+    "sw": "byxor",
+    "ex": "Dessa svarta byxor passar bra till jobbet.",
+    "exAr": "هذا البنطال الأسود مناسب للعمل.",
+    "exEn": "These black trousers fit well for work."
+  },
+  {
+    "sv": "en färg",
+    "ar": "لون",
+    "en": "a color",
+    "sw": "en färg",
+    "ex": "Vilken färg tycker du bäst om?",
+    "exAr": "أي لون يعجبك أكثر؟",
+    "exEn": "Which color do you like best?"
+  },
+  {
+    "sv": "en halsduk",
+    "ar": "وشاح شتوي (كوفية)",
+    "en": "a winter scarf",
+    "sw": "en halsduk",
+    "ex": "Glöm inte mössa och halsduk i december.",
+    "exAr": "لا تنسَ القبعة والوشاح في ديسمبر.",
+    "exEn": "Don't forget a hat and scarf in December."
+  },
+  {
+    "sv": "en handväska",
+    "ar": "حقيبة يد",
+    "en": "a handbag",
+    "sw": "en handväska",
+    "ex": "Hon lägger plånboken i sin handväska.",
+    "exAr": "هي تضع المحفظة في حقيبة يدها.",
+    "exEn": "She puts the wallet in her handbag."
+  },
+  {
+    "sv": "en jacka",
+    "ar": "جاكيت / معطف",
+    "en": "a jacket",
+    "sw": "en jacka",
+    "ex": "Ta på dig en varm jacka för det är kallt ute.",
+    "exAr": "ارتدِ جاكيتاً دافئاً لأن الجو بارد في الخارج.",
+    "exEn": "Put on a warm jacket because it is cold outside."
+  },
+  {
+    "sv": "en kavaj",
+    "ar": "سترة رسمية (بليزر)",
+    "en": "a blazer / suit jacket",
+    "sw": "en kavaj",
+    "ex": "Han har en mörkblå kavaj på festen.",
+    "exAr": "هو يرتدي سترة رسمية كحلية في الحفلة.",
+    "exEn": "He wears a dark blue blazer at the party."
+  },
+  {
+    "sv": "en kjol",
+    "ar": "تنورة",
+    "en": "a skirt",
+    "sw": "en kjol",
+    "ex": "Hon har en rutig kjol idag.",
+    "exAr": "هي ترتدي تنورة مربعات اليوم.",
+    "exEn": "She is wearing a checkered skirt today."
+  },
+  {
+    "sv": "en klänning",
+    "ar": "فستان",
+    "en": "a dress",
+    "sw": "en klänning",
+    "ex": "Hon köpte en blommig klänning till bröllopet.",
+    "exAr": "اشترت فستاناً مشجّراً لحفل الزفاف.",
+    "exEn": "She bought a floral dress for the wedding."
+  },
+  {
+    "sv": "en kofta",
+    "ar": "سترة صوفية مفتوحة",
+    "en": "a cardigan",
+    "sw": "en kofta",
+    "ex": "Hon har en mjuk kofta över klänningen.",
+    "exAr": "هي ترتدي سترة صوفية ناعمة فوق الفستان.",
+    "exEn": "She wears a soft cardigan over the dress."
+  },
+  {
+    "sv": "en mössa",
+    "ar": "قبعة شتوية",
+    "en": "a beanie / winter hat",
+    "sw": "en mössa",
+    "ex": "Barnet har en röd mössa på huvudet.",
+    "exAr": "الطفل يرتدي قبعة حمراء على رأسه.",
+    "exEn": "The child has a red hat on the head."
+  },
+  {
+    "sv": "en sjal",
+    "ar": "شال / وشاح خفيف",
+    "en": "a shawl / scarf",
+    "sw": "en sjal",
+    "ex": "Hon har en vacker sjal runt axlarna.",
+    "exAr": "لديها شال جميل حول كتفيها.",
+    "exEn": "She has a beautiful shawl around her shoulders."
+  },
+  {
+    "sv": "en skjorta",
+    "ar": "قميص رسمي",
+    "en": "a shirt",
+    "sw": "en skjorta",
+    "ex": "Hon stryker en vit skjorta inför mötet.",
+    "exAr": "هي تكوي قميصاً أبيض قبل الاجتماع.",
+    "exEn": "She irons a white shirt before the meeting."
+  },
+  {
+    "sv": "en t-shirt",
+    "ar": "تي شيرت",
+    "en": "a t-shirt",
+    "sw": "en t-shirt",
+    "ex": "På sommaren använder jag ofta t-shirt.",
+    "exAr": "في الصيف أرتدي التي شيرت كثيراً.",
+    "exEn": "In summer I often wear a t-shirt."
+  },
+  {
+    "sv": "en tröja",
+    "ar": "كنزة / بلوزة",
+    "en": "a sweater / jumper",
+    "sw": "en tröja",
+    "ex": "Hon köper en ny tröja i affären.",
+    "exAr": "هي تشتري كنزة جديدة من المتجر.",
+    "exEn": "She buys a new sweater in the store."
+  },
+  {
+    "sv": "en väska",
+    "ar": "حقيبة",
+    "en": "a bag",
+    "sw": "en väska",
+    "ex": "Han glömde sin väska på bussen.",
+    "exAr": "نسي حقيبته في الحافلة.",
+    "exEn": "He forgot his bag on the bus."
+  },
+  {
+    "sv": "färgar",
+    "ar": "يصبغ / يلوّن",
+    "en": "dyes / colors",
+    "sw": "färgar",
+    "ex": "Frisören färgar kundens hår.",
+    "exAr": "مصفف الشعر يصبغ شعر الزبونة.",
+    "exEn": "The hairdresser dyes the customer's hair."
+  },
+  {
+    "sv": "grön",
+    "ar": "أخضر",
+    "en": "green",
+    "sw": "grön",
+    "ex": "Skogen blir grön i maj.",
+    "exAr": "تصبح الغابة خضراء في شهر مايو.",
+    "exEn": "The forest turns green in May."
+  },
+  {
+    "sv": "gul",
+    "ar": "أصفر",
+    "en": "yellow",
+    "sw": "gul",
+    "ex": "Solen är gul och varm.",
+    "exAr": "الشمس صفراء ودافئة.",
+    "exEn": "The sun is yellow and warm."
+  },
+  {
+    "sv": "jeans",
+    "ar": "بنطال جينز",
+    "en": "jeans",
+    "sw": "jeans",
+    "ex": "Han har blå jeans och en vit t-shirt.",
+    "exAr": "هو يرتدي جينز أزرق وتي شيرت أبيض.",
+    "exEn": "He wears blue jeans and a white t-shirt."
+  },
+  {
+    "sv": "klär på sig",
+    "ar": "يرتدي ملابسه",
+    "en": "gets dressed",
+    "sw": "klär på sig",
+    "ex": "Han vaknar tidigt och klär på sig snabbt.",
+    "exAr": "هو يستيقظ مبكراً ويرتدي ملابسه بسرعة.",
+    "exEn": "He wakes up early and gets dressed quickly."
+  },
+  {
+    "sv": "lila",
+    "ar": "بنفسجي",
+    "en": "purple",
+    "sw": "lila",
+    "ex": "Lila är hennes favoritfärg.",
+    "exAr": "البنفسجي هو لونها المفضل.",
+    "exEn": "Purple is her favorite color."
+  },
+  {
+    "sv": "orange",
+    "ar": "برتقالي",
+    "en": "orange",
+    "sw": "orange",
+    "ex": "Löven på träden blir orange på hösten.",
+    "exAr": "أوراق الأشجار تصبح برتقالية في الخريف.",
+    "exEn": "The leaves on the trees turn orange in autumn."
+  },
+  {
+    "sv": "prickig",
+    "ar": "منقّط",
+    "en": "polka-dotted / spotted",
+    "sw": "prickig",
+    "ex": "Barnet har en prickig mössa.",
+    "exAr": "الطفل لديه قبعة منقّطة.",
+    "exEn": "The child has a polka-dotted hat."
+  },
+  {
+    "sv": "randig",
+    "ar": "مخطط / مقلّم",
+    "en": "striped",
+    "sw": "randig",
+    "ex": "Han har en blå och vit randig skjorta.",
+    "exAr": "لديه قميص مخطط بالأزرق والأبيض.",
+    "exEn": "He has a blue and white striped shirt."
+  },
+  {
+    "sv": "rosa",
+    "ar": "وردي",
+    "en": "pink",
+    "sw": "rosa",
+    "ex": "Flickan har en rosa tröja.",
+    "exAr": "الفتاة ترتدي كنزة وردية.",
+    "exEn": "The girl wears a pink sweater."
+  },
+  {
+    "sv": "rutig",
+    "ar": "مربعات (كاروهات)",
+    "en": "checkered / plaid",
+    "sw": "rutig",
+    "ex": "Hon tycker om sin rutiga halsduk.",
+    "exAr": "هي تحب وشاحها ذا المربعات.",
+    "exEn": "She likes her checkered scarf."
+  },
+  {
+    "sv": "röd",
+    "ar": "أحمر",
+    "en": "red",
+    "sw": "röd",
+    "ex": "Hon har en röd jacka.",
+    "exAr": "لديها جاكيت أحمر.",
+    "exEn": "She has a red jacket."
+  },
+  {
+    "sv": "skor",
+    "ar": "أحذية",
+    "en": "shoes",
+    "sw": "skor",
+    "ex": "Ta av dig dina skor i hallen.",
+    "exAr": "اخلع حذاءك في المدخل.",
+    "exEn": "Take off your shoes in the hallway."
+  },
+  {
+    "sv": "stövlar",
+    "ar": "أحذية طويلة (بوت)",
+    "en": "boots",
+    "sw": "stövlar",
+    "ex": "När det regnar är det bra med gummistövlar.",
+    "exAr": "عندما تمطر يكون الحذاء الطويل المطاطي مفيداً.",
+    "exEn": "When it rains, rubber boots are good."
+  },
+  {
+    "sv": "svart",
+    "ar": "أسود",
+    "en": "black",
+    "sw": "svart",
+    "ex": "Han dricker alltid svart kaffe.",
+    "exAr": "هو يشرب دائماً قهوة سوداء.",
+    "exEn": "He always drinks black coffee."
+  },
+  {
+    "sv": "vantar",
+    "ar": "قفازات",
+    "en": "mittens / gloves",
+    "sw": "vantar",
+    "ex": "Vi behöver varma vantar när det snöar.",
+    "exAr": "نحتاج إلى قفازات دافئة عندما يتساقط الثلج.",
+    "exEn": "We need warm mittens when it snows."
+  },
+  {
+    "sv": "vit",
+    "ar": "أبيض",
+    "en": "white",
+    "sw": "vit",
+    "ex": "Snön är vit på vintern.",
+    "exAr": "الثلج أبيض في الشتاء.",
+    "exEn": "The snow is white in winter."
+  }
+]

@@ -1,0 +1,560 @@
+[
+  {
+    "sv": "allergisk",
+    "ar": "مصاب بالحساسية",
+    "en": "allergic",
+    "sw": "allergisk",
+    "ex": "Många är allergiska mot pollen på våren.",
+    "exAr": "الكثيرون مصابون بحساسية حبوب اللقاح في الربيع.",
+    "exEn": "Many are allergic to pollen in spring."
+  },
+  {
+    "sv": "armar",
+    "ar": "أذرع",
+    "en": "arms",
+    "sw": "armar",
+    "ex": "Hon har starka armar.",
+    "exAr": "لديها ذراعان قويتان.",
+    "exEn": "She has strong arms."
+  },
+  {
+    "sv": "axlar",
+    "ar": "أكتاف",
+    "en": "shoulders",
+    "sw": "axlar",
+    "ex": "Han tränar sina axlar på gymmet.",
+    "exAr": "هو يمرّن أكتافه في النادي الرياضي.",
+    "exEn": "He trains his shoulders at the gym."
+  },
+  {
+    "sv": "ben",
+    "ar": "سيقان",
+    "en": "legs",
+    "sw": "ben",
+    "ex": "Mina ben är trötta efter en lång promenad.",
+    "exAr": "ساقاي متعبتان بعد مشي طويل.",
+    "exEn": "My legs are tired after a long walk."
+  },
+  {
+    "sv": "blåser",
+    "ar": "ينفخ / تهب (الرياح)",
+    "en": "blows",
+    "sw": "blåser",
+    "ex": "Han blåser in luft i munnen.",
+    "exAr": "هو ينفخ الهواء في الفم.",
+    "exEn": "He blows air into the mouth."
+  },
+  {
+    "sv": "chockad",
+    "ar": "مصدوم",
+    "en": "shocked",
+    "sw": "chockad",
+    "ex": "Alla blev chockade när olyckan hände.",
+    "exAr": "أُصيب الجميع بالصدمة عندما وقع الحادث.",
+    "exEn": "Everyone was shocked when the accident happened."
+  },
+  {
+    "sv": "dog",
+    "ar": "مات (ماضي)",
+    "en": "died",
+    "sw": "dog",
+    "ex": "Ägaren dog för många år sedan.",
+    "exAr": "توفي المالك منذ سنوات عديدة.",
+    "exEn": "The owner died many years ago."
+  },
+  {
+    "sv": "död",
+    "ar": "ميت",
+    "en": "dead",
+    "sw": "död",
+    "ex": "Hunden är tyvärr död nu.",
+    "exAr": "الكلب ميت للأسف الآن.",
+    "exEn": "The dog is unfortunately dead now."
+  },
+  {
+    "sv": "dör",
+    "ar": "يموت",
+    "en": "dies",
+    "sw": "dör",
+    "ex": "Många djur dör när skogen förstörs.",
+    "exAr": "تموت حيوانات كثيرة عندما تُدمَّر الغابة.",
+    "exEn": "Many animals die when the forest is destroyed."
+  },
+  {
+    "sv": "en ambulans",
+    "ar": "سيارة إسعاف",
+    "en": "an ambulance",
+    "sw": "en ambulans",
+    "ex": "Ambulansen kommer snabbt till platsen.",
+    "exAr": "سيارة الإسعاف تصل بسرعة إلى المكان.",
+    "exEn": "The ambulance arrives quickly at the scene."
+  },
+  {
+    "sv": "en arm",
+    "ar": "ذراع",
+    "en": "an arm",
+    "sw": "en arm",
+    "ex": "Han lyfter vikter med en arm.",
+    "exAr": "هو يرفع الأثقال بذراع واحدة.",
+    "exEn": "He lifts weights with one arm."
+  },
+  {
+    "sv": "en axel",
+    "ar": "كتف",
+    "en": "a shoulder",
+    "sw": "en axel",
+    "ex": "Hon bär en tung väska på sin axel.",
+    "exAr": "هي تحمل حقيبة ثقيلة على كتفها.",
+    "exEn": "She carries a heavy bag on her shoulder."
+  },
+  {
+    "sv": "en brandbil",
+    "ar": "سيارة إطفاء",
+    "en": "a fire truck",
+    "sw": "en brandbil",
+    "ex": "En stor brandbil kör förbi på gatan.",
+    "exAr": "سيارة إطفاء كبيرة تمر في الشارع.",
+    "exEn": "A large fire truck drives by on the street."
+  },
+  {
+    "sv": "en brandman",
+    "ar": "رجل إطفاء",
+    "en": "a firefighter",
+    "sw": "en brandman",
+    "ex": "Hans dröm är att arbeta som brandman.",
+    "exAr": "حلمه هو العمل كرجل إطفاء.",
+    "exEn": "His dream is to work as a firefighter."
+  },
+  {
+    "sv": "en fot",
+    "ar": "قدم",
+    "en": "a foot",
+    "sw": "en fot",
+    "ex": "Jag har ont i höger fot.",
+    "exAr": "لدي ألم في قدمي اليمنى.",
+    "exEn": "I have pain in my right foot."
+  },
+  {
+    "sv": "en haka",
+    "ar": "ذقن",
+    "en": "a chin",
+    "sw": "en haka",
+    "ex": "Han har ett litet ärr på sin haka.",
+    "exAr": "لديه ندبة صغيرة على ذقنه.",
+    "exEn": "He has a small scar on his chin."
+  },
+  {
+    "sv": "en hals",
+    "ar": "رقبة / حلق",
+    "en": "a neck / throat",
+    "sw": "en hals",
+    "ex": "Jag har ont i halsen och dricker varmt te.",
+    "exAr": "لدي ألم في حلقي وأشرب شاياً ساخناً.",
+    "exEn": "I have a sore throat and drink warm tea."
+  },
+  {
+    "sv": "en hand",
+    "ar": "يد",
+    "en": "a hand",
+    "sw": "en hand",
+    "ex": "Han håller en kopp kaffe i sin hand.",
+    "exAr": "هو يمسك كوب قهوة في يده.",
+    "exEn": "He holds a cup of coffee in his hand."
+  },
+  {
+    "sv": "en hjälte",
+    "ar": "بطل",
+    "en": "a hero",
+    "sw": "en hjälte",
+    "ex": "Hon blev en hjälte när hon räddade mannens liv.",
+    "exAr": "أصبحت بطلة عندما أنقذت حياة الرجل.",
+    "exEn": "She became a hero when she saved the man's life."
+  },
+  {
+    "sv": "en höft",
+    "ar": "ورك",
+    "en": "a hip",
+    "sw": "en höft",
+    "ex": "Hon har lite ont i sin höft när hon springer.",
+    "exAr": "لديها ألم خفيف في وركها عندما تركض.",
+    "exEn": "She has a slight pain in her hip when she runs."
+  },
+  {
+    "sv": "en lunga",
+    "ar": "رئة",
+    "en": "a lung",
+    "sw": "en lunga",
+    "ex": "Vi andas luft med våra lungor.",
+    "exAr": "نتنفس الهواء برئتينا.",
+    "exEn": "We breathe air with our lungs."
+  },
+  {
+    "sv": "en mage",
+    "ar": "بطن / معدة",
+    "en": "a stomach / belly",
+    "sw": "en mage",
+    "ex": "Barnet har ont i magen.",
+    "exAr": "الطفل لديه ألم في بطنه.",
+    "exEn": "The child has a stomach ache."
+  },
+  {
+    "sv": "en mun",
+    "ar": "فم",
+    "en": "a mouth",
+    "sw": "en mun",
+    "ex": "Öppna munnen hos tandläkaren.",
+    "exAr": "افتح فمك عند طبيب الأسنان.",
+    "exEn": "Open your mouth at the dentist."
+  },
+  {
+    "sv": "en näsa",
+    "ar": "أنف",
+    "en": "a nose",
+    "sw": "en näsa",
+    "ex": "Näsan rinner när man är förkyld.",
+    "exAr": "الأنف يسيل عندما يصاب المرء بالزكام.",
+    "exEn": "The nose runs when you have a cold."
+  },
+  {
+    "sv": "en panna",
+    "ar": "جبهة / جبين",
+    "en": "a forehead",
+    "sw": "en panna",
+    "ex": "Han har feber och hans panna är varm.",
+    "exAr": "لديه حمى وجبهته ساخنة.",
+    "exEn": "He has a fever and his forehead is warm."
+  },
+  {
+    "sv": "en puls",
+    "ar": "نبض",
+    "en": "a pulse",
+    "sw": "en puls",
+    "ex": "Sjuksköterskan känner på patientens puls.",
+    "exAr": "الممرضة تفحص نبض المريض.",
+    "exEn": "The nurse checks the patient's pulse."
+  },
+  {
+    "sv": "en rygg",
+    "ar": "ظهر",
+    "en": "a back",
+    "sw": "en rygg",
+    "ex": "Han har ont i ryggen efter jobbet.",
+    "exAr": "لديه ألم في ظهره بعد العمل.",
+    "exEn": "He has back pain after work."
+  },
+  {
+    "sv": "en räddning",
+    "ar": "إنقاذ",
+    "en": "a rescue",
+    "sw": "en räddning",
+    "ex": "Snabb hjälp är viktig vid en räddning.",
+    "exAr": "المساعدة السريعة مهمة عند الإنقاذ.",
+    "exEn": "Quick help is important during a rescue."
+  },
+  {
+    "sv": "en sjuksköterska",
+    "ar": "ممرضة / ممرض",
+    "en": "a nurse",
+    "sw": "en sjuksköterska",
+    "ex": "Hon studerar för att bli sjuksköterska.",
+    "exAr": "هي تدرس لتصبح ممرضة.",
+    "exEn": "She is studying to become a nurse."
+  },
+  {
+    "sv": "en tand",
+    "ar": "سن",
+    "en": "a tooth",
+    "sw": "en tand",
+    "ex": "Jag har ont i en tand och måste boka tid.",
+    "exAr": "لدي ألم في سن ويجب أن أحجز موعداً.",
+    "exEn": "I have a toothache and must book an appointment."
+  },
+  {
+    "sv": "en tandläkare",
+    "ar": "طبيب أسنان",
+    "en": "a dentist",
+    "sw": "en tandläkare",
+    "ex": "Han följer med sin bror till tandläkaren.",
+    "exAr": "هو يرافق أخاه إلى طبيب الأسنان.",
+    "exEn": "He accompanies his brother to the dentist."
+  },
+  {
+    "sv": "en tå",
+    "ar": "إصبع القدم",
+    "en": "a toe",
+    "sw": "en tå",
+    "ex": "Han slog i sin tå i dörren.",
+    "exAr": "اصطدم إصبعه بالباب.",
+    "exEn": "He stubbed his toe against the door."
+  },
+  {
+    "sv": "ett apotek",
+    "ar": "صيدلية",
+    "en": "a pharmacy",
+    "sw": "ett apotek",
+    "ex": "Jag går till ett apotek för att köpa medicin.",
+    "exAr": "أذهب إلى صيدلية لشراء الدواء.",
+    "exEn": "I go to a pharmacy to buy medicine."
+  },
+  {
+    "sv": "ett ben",
+    "ar": "ساق / عظم",
+    "en": "a leg / bone",
+    "sw": "ett ben",
+    "ex": "Hon har långa ben och springer snabbt.",
+    "exAr": "لديها ساقان طويلتان وتركض بسرعة.",
+    "exEn": "She has long legs and runs fast."
+  },
+  {
+    "sv": "ett bröst",
+    "ar": "صدر",
+    "en": "a chest",
+    "sw": "ett bröst",
+    "ex": "Man trycker på bröstet vid hjärt-lungräddning.",
+    "exAr": "نضغط على الصدر عند الإنعاش القلبي الرئوي.",
+    "exEn": "You press on the chest during CPR."
+  },
+  {
+    "sv": "ett finger",
+    "ar": "إصبع اليد",
+    "en": "a finger",
+    "sw": "ett finger",
+    "ex": "Hon har en vacker ring på sitt finger.",
+    "exAr": "لديها خاتم جميل في إصبعها.",
+    "exEn": "She has a beautiful ring on her finger."
+  },
+  {
+    "sv": "ett hjärta",
+    "ar": "قلب",
+    "en": "a heart",
+    "sw": "ett hjärta",
+    "ex": "Hjärtat slår snabbare när man springer.",
+    "exAr": "القلب ينبض أسرع عندما نركض.",
+    "exEn": "The heart beats faster when you run."
+  },
+  {
+    "sv": "ett huvud",
+    "ar": "رأس",
+    "en": "a head",
+    "sw": "ett huvud",
+    "ex": "Han har ont i huvudet idag.",
+    "exAr": "لديه ألم في رأسه اليوم.",
+    "exEn": "He has a headache today."
+  },
+  {
+    "sv": "ett knä",
+    "ar": "ركبة",
+    "en": "a knee",
+    "sw": "ett knä",
+    "ex": "Han skadade sitt knä när han spelade fotboll.",
+    "exAr": "أصيب في ركبته عندما لعب كرة القدم.",
+    "exEn": "He hurt his knee when he played football."
+  },
+  {
+    "sv": "ett lår",
+    "ar": "فخذ",
+    "en": "a thigh",
+    "sw": "ett lår",
+    "ex": "Muskeln i låret är stor.",
+    "exAr": "العضلة في الفخذ كبيرة.",
+    "exEn": "The muscle in the thigh is large."
+  },
+  {
+    "sv": "ett öga",
+    "ar": "عين",
+    "en": "an eye",
+    "sw": "ett öga",
+    "ex": "Mitt vänstra öga kliar på våren.",
+    "exAr": "عيني اليسرى تحكني في الربيع.",
+    "exEn": "My left eye itches in spring."
+  },
+  {
+    "sv": "ett öra",
+    "ar": "أذن",
+    "en": "an ear",
+    "sw": "ett öra",
+    "ex": "Barnet har ont i ett öra.",
+    "exAr": "الطفل لديه ألم في أذنه.",
+    "exEn": "The child has an earache."
+  },
+  {
+    "sv": "feber",
+    "ar": "حمى / حرارة",
+    "en": "fever",
+    "sw": "feber",
+    "ex": "Hon har hög feber och ligger i sängen.",
+    "exAr": "لديها حرارة مرتفعة وتستلقي في السرير.",
+    "exEn": "She has a high fever and is lying in bed."
+  },
+  {
+    "sv": "fingrar",
+    "ar": "أصابع اليد",
+    "en": "fingers",
+    "sw": "fingrar",
+    "ex": "Mina fingrar är kalla på vintern.",
+    "exAr": "أصابعي باردة في الشتاء.",
+    "exEn": "My fingers are cold in winter."
+  },
+  {
+    "sv": "fötter",
+    "ar": "أقدام",
+    "en": "feet",
+    "sw": "fötter",
+    "ex": "Det är viktigt att ha varma skor på fötterna.",
+    "exAr": "من المهم ارتداء أحذية دافئة في القدمين.",
+    "exEn": "It is important to wear warm shoes on your feet."
+  },
+  {
+    "sv": "händer",
+    "ar": "أيدٍ",
+    "en": "hands",
+    "sw": "händer",
+    "ex": "Tvätta dina händer före maten.",
+    "exAr": "اغسل يديك قبل الطعام.",
+    "exEn": "Wash your hands before food."
+  },
+  {
+    "sv": "hår",
+    "ar": "شعر",
+    "en": "hair",
+    "sw": "hår",
+    "ex": "Frisören klipper och färgar hennes hår.",
+    "exAr": "مصفف الشعر يقص ويصبغ شعرها.",
+    "exEn": "The hairdresser cuts and dyes her hair."
+  },
+  {
+    "sv": "höfter",
+    "ar": "أوراك",
+    "en": "hips",
+    "sw": "höfter",
+    "ex": "Dans är bra träning för höfter och ben.",
+    "exAr": "الرقص تمرين جيد للأوراك والساقين.",
+    "exEn": "Dancing is good exercise for hips and legs."
+  },
+  {
+    "sv": "kliar",
+    "ar": "يحك / يسبب حكة",
+    "en": "itches",
+    "sw": "kliar",
+    "ex": "Mina ögon kliar på grund av allergi.",
+    "exAr": "عيناي تحكاني بسبب الحساسية.",
+    "exEn": "My eyes itch because of allergies."
+  },
+  {
+    "sv": "knän",
+    "ar": "ركب",
+    "en": "knees",
+    "sw": "knän",
+    "ex": "Mina knän blir trötta i trapporna.",
+    "exAr": "ركبتاي تتعبان في الدرج.",
+    "exEn": "My knees get tired on the stairs."
+  },
+  {
+    "sv": "lår",
+    "ar": "أفخاذ",
+    "en": "thighs",
+    "sw": "lår",
+    "ex": "Cykling tränar både lår och vader.",
+    "exAr": "ركوب الدراجة يمرّن كلاً من الفخذين والساقين.",
+    "exEn": "Cycling trains both thighs and calves."
+  },
+  {
+    "sv": "medicin",
+    "ar": "دواء",
+    "en": "medicine",
+    "sw": "medicin",
+    "ex": "Hon tar sin medicin varje morgon.",
+    "exAr": "هي تأخذ دواءها كل صباح.",
+    "exEn": "She takes her medicine every morning."
+  },
+  {
+    "sv": "nyser",
+    "ar": "يعطس",
+    "en": "sneezes",
+    "sw": "nyser",
+    "ex": "Han nyser ofta när blommorna slår ut.",
+    "exAr": "هو يعطس كثيراً عندما تتفتح الأزهار.",
+    "exEn": "He sneezes often when the flowers bloom."
+  },
+  {
+    "sv": "räddar",
+    "ar": "ينقذ",
+    "en": "saves / rescues",
+    "sw": "räddar",
+    "ex": "Forskare försöker rädda vår planet.",
+    "exAr": "العلماء يحاولون إنقاذ كوكبنا.",
+    "exEn": "Scientists try to save our planet."
+  },
+  {
+    "sv": "sjuk",
+    "ar": "مريض",
+    "en": "sick / ill",
+    "sw": "sjuk",
+    "ex": "Han stannar hemma idag eftersom han är sjuk.",
+    "exAr": "هو يبقى في المنزل اليوم لأنه مريض.",
+    "exEn": "He is staying home today because he is sick."
+  },
+  {
+    "sv": "svimmar",
+    "ar": "يُغمى عليه",
+    "en": "faints",
+    "sw": "svimmar",
+    "ex": "En person svimmar plötsligt på gymmet.",
+    "exAr": "شخص يُغمى عليه فجأة في النادي الرياضي.",
+    "exEn": "A person suddenly faints at the gym."
+  },
+  {
+    "sv": "tar över",
+    "ar": "يتولى المهمة",
+    "en": "takes over",
+    "sw": "tar över",
+    "ex": "Personalen i ambulansen tar över arbetet.",
+    "exAr": "طاقم سيارة الإسعاف يتولى المهمة.",
+    "exEn": "The ambulance staff takes over the work."
+  },
+  {
+    "sv": "trycker",
+    "ar": "يضغط",
+    "en": "presses / pushes",
+    "sw": "trycker",
+    "ex": "Hon trycker hårt på bröstet trettio gånger.",
+    "exAr": "هي تضغط بقوة على الصدر ثلاثين مرة.",
+    "exEn": "She presses firmly on the chest thirty times."
+  },
+  {
+    "sv": "tänder",
+    "ar": "أسنان",
+    "en": "teeth",
+    "sw": "tänder",
+    "ex": "Borsta dina tänder morgon och kväll.",
+    "exAr": "نظف أسنانك صباحاً ومساءً.",
+    "exEn": "Brush your teeth morning and evening."
+  },
+  {
+    "sv": "tår",
+    "ar": "أصابع القدم",
+    "en": "toes",
+    "sw": "tår",
+    "ex": "Människan har tio tår.",
+    "exAr": "الإنسان لديه عشرة أصابع في القدمين.",
+    "exEn": "A human has ten toes."
+  },
+  {
+    "sv": "ögon",
+    "ar": "عيون",
+    "en": "eyes",
+    "sw": "ögon",
+    "ex": "Hon har vackra bruna ögon.",
+    "exAr": "لديها عيون بنية جميلة.",
+    "exEn": "She has beautiful brown eyes."
+  },
+  {
+    "sv": "öron",
+    "ar": "آذان",
+    "en": "ears",
+    "sw": "öron",
+    "ex": "Vi lyssnar med våra öron.",
+    "exAr": "نحن نستمع بآذاننا.",
+    "exEn": "We listen with our ears."
+  }
+]

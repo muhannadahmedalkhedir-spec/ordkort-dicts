@@ -1,0 +1,281 @@
+[
+  {
+    "sv": "aldrig",
+    "ar": "أبداً",
+    "en": "never",
+    "sw": "aldrig",
+    "ex": "Han glömmer aldrig sin mobil hemma.",
+    "exAr": "هو لا ينسى هاتفه في المنزل أبداً.",
+    "exEn": "He never forgets his mobile phone at home."
+  },
+  {
+    "sv": "alltid",
+    "ar": "دائماً",
+    "en": "always",
+    "sw": "alltid",
+    "ex": "Han kommer alltid i tid till skolan.",
+    "exAr": "هو يأتي دائماً في الوقت المحدد إلى المدرسة.",
+    "exEn": "He always arrives on time to school."
+  },
+  {
+    "sv": "brukar",
+    "ar": "يعتاد أن",
+    "en": "usually (does)",
+    "sw": "brukar",
+    "ex": "Vi brukar dricka kaffe efter lunchen.",
+    "exAr": "نحن نعتاد شرب القهوة بعد الغداء.",
+    "exEn": "We usually drink coffee after lunch."
+  },
+  {
+    "sv": "efteråt",
+    "ar": "بعد ذلك / لاحقاً",
+    "en": "afterwards",
+    "sw": "efteråt",
+    "ex": "Vi tränar först och fikar efteråt.",
+    "exAr": "نتمرن أولاً ونتناول القهوة بعد ذلك.",
+    "exEn": "We work out first and have fika afterwards."
+  },
+  {
+    "sv": "en dag",
+    "ar": "يوم",
+    "en": "a day",
+    "sw": "en dag",
+    "ex": "Idag är det en vacker dag.",
+    "exAr": "اليوم هو يوم جميل.",
+    "exEn": "Today is a beautiful day."
+  },
+  {
+    "sv": "en eftermiddag",
+    "ar": "بعد الظهر",
+    "en": "an afternoon",
+    "sw": "en eftermiddag",
+    "ex": "På eftermiddagen hämtar hon sina barn.",
+    "exAr": "في فترة بعد الظهر تصطحب أطفالها.",
+    "exEn": "In the afternoon she picks up her children."
+  },
+  {
+    "sv": "en förmiddag",
+    "ar": "قبل الظهر (الضحى)",
+    "en": "a late morning (before noon)",
+    "sw": "en förmiddag",
+    "ex": "Hon läser svenska på förmiddagen.",
+    "exAr": "هي تدرس السويدية في فترة قبل الظهر.",
+    "exEn": "She studies Swedish in the late morning."
+  },
+  {
+    "sv": "en gång",
+    "ar": "مرة واحدة",
+    "en": "once / one time",
+    "sw": "en gång",
+    "ex": "Hon klarade provet på en gång.",
+    "exAr": "نجحت في الامتحان من مرة واحدة.",
+    "exEn": "She passed the test at once."
+  },
+  {
+    "sv": "en halvtimme",
+    "ar": "نصف ساعة",
+    "en": "half an hour",
+    "sw": "en halvtimme",
+    "ex": "Hon pluggar i en halvtimme innan hon tar rast.",
+    "exAr": "هي تذاكر لمدة نصف ساعة قبل أن تأخذ استراحة.",
+    "exEn": "She studies for half an hour before taking a break."
+  },
+  {
+    "sv": "en helg",
+    "ar": "عطلة نهاية الأسبوع",
+    "en": "a weekend",
+    "sw": "en helg",
+    "ex": "Trevlig helg! Vi ses på måndag.",
+    "exAr": "عطلة نهاية أسبوع سعيدة! نراكم يوم الاثنين.",
+    "exEn": "Have a nice weekend! See you on Monday."
+  },
+  {
+    "sv": "en jul",
+    "ar": "عيد الميلاد (الكريسماس)",
+    "en": "Christmas",
+    "sw": "en jul",
+    "ex": "Många reser hem till sin familj på julen.",
+    "exAr": "كثيرون يسافرون إلى عائلاتهم في عيد الميلاد.",
+    "exEn": "Many travel home to their family at Christmas."
+  },
+  {
+    "sv": "en klocka",
+    "ar": "ساعة (لقياس الوقت)",
+    "en": "a clock / watch",
+    "sw": "en klocka",
+    "ex": "Han vaknar och tittar på klockan.",
+    "exAr": "هو يستيقظ وينظر إلى الساعة.",
+    "exEn": "He wakes up and looks at the clock."
+  },
+  {
+    "sv": "en kväll",
+    "ar": "مساء",
+    "en": "an evening",
+    "sw": "en kväll",
+    "ex": "Vi promenerar tillsammans på kvällen.",
+    "exAr": "نحن نمشي معاً في المساء.",
+    "exEn": "We walk together in the evening."
+  },
+  {
+    "sv": "en lördag",
+    "ar": "يوم السبت",
+    "en": "a Saturday",
+    "sw": "en lördag",
+    "ex": "På lördag ska vi gå på fest.",
+    "exAr": "يوم السبت سنذهب إلى حفلة.",
+    "exEn": "On Saturday we are going to a party."
+  },
+  {
+    "sv": "en minut",
+    "ar": "دقيقة",
+    "en": "a minute",
+    "sw": "en minut",
+    "ex": "Bussen kommer om en minut.",
+    "exAr": "الحافلة ستصل خلال دقيقة.",
+    "exEn": "The bus arrives in one minute."
+  },
+  {
+    "sv": "en morgon",
+    "ar": "صباح",
+    "en": "a morning",
+    "sw": "en morgon",
+    "ex": "God morgon! Hur mår du idag?",
+    "exAr": "صباح الخير! كيف حالك اليوم؟",
+    "exEn": "Good morning! How are you today?"
+  },
+  {
+    "sv": "en månad",
+    "ar": "شهر",
+    "en": "a month",
+    "sw": "en månad",
+    "ex": "De har bott i Sverige i en månad.",
+    "exAr": "لقد سكنوا في السويد لمدة شهر.",
+    "exEn": "They have lived in Sweden for a month."
+  },
+  {
+    "sv": "en semester",
+    "ar": "إجازة / عطلة سنوية",
+    "en": "a vacation / holiday",
+    "sw": "en semester",
+    "ex": "På semestern åker vi till en sjö.",
+    "exAr": "في الإجازة نذهب إلى بحيرة.",
+    "exEn": "During vacation we go to a lake."
+  },
+  {
+    "sv": "en timme",
+    "ar": "ساعة (مدة زمنية)",
+    "en": "an hour",
+    "sw": "en timme",
+    "ex": "De tränar på gymmet i en timme.",
+    "exAr": "هم يتمرنون في النادي الرياضي لمدة ساعة.",
+    "exEn": "They work out at the gym for an hour."
+  },
+  {
+    "sv": "en vardag",
+    "ar": "يوم عمل عادي (أيام الأسبوع)",
+    "en": "a weekday / everyday life",
+    "sw": "en vardag",
+    "ex": "På en vanlig vardag går vi upp klockan sju.",
+    "exAr": "في يوم العمل العادي نستيقظ الساعة السابعة.",
+    "exEn": "On an ordinary weekday we get up at seven."
+  },
+  {
+    "sv": "en vecka",
+    "ar": "أسبوع",
+    "en": "a week",
+    "sw": "en vecka",
+    "ex": "Det går sju dagar på en vecka.",
+    "exAr": "يوجد سبعة أيام في الأسبوع.",
+    "exEn": "There are seven days in a week."
+  },
+  {
+    "sv": "ett år",
+    "ar": "سنة / عام",
+    "en": "a year",
+    "sw": "ett år",
+    "ex": "Ett år har tolv månader.",
+    "exAr": "السنة فيها اثنا عشر شهراً.",
+    "exEn": "A year has twelve months."
+  },
+  {
+    "sv": "fortfarande",
+    "ar": "ما زال / لا يزال",
+    "en": "still",
+    "sw": "fortfarande",
+    "ex": "Hon studerar fortfarande på universitetet.",
+    "exAr": "هي ما زالت تدرس في الجامعة.",
+    "exEn": "She is still studying at the university."
+  },
+  {
+    "sv": "ibland",
+    "ar": "أحياناً",
+    "en": "sometimes",
+    "sw": "ibland",
+    "ex": "Ibland går vi på bio på helgen.",
+    "exAr": "أحياناً نذهب إلى السينما في عطلة نهاية الأسبوع.",
+    "exEn": "Sometimes we go to the cinema on the weekend."
+  },
+  {
+    "sv": "ofta",
+    "ar": "غالباً / كثيراً",
+    "en": "often",
+    "sw": "ofta",
+    "ex": "Hon tittar ofta på svensk teve.",
+    "exAr": "هي تشاهد التلفاز السويدي كثيراً.",
+    "exEn": "She often watches Swedish TV."
+  },
+  {
+    "sv": "plötsligt",
+    "ar": "فجأة",
+    "en": "suddenly",
+    "sw": "plötsligt",
+    "ex": "Plötsligt började det regna ute.",
+    "exAr": "فجأة بدأت تمطر في الخارج.",
+    "exEn": "Suddenly it started raining outside."
+  },
+  {
+    "sv": "på en gång",
+    "ar": "فوراً / في الحال",
+    "en": "immediately / right away",
+    "sw": "på en gång",
+    "ex": "Taxin kom på en gång när han ringde.",
+    "exAr": "وصلت سيارة الأجرة فوراً عندما اتصل.",
+    "exEn": "The taxi arrived right away when he called."
+  },
+  {
+    "sv": "samtidigt",
+    "ar": "في نفس الوقت",
+    "en": "at the same time",
+    "sw": "samtidigt",
+    "ex": "Hon ringer ambulansen och hjälper mannen samtidigt.",
+    "exAr": "هي تتصل بالإسعاف وتساعد الرجل في نفس الوقت.",
+    "exEn": "She calls the ambulance and helps the man at the same time."
+  },
+  {
+    "sv": "sedan",
+    "ar": "ثم / بعد ذلك / منذ",
+    "en": "then / afterwards / since",
+    "sw": "sedan",
+    "ex": "Först äter vi frukost och sedan går vi till skolan.",
+    "exAr": "أولاً نتناول الإفطار ثم نذهب إلى المدرسة.",
+    "exEn": "First we eat breakfast and then we go to school."
+  },
+  {
+    "sv": "tills",
+    "ar": "حتى (إلى أن)",
+    "en": "until",
+    "sw": "tills",
+    "ex": "De fortsätter hjälpa honom tills ambulansen kommer.",
+    "exAr": "يستمرون في مساعدته حتى تصل سيارة الإسعاف.",
+    "exEn": "They continue helping him until the ambulance arrives."
+  },
+  {
+    "sv": "varje",
+    "ar": "كل",
+    "en": "every / each",
+    "sw": "varje",
+    "ex": "Jag tränar svenska varje morgon.",
+    "exAr": "أتدرب على السويدية كل صباح.",
+    "exEn": "I practice Swedish every morning."
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "sv": "bröder",
+    "ar": "إخوة (ذكور)",
+    "en": "brothers",
+    "sw": "bröder",
+    "ex": "De två bröderna spelar basket tillsammans.",
+    "exAr": "الأخوان يلعبان كرة السلة معاً.",
+    "exEn": "The two brothers play basketball together."
+  },
+  {
+    "sv": "döttrar",
+    "ar": "بنات",
+    "en": "daughters",
+    "sw": "döttrar",
+    "ex": "Hon har tre döttrar som bor i Göteborg.",
+    "exAr": "لديها ثلاث بنات يسكنّ في يوتوبوري.",
+    "exEn": "She has three daughters who live in Gothenburg."
+  },
+  {
+    "sv": "en bror",
+    "ar": "أخ",
+    "en": "a brother",
+    "sw": "en bror",
+    "ex": "Min bror vill bli elektriker.",
+    "exAr": "أخي يريد أن يصبح كهربائياً.",
+    "exEn": "My brother wants to become an electrician."
+  },
+  {
+    "sv": "en dotter",
+    "ar": "ابنة",
+    "en": "a daughter",
+    "sw": "en dotter",
+    "ex": "Vår dotter tycker om att rita och sjunga.",
+    "exAr": "ابنتنا تحب الرسم والغناء.",
+    "exEn": "Our daughter likes to draw and sing."
+  },
+  {
+    "sv": "en familj",
+    "ar": "عائلة",
+    "en": "a family",
+    "sw": "en familj",
+    "ex": "Jag har en stor familj i Sverige.",
+    "exAr": "لدي عائلة كبيرة في السويد.",
+    "exEn": "I have a large family in Sweden."
+  },
+  {
+    "sv": "en farbror",
+    "ar": "عم",
+    "en": "paternal uncle",
+    "sw": "en farbror",
+    "ex": "Min farbror arbetar som läkare.",
+    "exAr": "عمي يعمل كطبيب.",
+    "exEn": "My uncle works as a doctor."
+  },
+  {
+    "sv": "en farfar",
+    "ar": "جد (أبو الأب)",
+    "en": "paternal grandfather",
+    "sw": "en farfar",
+    "ex": "Min farfar berättar många roliga historier.",
+    "exAr": "جدي (أبو أبي) يروي الكثير من القصص الممتعة.",
+    "exEn": "My grandfather tells many fun stories."
+  },
+  {
+    "sv": "en farmor",
+    "ar": "جدة (أم الأب)",
+    "en": "paternal grandmother",
+    "sw": "en farmor",
+    "ex": "Vi ringer till farmor varje söndag.",
+    "exAr": "نتصل بجدتي (أم أبي) كل يوم أحد.",
+    "exEn": "We call grandmother every Sunday."
+  },
+  {
+    "sv": "en faster",
+    "ar": "عمة",
+    "en": "paternal aunt",
+    "sw": "en faster",
+    "ex": "Min faster är en mycket snäll kvinna.",
+    "exAr": "عمتي امرأة لطيفة جداً.",
+    "exEn": "My aunt is a very kind woman."
+  },
+  {
+    "sv": "en fru",
+    "ar": "زوجة",
+    "en": "a wife",
+    "sw": "en fru",
+    "ex": "Hans fru studerar svenska på universitetet.",
+    "exAr": "زوجته تدرس اللغة السويدية في الجامعة.",
+    "exEn": "His wife studies Swedish at the university."
+  },
+  {
+    "sv": "en förälder",
+    "ar": "أحد الوالدين",
+    "en": "a parent",
+    "sw": "en förälder",
+    "ex": "Varje förälder är välkommen till festen på förskolan.",
+    "exAr": "كل ولي أمر مرحب به في الحفلة بالروضة.",
+    "exEn": "Every parent is welcome to the party at the preschool."
+  },
+  {
+    "sv": "en kusin",
+    "ar": "ابن/ابنة العم أو الخال",
+    "en": "a cousin",
+    "sw": "en kusin",
+    "ex": "Min kusin och jag studerar i samma klass.",
+    "exAr": "ابن عمي وأنا ندرس في نفس الصف.",
+    "exEn": "My cousin and I study in the same class."
+  },
+  {
+    "sv": "en lillebror",
+    "ar": "أخ أصغر",
+    "en": "a younger brother",
+    "sw": "en lillebror",
+    "ex": "Han hjälper sin lillebror med läxorna.",
+    "exAr": "هو يساعد أخاه الأصغر في الواجبات.",
+    "exEn": "He helps his younger brother with homework."
+  },
+  {
+    "sv": "en mamma",
+    "ar": "أم",
+    "en": "a mother / mom",
+    "sw": "en mamma",
+    "ex": "Min mamma lagar god mat varje dag.",
+    "exAr": "أمي تطبخ طعاماً لذيذاً كل يوم.",
+    "exEn": "My mom cooks delicious food every day."
+  },
+  {
+    "sv": "en man",
+    "ar": "رجل / زوج",
+    "en": "a man / husband",
+    "sw": "en man",
+    "ex": "Hennes man arbetar som ingenjör.",
+    "exAr": "زوجها يعمل كمهندس.",
+    "exEn": "Her husband works as an engineer."
+  },
+  {
+    "sv": "en morbror",
+    "ar": "خال",
+    "en": "maternal uncle",
+    "sw": "en morbror",
+    "ex": "Min morbror hjälper oss att flytta.",
+    "exAr": "خالي يساعدنا في الانتقال.",
+    "exEn": "My uncle helps us move."
+  },
+  {
+    "sv": "en morfar",
+    "ar": "جد (أبو الأم)",
+    "en": "maternal grandfather",
+    "sw": "en morfar",
+    "ex": "Min morfar är pensionär och gillar att promenera.",
+    "exAr": "جدي (أبو أمي) متقاعد ويحب المشي.",
+    "exEn": "My grandfather is retired and likes to walk."
+  },
+  {
+    "sv": "en mormor",
+    "ar": "جدة (أم الأم)",
+    "en": "maternal grandmother",
+    "sw": "en mormor",
+    "ex": "Min mormor bjuder alltid på kanelbullar.",
+    "exAr": "جدتي (أم أمي) تقدم دائماً لفائف القرفة.",
+    "exEn": "My grandmother always offers cinnamon buns."
+  },
+  {
+    "sv": "en moster",
+    "ar": "خالة",
+    "en": "maternal aunt",
+    "sw": "en moster",
+    "ex": "Min moster bor i ett fint radhus.",
+    "exAr": "خالتي تسكن في منزل متلاصق جميل.",
+    "exEn": "My aunt lives in a nice townhouse."
+  },
+  {
+    "sv": "en pappa",
+    "ar": "أب",
+    "en": "a father / dad",
+    "sw": "en pappa",
+    "ex": "Min pappa arbetar på en bilverkstad.",
+    "exAr": "أبي يعمل في ورشة سيارات.",
+    "exEn": "My dad works at a car repair shop."
+  },
+  {
+    "sv": "en släkt",
+    "ar": "عائلة ممتدة / أقارب",
+    "en": "extended family / relatives",
+    "sw": "en släkt",
+    "ex": "Hela släkten träffas till jul.",
+    "exAr": "جميع الأقارب يلتقون في عيد الميلاد.",
+    "exEn": "The whole extended family meets for Christmas."
+  },
+  {
+    "sv": "en son",
+    "ar": "ابن",
+    "en": "a son",
+    "sw": "en son",
+    "ex": "Deras son är duktig på fotboll.",
+    "exAr": "ابنهم بارع في كرة القدم.",
+    "exEn": "Their son is good at football."
+  },
+  {
+    "sv": "en syster",
+    "ar": "أخت",
+    "en": "a sister",
+    "sw": "en syster",
+    "ex": "Min syster längtar efter sommaren.",
+    "exAr": "أختي تشتاق إلى الصيف.",
+    "exEn": "My sister longs for summer."
+  },
+  {
+    "sv": "ett barn",
+    "ar": "طفل / أطفال",
+    "en": "a child / children",
+    "sw": "ett barn",
+    "ex": "De har två små barn som går i skolan.",
+    "exAr": "لديهم طفلان صغيران يذهبان إلى المدرسة.",
+    "exEn": "They have two small children who go to school."
+  },
+  {
+    "sv": "ett barnbarn",
+    "ar": "حفيد / حفيدة",
+    "en": "a grandchild",
+    "sw": "ett barnbarn",
+    "ex": "Hon hämtar sitt barnbarn på förskolan.",
+    "exAr": "هي تصطحب حفيدها من الروضة.",
+    "exEn": "She picks up her grandchild from preschool."
+  },
+  {
+    "sv": "ett syskon",
+    "ar": "أخ أو أخت (شقيق)",
+    "en": "a sibling",
+    "sw": "ett syskon",
+    "ex": "Har du några syskon i Sverige?",
+    "exAr": "هل لديك أي إخوة أو أخوات في السويد؟",
+    "exEn": "Do you have any siblings in Sweden?"
+  },
+  {
+    "sv": "farbröder",
+    "ar": "أعمام",
+    "en": "paternal uncles",
+    "sw": "farbröder",
+    "ex": "Alla mina farbröder spelar schack.",
+    "exAr": "جميع أعمامي يلعبون الشطرنج.",
+    "exEn": "All my uncles play chess."
+  },
+  {
+    "sv": "fastrar",
+    "ar": "عمات",
+    "en": "paternal aunts",
+    "sw": "fastrar",
+    "ex": "Mina fastrar dricker kaffe i trädgården.",
+    "exAr": "عماتي يشربن القهوة في الحديقة.",
+    "exEn": "My aunts are drinking coffee in the garden."
+  },
+  {
+    "sv": "föräldrar",
+    "ar": "والدان",
+    "en": "parents",
+    "sw": "föräldrar",
+    "ex": "Mina föräldrar bor i en lägenhet i centrum.",
+    "exAr": "والداي يسكنان في شقة في وسط المدينة.",
+    "exEn": "My parents live in an apartment downtown."
+  },
+  {
+    "sv": "gifter sig",
+    "ar": "يتزوج",
+    "en": "gets married",
+    "sw": "gifter sig",
+    "ex": "Min bästa vän gifter sig i Malmö i sommar.",
+    "exAr": "أفضل أصدقائي سيتزوج في مالمو هذا الصيف.",
+    "exEn": "My best friend is getting married in Malmö this summer."
+  },
+  {
+    "sv": "kusiner",
+    "ar": "أبناء/بنات العم أو الخال",
+    "en": "cousins",
+    "sw": "kusiner",
+    "ex": "Barnen leker med sina kusiner på gården.",
+    "exAr": "الأطفال يلعبون مع أبناء عمومتهم في الفناء.",
+    "exEn": "The children play with their cousins in the yard."
+  },
+  {
+    "sv": "morbröder",
+    "ar": "أخوال",
+    "en": "maternal uncles",
+    "sw": "morbröder",
+    "ex": "Han har två morbröder som bor utomlands.",
+    "exAr": "لديه خالان يسكنان في الخارج.",
+    "exEn": "He has two uncles who live abroad."
+  },
+  {
+    "sv": "mostrar",
+    "ar": "خالات",
+    "en": "maternal aunts",
+    "sw": "mostrar",
+    "ex": "Mina mostrar kommer på besök i sommar.",
+    "exAr": "خالاتي سيأتين للزيارة في الصيف.",
+    "exEn": "My aunts are coming to visit this summer."
+  },
+  {
+    "sv": "syskon",
+    "ar": "إخوة وأخوات",
+    "en": "siblings",
+    "sw": "syskon",
+    "ex": "Mina syskon och jag träffas ofta på helgen.",
+    "exAr": "أنا وإخوتي نلتقي كثيراً في عطلة نهاية الأسبوع.",
+    "exEn": "My siblings and I often meet on the weekend."
+  },
+  {
+    "sv": "systrar",
+    "ar": "أخوات",
+    "en": "sisters",
+    "sw": "systrar",
+    "ex": "Hennes systrar bor i Malmö.",
+    "exAr": "أخواتها يسكنّ في مالمو.",
+    "exEn": "Her sisters live in Malmö."
+  },
+  {
+    "sv": "söner",
+    "ar": "أبناء",
+    "en": "sons",
+    "sw": "söner",
+    "ex": "Båda sönerna studerar på gymnasiet.",
+    "exAr": "كلا الابنين يدرسان في المرحلة الثانوية.",
+    "exEn": "Both sons study at high school."
+  }
+]

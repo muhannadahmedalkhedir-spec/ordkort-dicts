@@ -1,0 +1,254 @@
+[
+  {
+    "sv": "arbetar",
+    "ar": "يعمل",
+    "en": "works",
+    "sw": "arbetar",
+    "ex": "Hon arbetar på ett sjukhus.",
+    "exAr": "هي تعمل في مستشفى.",
+    "exEn": "She works at a hospital."
+  },
+  {
+    "sv": "beställer",
+    "ar": "يطلب (في مطعم أو مقهى)",
+    "en": "orders",
+    "sw": "beställer",
+    "ex": "De beställer kaffe och en kanelbulle på kaféet.",
+    "exAr": "هم يطلبون قهوة ولفافة قرفة في المقهى.",
+    "exEn": "They order coffee and a cinnamon bun at the café."
+  },
+  {
+    "sv": "betalar",
+    "ar": "يدفع (مالاً)",
+    "en": "pays",
+    "sw": "betalar",
+    "ex": "Han betalar taxiföraren och springer till tåget.",
+    "exAr": "هو يدفع لسائق التاكسي ويركض إلى القطار.",
+    "exEn": "He pays the taxi driver and runs to the train."
+  },
+  {
+    "sv": "delar ut",
+    "ar": "يوزّع",
+    "en": "hands out / distributes",
+    "sw": "delar ut",
+    "ex": "Personalen delar ut mat och medicin.",
+    "exAr": "الموظفون يوزعون الطعام والدواء.",
+    "exEn": "The staff hands out food and medicine."
+  },
+  {
+    "sv": "dyr",
+    "ar": "غالٍ / مكلف",
+    "en": "expensive",
+    "sw": "dyr",
+    "ex": "Den här tröjan är fin men lite för dyr.",
+    "exAr": "هذه الكنزة جميلة ولكنها غالية بعض الشيء.",
+    "exEn": "This sweater is nice but a bit too expensive."
+  },
+  {
+    "sv": "el",
+    "ar": "كهرباء",
+    "en": "electricity",
+    "sw": "el",
+    "ex": "Vi behöver el för att tända lamporna.",
+    "exAr": "نحتاج إلى الكهرباء لإشعال المصابيح.",
+    "exEn": "We need electricity to turn on the lights."
+  },
+  {
+    "sv": "en affär",
+    "ar": "متجر / محل",
+    "en": "a shop / store",
+    "sw": "en affär",
+    "ex": "Det finns en bra affär nära lägenheten.",
+    "exAr": "يوجد متجر جيد بالقرب من الشقة.",
+    "exEn": "There is a good shop near the apartment."
+  },
+  {
+    "sv": "en bilverkstad",
+    "ar": "ورشة تصليح سيارات",
+    "en": "a car repair shop",
+    "sw": "en bilverkstad",
+    "ex": "Bilen lagas på en bilverkstad.",
+    "exAr": "يتم تصليح السيارة في ورشة سيارات.",
+    "exEn": "The car is repaired at a car workshop."
+  },
+  {
+    "sv": "en elektriker",
+    "ar": "كهربائي",
+    "en": "an electrician",
+    "sw": "en elektriker",
+    "ex": "En elektriker arbetar med el i hus.",
+    "exAr": "الكهربائي يعمل في تمديدات الكهرباء في المنازل.",
+    "exEn": "An electrician works with electricity in houses."
+  },
+  {
+    "sv": "en forskare",
+    "ar": "باحث / عالِم",
+    "en": "a researcher / scientist",
+    "sw": "en forskare",
+    "ex": "Forskaren varnar för klimatförändringar.",
+    "exAr": "الباحث يحذّر من التغيرات المناخية.",
+    "exEn": "The researcher warns about climate change."
+  },
+  {
+    "sv": "en frisör",
+    "ar": "مصفف شعر / حلاق",
+    "en": "a hairdresser / barber",
+    "sw": "en frisör",
+    "ex": "Frisören jobbar på en salong i centrum.",
+    "exAr": "مصفف الشعر يعمل في صالون بوسط المدينة.",
+    "exEn": "The hairdresser works at a salon downtown."
+  },
+  {
+    "sv": "en hemtjänst",
+    "ar": "الرعاية المنزلية لكبار السن",
+    "en": "home care service",
+    "sw": "en hemtjänst",
+    "ex": "Hon arbetar i hemtjänsten och hjälper gamla människor.",
+    "exAr": "هي تعمل في الرعاية المنزلية وتساعد كبار السن.",
+    "exEn": "She works in home care and helps elderly people."
+  },
+  {
+    "sv": "en ingenjör",
+    "ar": "مهندس",
+    "en": "an engineer",
+    "sw": "en ingenjör",
+    "ex": "Förut arbetade han som ingenjör.",
+    "exAr": "في السابق كان يعمل كمهندس.",
+    "exEn": "Previously he worked as an engineer."
+  },
+  {
+    "sv": "en kassa",
+    "ar": "صندوق الدفع (الكاشير)",
+    "en": "a checkout / cash register",
+    "sw": "en kassa",
+    "ex": "Hon betalar sina varor i kassan.",
+    "exAr": "هي تدفع ثمن مشترياتها عند صندوق الدفع.",
+    "exEn": "She pays for her goods at the checkout."
+  },
+  {
+    "sv": "en korg",
+    "ar": "سلّة (تسوق)",
+    "en": "a basket",
+    "sw": "en korg",
+    "ex": "Hon lägger smör och ost i sin korg.",
+    "exAr": "هي تضع الزبدة والجبن في سلتها.",
+    "exEn": "She puts butter and cheese in her basket."
+  },
+  {
+    "sv": "en kund",
+    "ar": "زبون / عميل",
+    "en": "a customer / client",
+    "sw": "en kund",
+    "ex": "Kunden är mycket nöjd med sin nya frisyr.",
+    "exAr": "الزبون راضٍ جداً عن قصة شعره الجديدة.",
+    "exEn": "The customer is very happy with their new haircut."
+  },
+  {
+    "sv": "en mataffär",
+    "ar": "سوبر ماركت / متجر مواد غذائية",
+    "en": "a grocery store",
+    "sw": "en mataffär",
+    "ex": "Jag går till mataffären för att handla mjölk och bröd.",
+    "exAr": "أذهب إلى السوبر ماركت لشراء الحليب والخبز.",
+    "exEn": "I go to the grocery store to buy milk and bread."
+  },
+  {
+    "sv": "en pensionär",
+    "ar": "متقاعد",
+    "en": "a pensioner / retiree",
+    "sw": "en pensionär",
+    "ex": "Som pensionär har han tid att träna på morgonen.",
+    "exAr": "كمتقاعد لديه وقت للتمرن في الصباح.",
+    "exEn": "As a retiree he has time to work out in the morning."
+  },
+  {
+    "sv": "en personal",
+    "ar": "طاقم العمل / موظفون",
+    "en": "staff / personnel",
+    "sw": "en personal",
+    "ex": "Personalen i affären är trevlig och hjälpsam.",
+    "exAr": "الموظفون في المتجر لطفاء ومتعاونون.",
+    "exEn": "The staff in the store is nice and helpful."
+  },
+  {
+    "sv": "en politiker",
+    "ar": "سياسي",
+    "en": "a politician",
+    "sw": "en politiker",
+    "ex": "Politikerna diskuterar miljöfrågor i riksdagen.",
+    "exAr": "السياسيون يناقشون قضايا البيئة في البرلمان.",
+    "exEn": "The politicians discuss environmental issues in parliament."
+  },
+  {
+    "sv": "en salong",
+    "ar": "صالون تجميل أو حلاقة",
+    "en": "a salon",
+    "sw": "en salong",
+    "ex": "Salongen stänger klockan sex på kvällen.",
+    "exAr": "يغلق الصالون الساعة السادسة مساءً.",
+    "exEn": "The salon closes at six in the evening."
+  },
+  {
+    "sv": "en vara",
+    "ar": "سلعة / منتج",
+    "en": "a product / item / good",
+    "sw": "en vara",
+    "ex": "Varje vara har en prislapp.",
+    "exAr": "كل سلعة عليها بطاقة سعر.",
+    "exEn": "Every product has a price tag."
+  },
+  {
+    "sv": "ett jobb",
+    "ar": "عمل / وظيفة",
+    "en": "a job",
+    "sw": "ett jobb",
+    "ex": "Han söker ett nytt jobb i Sverige.",
+    "exAr": "هو يبحث عن عمل جديد في السويد.",
+    "exEn": "He is looking for a new job in Sweden."
+  },
+  {
+    "sv": "förut",
+    "ar": "سابقاً / من قبل",
+    "en": "previously / before",
+    "sw": "förut",
+    "ex": "Förut bodde vi i en liten by.",
+    "exAr": "في السابق كنا نسكن في قرية صغيرة.",
+    "exEn": "Previously we lived in a small village."
+  },
+  {
+    "sv": "har råd",
+    "ar": "يستطيع تحمّل التكلفة",
+    "en": "can afford",
+    "sw": "har råd",
+    "ex": "Jag har inte råd att köpa en dyr flygbiljett nu.",
+    "exAr": "لا أستطيع تحمّل تكلفة شراء تذكرة طيران غالية الآن.",
+    "exEn": "I cannot afford to buy an expensive flight ticket now."
+  },
+  {
+    "sv": "jobbar",
+    "ar": "يعمل / يشتغل",
+    "en": "works",
+    "sw": "jobbar",
+    "ex": "Han jobbar extra på kvällar och helger.",
+    "exAr": "هو يعمل عملاً إضافياً في المساء وعطلات نهاية الأسبوع.",
+    "exEn": "He works extra on evenings and weekends."
+  },
+  {
+    "sv": "klipper",
+    "ar": "يقصّ",
+    "en": "cuts (with scissors)",
+    "sw": "klipper",
+    "ex": "Hon klipper kundens hår mycket noggrant.",
+    "exAr": "هي تقص شعر الزبون بعناية فائقة.",
+    "exEn": "She cuts the customer's hair very carefully."
+  },
+  {
+    "sv": "köper",
+    "ar": "يشتري",
+    "en": "buys",
+    "sw": "köper",
+    "ex": "Vi köper färska grönsaker varje vecka.",
+    "exAr": "نشتري خضروات طازجة كل أسبوع.",
+    "exEn": "We buy fresh vegetables every week."
+  }
+]
