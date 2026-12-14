@@ -23,6 +23,12 @@
               "sw": "Bästa vänner",
               "count": 17,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/courses/sv-b-basta-vanner.json"
+            },
+            {
+              "id": "sv-b-yohannes-nya-liv",
+              "sw": "Yohannes nya liv",
+              "count": 42,
+              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/courses/sv-b-yohannes-nya-liv.json"
             }
           ]
         }
