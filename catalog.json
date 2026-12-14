@@ -2,15 +2,15 @@
   "sv": [
     {
       "id": "sfi-b",
-      "ar": "مقرر SFI B (المرحلة ب)",
-      "en": "Course SFI B",
-      "sw": "Kurs SFI B",
+      "sw": "SFI B",
+      "en": "SFI B",
+      "ar": "SFI B",
       "books": [
         {
           "id": "sprakvagen-b",
-          "ar": "كتاب Språkvägen SFI B",
-          "en": "Book: Språkvägen SFI B",
-          "sw": "Bok: Språkvägen SFI B",
+          "sw": "Språkvägen SFI B",
+          "en": "Språkvägen SFI B",
+          "ar": "Språkvägen SFI B",
           "topics": [
             {
               "id": "sv-b-stressig-dag",
