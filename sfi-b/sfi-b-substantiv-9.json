@@ -1,0 +1,250 @@
+[
+  {
+    "sv": "trafik",
+    "ar": "حركة المرور",
+    "en": "traffic",
+    "ex": "Det är mycket trafik på morgonen.",
+    "exAr": "توجد حركة مرور كثيفة في الصباح.",
+    "exEn": "There is heavy traffic in the morning."
+  },
+  {
+    "sv": "en trea",
+    "ar": "شقة من ثلاث غرف ومطبخ",
+    "en": "a 3-room apartment",
+    "ex": "Familjen väljer en trea utanför centrum.",
+    "exAr": "العائلة تختار شقة من ثلاث غرف خارج المركز.",
+    "exEn": "The family chooses a three-room apartment outside the center."
+  },
+  {
+    "sv": "ett träd",
+    "ar": "شجرة",
+    "en": "a tree",
+    "ex": "Träden byter färg från grönt till gult.",
+    "exAr": "الأشجار تغير لونها من الأخضر إلى الأصفر.",
+    "exEn": "The trees change color from green to yellow."
+  },
+  {
+    "sv": "en tröja",
+    "ar": "كنزة / بلوزة",
+    "en": "a sweater / jumper",
+    "ex": "Hon köper en ny tröja i affären.",
+    "exAr": "هي تشتري كنزة جديدة من المتجر.",
+    "exEn": "She buys a new sweater in the store."
+  },
+  {
+    "sv": "tänder",
+    "ar": "أسنان",
+    "en": "teeth",
+    "ex": "Borsta dina tänder morgon och kväll.",
+    "exAr": "نظف أسنانك صباحاً ومساءً.",
+    "exEn": "Brush your teeth morning and evening."
+  },
+  {
+    "sv": "en tå",
+    "ar": "إصبع القدم",
+    "en": "a toe",
+    "ex": "Han slog i sin tå i dörren.",
+    "exAr": "اصطدم إصبعه بالباب.",
+    "exEn": "He stubbed his toe against the door."
+  },
+  {
+    "sv": "ett tåg",
+    "ar": "قطار",
+    "en": "a train",
+    "ex": "Tåget till Göteborg går klockan åtta.",
+    "exAr": "القطار إلى يوتوبوري ينطلق الساعة الثامنة.",
+    "exEn": "The train to Gothenburg leaves at eight o'clock."
+  },
+  {
+    "sv": "en tågstation",
+    "ar": "محطة قطار",
+    "en": "a train station",
+    "ex": "Hunden väntar på sin ägare vid tågstationen.",
+    "exAr": "الكلب ينتظر صاحبه عند محطة القطار.",
+    "exEn": "The dog waits for its owner at the train station."
+  },
+  {
+    "sv": "tår",
+    "ar": "أصابع القدم",
+    "en": "toes",
+    "ex": "Människan har tio tår.",
+    "exAr": "الإنسان لديه عشرة أصابع في القدمين.",
+    "exEn": "A human has ten toes."
+  },
+  {
+    "sv": "ett universitet",
+    "ar": "جامعة",
+    "en": "a university",
+    "ex": "Han studerar på ett universitet i Japan.",
+    "exAr": "هو يدرس في جامعة في اليابان.",
+    "exEn": "He studies at a university in Japan."
+  },
+  {
+    "sv": "en utbildning",
+    "ar": "تعليم / تدريب مهني",
+    "en": "an education / training",
+    "ex": "Det är en bra utbildning för att få jobb.",
+    "exAr": "إنه تعليم جيد للحصول على عمل.",
+    "exEn": "It is a good education to get a job."
+  },
+  {
+    "sv": "ett utsläpp",
+    "ar": "انبعاث / تلوث",
+    "en": "an emission",
+    "ex": "Världen behöver minska sina utsläpp.",
+    "exAr": "يحتاج العالم إلى تقليل انبعاثاته.",
+    "exEn": "The world needs to reduce its emissions."
+  },
+  {
+    "sv": "vantar",
+    "ar": "قفازات",
+    "en": "mittens / gloves",
+    "ex": "Vi behöver varma vantar när det snöar.",
+    "exAr": "نحتاج إلى قفازات دافئة عندما يتساقط الثلج.",
+    "exEn": "We need warm mittens when it snows."
+  },
+  {
+    "sv": "en vara",
+    "ar": "سلعة / منتج",
+    "en": "a product / item / good",
+    "ex": "Varje vara har en prislapp.",
+    "exAr": "كل سلعة عليها بطاقة سعر.",
+    "exEn": "Every product has a price tag."
+  },
+  {
+    "sv": "en vardag",
+    "ar": "يوم عمل عادي (أيام الأسبوع)",
+    "en": "a weekday / everyday life",
+    "ex": "På en vanlig vardag går vi upp klockan sju.",
+    "exAr": "في يوم العمل العادي نستيقظ الساعة السابعة.",
+    "exEn": "On an ordinary weekday we get up at seven."
+  },
+  {
+    "sv": "ett vardagsrum",
+    "ar": "غرفة المعيشة",
+    "en": "a living room",
+    "ex": "Familjen tittar på teve i vardagsrummet.",
+    "exAr": "العائلة تشاهد التلفاز في غرفة المعيشة.",
+    "exEn": "The family watches TV in the living room."
+  },
+  {
+    "sv": "en vecka",
+    "ar": "أسبوع",
+    "en": "a week",
+    "ex": "Det går sju dagar på en vecka.",
+    "exAr": "يوجد سبعة أيام في الأسبوع.",
+    "exEn": "There are seven days in a week."
+  },
+  {
+    "sv": "en villa",
+    "ar": "فيلا / بيت مستقل",
+    "en": "a detached house / villa",
+    "ex": "Familjen drömmer om att köpa en villa.",
+    "exAr": "العائلة تحلم بشراء فيلا مستقلة.",
+    "exEn": "The family dreams of buying a detached house."
+  },
+  {
+    "sv": "en vinter",
+    "ar": "شتاء",
+    "en": "a winter",
+    "ex": "Vintern i norra Sverige är kall och mörk.",
+    "exAr": "الشتاء في شمال السويد بارد ومظلم.",
+    "exEn": "Winter in northern Sweden is cold and dark."
+  },
+  {
+    "sv": "ett väder",
+    "ar": "طقس",
+    "en": "weather",
+    "ex": "Vi pratar ofta om vädret i Sverige.",
+    "exAr": "نتحدث كثيراً عن الطقس في السويد.",
+    "exEn": "We often talk about the weather in Sweden."
+  },
+  {
+    "sv": "en väska",
+    "ar": "حقيبة",
+    "en": "a bag",
+    "ex": "Han glömde sin väska på bussen.",
+    "exAr": "نسي حقيبته في الحافلة.",
+    "exEn": "He forgot his bag on the bus."
+  },
+  {
+    "sv": "en våning",
+    "ar": "طابق",
+    "en": "a floor / story",
+    "ex": "Lägenheten ligger på tredje våningen.",
+    "exAr": "تقع الشقة في الطابق الثالث.",
+    "exEn": "The apartment is on the third floor."
+  },
+  {
+    "sv": "en vår",
+    "ar": "ربيع",
+    "en": "a spring",
+    "ex": "På våren smälter snön och fåglarna sjunger.",
+    "exAr": "في الربيع يذوب الثلج وتغرد الطيور.",
+    "exEn": "In spring the snow melts and the birds sing."
+  },
+  {
+    "sv": "en ägare",
+    "ar": "مالك / صاحب",
+    "en": "an owner",
+    "ex": "Hunden var trogen sin ägare i många år.",
+    "exAr": "كان الكلب وفياً لصاحبه لسنوات عديدة.",
+    "exEn": "The dog was loyal to its owner for many years."
+  },
+  {
+    "sv": "ett år",
+    "ar": "سنة / عام",
+    "en": "a year",
+    "ex": "Ett år har tolv månader.",
+    "exAr": "السنة فيها اثنا عشر شهراً.",
+    "exEn": "A year has twelve months."
+  },
+  {
+    "sv": "en årskurs",
+    "ar": "صف دراسي / سنة دراسية",
+    "en": "a grade / school year",
+    "ex": "Hon går i årskurs nio.",
+    "exAr": "هي في الصف التاسع.",
+    "exEn": "She is in the ninth grade."
+  },
+  {
+    "sv": "en årstid",
+    "ar": "فصل من فصول السنة",
+    "en": "a season",
+    "ex": "Sommaren är min favoritårstid.",
+    "exAr": "الصيف هو فصلي المفضل.",
+    "exEn": "Summer is my favorite season."
+  },
+  {
+    "sv": "ett öga",
+    "ar": "عين",
+    "en": "an eye",
+    "ex": "Mitt vänstra öga kliar på våren.",
+    "exAr": "عيني اليسرى تحكني في الربيع.",
+    "exEn": "My left eye itches in spring."
+  },
+  {
+    "sv": "ögon",
+    "ar": "عيون",
+    "en": "eyes",
+    "ex": "Hon har vackra bruna ögon.",
+    "exAr": "لديها عيون بنية جميلة.",
+    "exEn": "She has beautiful brown eyes."
+  },
+  {
+    "sv": "ett öra",
+    "ar": "أذن",
+    "en": "an ear",
+    "ex": "Barnet har ont i ett öra.",
+    "exAr": "الطفل لديه ألم في أذنه.",
+    "exEn": "The child has an earache."
+  },
+  {
+    "sv": "öron",
+    "ar": "آذان",
+    "en": "ears",
+    "ex": "Vi lyssnar med våra öron.",
+    "exAr": "نحن نستمع بآذاننا.",
+    "exEn": "We listen with our ears."
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "sv": "böcker",
+    "ar": "كتب",
+    "en": "books",
+    "ex": "Det finns många böcker på biblioteket.",
+    "exAr": "يوجد العديد من الكتب في المكتبة.",
+    "exEn": "There are many books in the library."
+  },
+  {
+    "sv": "ett centrum",
+    "ar": "وسط المدينة (المركز)",
+    "en": "a city center / downtown",
+    "ex": "Vi fikar på ett kafé i centrum.",
+    "exAr": "نتناول القهوة في مقهى بوسط المدينة.",
+    "exEn": "We have fika at a café downtown."
+  },
+  {
+    "sv": "Chile",
+    "ar": "تشيلي",
+    "en": "Chile",
+    "ex": "Han flyttade från Chile till Sverige.",
+    "exAr": "انتقل من تشيلي إلى السويد.",
+    "exEn": "He moved from Chile to Sweden."
+  },
+  {
+    "sv": "en dag",
+    "ar": "يوم",
+    "en": "a day",
+    "ex": "Idag är det en vacker dag.",
+    "exAr": "اليوم هو يوم جميل.",
+    "exEn": "Today is a beautiful day."
+  },
+  {
+    "sv": "en dam",
+    "ar": "سيدة",
+    "en": "a lady",
+    "ex": "En äldre dam sitter på bänken i parken.",
+    "exAr": "سيدة مسنة تجلس على المقعد في الحديقة.",
+    "exEn": "An elderly lady sits on the bench in the park."
+  },
+  {
+    "sv": "december",
+    "ar": "شهر ديسمبر (كانون الأول)",
+    "en": "December",
+    "ex": "I december firar många jul i Sverige.",
+    "exAr": "في ديسمبر يحتفل الكثيرون بعيد الميلاد في السويد.",
+    "exEn": "In December many celebrate Christmas in Sweden."
+  },
+  {
+    "sv": "ett dilemma",
+    "ar": "معضلة / حيرة",
+    "en": "a dilemma",
+    "ex": "Hon har ett svårt dilemma och vet inte vad hon ska välja.",
+    "exAr": "لديها معضلة صعبة ولا تعرف ماذا تختار.",
+    "exEn": "She has a difficult dilemma and doesn't know what to choose."
+  },
+  {
+    "sv": "ett djur",
+    "ar": "حيوان",
+    "en": "an animal",
+    "ex": "Vi måste skydda naturen och alla djur.",
+    "exAr": "يجب أن نحمي الطبيعة وجميع الحيوانات.",
+    "exEn": "We must protect nature and all animals."
+  },
+  {
+    "sv": "en dotter",
+    "ar": "ابنة",
+    "en": "a daughter",
+    "ex": "Vår dotter tycker om att rita och sjunga.",
+    "exAr": "ابنتنا تحب الرسم والغناء.",
+    "exEn": "Our daughter likes to draw and sing."
+  },
+  {
+    "sv": "en dröm",
+    "ar": "حلم",
+    "en": "a dream",
+    "ex": "Att arbeta som brandman är hans stora dröm.",
+    "exAr": "العمل كرجل إطفاء هو حلمه الكبير.",
+    "exEn": "Working as a firefighter is his big dream."
+  },
+  {
+    "sv": "en dörr",
+    "ar": "باب",
+    "en": "a door",
+    "ex": "Hon låser dörren när hon går hemifrån.",
+    "exAr": "هي تقفل الباب عندما تغادر المنزل.",
+    "exEn": "She locks the door when she leaves home."
+  },
+  {
+    "sv": "döttrar",
+    "ar": "بنات",
+    "en": "daughters",
+    "ex": "Hon har tre döttrar som bor i Göteborg.",
+    "exAr": "لديها ثلاث بنات يسكنّ في يوتوبوري.",
+    "exEn": "She has three daughters who live in Gothenburg."
+  },
+  {
+    "sv": "en eftermiddag",
+    "ar": "بعد الظهر",
+    "en": "an afternoon",
+    "ex": "På eftermiddagen hämtar hon sina barn.",
+    "exAr": "في فترة بعد الظهر تصطحب أطفالها.",
+    "exEn": "In the afternoon she picks up her children."
+  },
+  {
+    "sv": "el",
+    "ar": "كهرباء",
+    "en": "electricity",
+    "ex": "Vi behöver el för att tända lamporna.",
+    "exAr": "نحتاج إلى الكهرباء لإشعال المصابيح.",
+    "exEn": "We need electricity to turn on the lights."
+  },
+  {
+    "sv": "en elektriker",
+    "ar": "كهربائي",
+    "en": "an electrician",
+    "ex": "En elektriker arbetar med el i hus.",
+    "exAr": "الكهربائي يعمل في تمديدات الكهرباء في المنازل.",
+    "exEn": "An electrician works with electricity in houses."
+  },
+  {
+    "sv": "en elev",
+    "ar": "تلميذ / طالب",
+    "en": "a student / pupil",
+    "ex": "Varje elev lämnar in sin mobil före lektionen.",
+    "exAr": "كل طالب يسلّم هاتفه قبل الحصة.",
+    "exEn": "Every student hands in their phone before the lesson."
+  },
+  {
+    "sv": "en etta",
+    "ar": "شقة من غرفة ومطبخ",
+    "en": "a studio / 1-room apartment",
+    "ex": "En etta passar bra för en person.",
+    "exAr": "الشقة ذات الغرفة الواحدة تناسب شخصاً واحداً.",
+    "exEn": "A one-room apartment suits one person well."
+  },
+  {
+    "sv": "en familj",
+    "ar": "عائلة",
+    "en": "a family",
+    "ex": "Jag har en stor familj i Sverige.",
+    "exAr": "لدي عائلة كبيرة في السويد.",
+    "exEn": "I have a large family in Sweden."
+  },
+  {
+    "sv": "en farbror",
+    "ar": "عم",
+    "en": "paternal uncle",
+    "ex": "Min farbror arbetar som läkare.",
+    "exAr": "عمي يعمل كطبيب.",
+    "exEn": "My uncle works as a doctor."
+  },
+  {
+    "sv": "farbröder",
+    "ar": "أعمام",
+    "en": "paternal uncles",
+    "ex": "Alla mina farbröder spelar schack.",
+    "exAr": "جميع أعمامي يلعبون الشطرنج.",
+    "exEn": "All my uncles play chess."
+  },
+  {
+    "sv": "en farfar",
+    "ar": "جد (أبو الأب)",
+    "en": "paternal grandfather",
+    "ex": "Min farfar berättar många roliga historier.",
+    "exAr": "جدي (أبو أبي) يروي الكثير من القصص الممتعة.",
+    "exEn": "My grandfather tells many fun stories."
+  },
+  {
+    "sv": "en farmor",
+    "ar": "جدة (أم الأب)",
+    "en": "paternal grandmother",
+    "ex": "Vi ringer till farmor varje söndag.",
+    "exAr": "نتصل بجدتي (أم أبي) كل يوم أحد.",
+    "exEn": "We call grandmother every Sunday."
+  },
+  {
+    "sv": "en faster",
+    "ar": "عمة",
+    "en": "paternal aunt",
+    "ex": "Min faster är en mycket snäll kvinna.",
+    "exAr": "عمتي امرأة لطيفة جداً.",
+    "exEn": "My aunt is a very kind woman."
+  },
+  {
+    "sv": "fastrar",
+    "ar": "عمات",
+    "en": "paternal aunts",
+    "ex": "Mina fastrar dricker kaffe i trädgården.",
+    "exAr": "عماتي يشربن القهوة في الحديقة.",
+    "exEn": "My aunts are drinking coffee in the garden."
+  },
+  {
+    "sv": "feber",
+    "ar": "حمى / حرارة",
+    "en": "fever",
+    "ex": "Hon har hög feber och ligger i sängen.",
+    "exAr": "لديها حرارة مرتفعة وتستلقي في السرير.",
+    "exEn": "She has a high fever and is lying in bed."
+  },
+  {
+    "sv": "en fest",
+    "ar": "حفلة",
+    "en": "a party / celebration",
+    "ex": "Förskolan har en fest för barn och föräldrar.",
+    "exAr": "الروضة تقيم حفلة للأطفال وأولياء الأمور.",
+    "exEn": "The preschool has a party for children and parents."
+  },
+  {
+    "sv": "en film",
+    "ar": "فيلم",
+    "en": "a movie / film",
+    "ex": "Vi ser en svensk film på teven.",
+    "exAr": "نشاهد فيلماً سويدياً على التلفاز.",
+    "exEn": "We watch a Swedish movie on TV."
+  },
+  {
+    "sv": "ett finger",
+    "ar": "إصبع اليد",
+    "en": "a finger",
+    "ex": "Hon har en vacker ring på sitt finger.",
+    "exAr": "لديها خاتم جميل في إصبعها.",
+    "exEn": "She has a beautiful ring on her finger."
+  },
+  {
+    "sv": "fingrar",
+    "ar": "أصابع اليد",
+    "en": "fingers",
+    "ex": "Mina fingrar är kalla på vintern.",
+    "exAr": "أصابعي باردة في الشتاء.",
+    "exEn": "My fingers are cold in winter."
+  },
+  {
+    "sv": "ett flerbostadshus",
+    "ar": "عمارة سكنية",
+    "en": "an apartment building",
+    "ex": "Många bor i ett flerbostadshus i staden.",
+    "exAr": "الكثيرون يسكنون في عمارة سكنية في المدينة.",
+    "exEn": "Many live in an apartment building in the city."
+  },
+  {
+    "sv": "en flygbiljett",
+    "ar": "تذكرة طيران",
+    "en": "a flight ticket",
+    "ex": "En flygbiljett i december är ofta dyr.",
+    "exAr": "تذكرة الطيران في ديسمبر غالباً ما تكون غالية.",
+    "exEn": "A flight ticket in December is often expensive."
+  },
+  {
+    "sv": "en flygresa",
+    "ar": "رحلة جوية (بالطائرة)",
+    "en": "a flight",
+    "ex": "En flygresa till Thailand tar många timmar.",
+    "exAr": "الرحلة الجوية إلى تايلاند تستغرق ساعات طويلة.",
+    "exEn": "A flight to Thailand takes many hours."
+  }
+]

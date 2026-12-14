@@ -1,0 +1,250 @@
+[
+  {
+    "sv": "Malmö",
+    "ar": "مدينة مالمو",
+    "en": "Malmö",
+    "ex": "Malmö ligger i södra Sverige.",
+    "exAr": "تقع مالمو في جنوب السويد.",
+    "exEn": "Malmö is located in southern Sweden."
+  },
+  {
+    "sv": "en mamma",
+    "ar": "أم",
+    "en": "a mother / mom",
+    "ex": "Min mamma lagar god mat varje dag.",
+    "exAr": "أمي تطبخ طعاماً لذيذاً كل يوم.",
+    "exEn": "My mom cooks delicious food every day."
+  },
+  {
+    "sv": "en man",
+    "ar": "رجل / زوج",
+    "en": "a man / husband",
+    "ex": "Hennes man arbetar som ingenjör.",
+    "exAr": "زوجها يعمل كمهندس.",
+    "exEn": "Her husband works as an engineer."
+  },
+  {
+    "sv": "mars",
+    "ar": "شهر مارس (آذار)",
+    "en": "March",
+    "ex": "I mars börjar solen värma lite mer.",
+    "exAr": "في شهر مارس تبدأ الشمس بالتدفئة أكثر قليلاً.",
+    "exEn": "In March the sun starts warming a bit more."
+  },
+  {
+    "sv": "mat",
+    "ar": "طعام",
+    "en": "food",
+    "ex": "Svensk mat är enkel och god.",
+    "exAr": "الطعام السويدي بسيط ولذيذ.",
+    "exEn": "Swedish food is simple and tasty."
+  },
+  {
+    "sv": "en mataffär",
+    "ar": "سوبر ماركت / متجر مواد غذائية",
+    "en": "a grocery store",
+    "ex": "Jag går till mataffären för att handla mjölk och bröd.",
+    "exAr": "أذهب إلى السوبر ماركت لشراء الحليب والخبز.",
+    "exEn": "I go to the grocery store to buy milk and bread."
+  },
+  {
+    "sv": "en matsal",
+    "ar": "قاعة الطعام (في المدرسة)",
+    "en": "a dining hall / cafeteria",
+    "ex": "Vi äter lunch i skolans matsal.",
+    "exAr": "نتناول الغداء في قاعة طعام المدرسة.",
+    "exEn": "We eat lunch in the school dining hall."
+  },
+  {
+    "sv": "medicin",
+    "ar": "دواء",
+    "en": "medicine",
+    "ex": "Hon tar sin medicin varje morgon.",
+    "exAr": "هي تأخذ دواءها كل صباح.",
+    "exEn": "She takes her medicine every morning."
+  },
+  {
+    "sv": "en miljö",
+    "ar": "بيئة",
+    "en": "an environment",
+    "ex": "Ungdomar är ofta oroliga för miljön.",
+    "exAr": "الشباب غالباً ما يكونون قلقين بشأن البيئة.",
+    "exEn": "Young people are often worried about the environment."
+  },
+  {
+    "sv": "en minut",
+    "ar": "دقيقة",
+    "en": "a minute",
+    "ex": "Bussen kommer om en minut.",
+    "exAr": "الحافلة ستصل خلال دقيقة.",
+    "exEn": "The bus arrives in one minute."
+  },
+  {
+    "sv": "mjölk",
+    "ar": "حليب",
+    "en": "milk",
+    "ex": "Hon har lite mjölk i sitt kaffe.",
+    "exAr": "هي تضع القليل من الحليب في قهوتها.",
+    "exEn": "She puts a little milk in her coffee."
+  },
+  {
+    "sv": "en mobil",
+    "ar": "هاتف محمول (موبايل)",
+    "en": "a mobile phone",
+    "ex": "Hon hittade sin mobil i väskan.",
+    "exAr": "وجدت هاتفها المحمول في الحقيبة.",
+    "exEn": "She found her mobile phone in the bag."
+  },
+  {
+    "sv": "en morbror",
+    "ar": "خال",
+    "en": "maternal uncle",
+    "ex": "Min morbror hjälper oss att flytta.",
+    "exAr": "خالي يساعدنا في الانتقال.",
+    "exEn": "My uncle helps us move."
+  },
+  {
+    "sv": "morbröder",
+    "ar": "أخوال",
+    "en": "maternal uncles",
+    "ex": "Han har två morbröder som bor utomlands.",
+    "exAr": "لديه خالان يسكنان في الخارج.",
+    "exEn": "He has two uncles who live abroad."
+  },
+  {
+    "sv": "en morfar",
+    "ar": "جد (أبو الأم)",
+    "en": "maternal grandfather",
+    "ex": "Min morfar är pensionär och gillar att promenera.",
+    "exAr": "جدي (أبو أمي) متقاعد ويحب المشي.",
+    "exEn": "My grandfather is retired and likes to walk."
+  },
+  {
+    "sv": "en morgon",
+    "ar": "صباح",
+    "en": "a morning",
+    "ex": "God morgon! Hur mår du idag?",
+    "exAr": "صباح الخير! كيف حالك اليوم؟",
+    "exEn": "Good morning! How are you today?"
+  },
+  {
+    "sv": "en mormor",
+    "ar": "جدة (أم الأم)",
+    "en": "maternal grandmother",
+    "ex": "Min mormor bjuder alltid på kanelbullar.",
+    "exAr": "جدتي (أم أمي) تقدم دائماً لفائف القرفة.",
+    "exEn": "My grandmother always offers cinnamon buns."
+  },
+  {
+    "sv": "en moster",
+    "ar": "خالة",
+    "en": "maternal aunt",
+    "ex": "Min moster bor i ett fint radhus.",
+    "exAr": "خالتي تسكن في منزل متلاصق جميل.",
+    "exEn": "My aunt lives in a nice townhouse."
+  },
+  {
+    "sv": "mostrar",
+    "ar": "خالات",
+    "en": "maternal aunts",
+    "ex": "Mina mostrar kommer på besök i sommar.",
+    "exAr": "خالاتي سيأتين للزيارة في الصيف.",
+    "exEn": "My aunts are coming to visit this summer."
+  },
+  {
+    "sv": "en mun",
+    "ar": "فم",
+    "en": "a mouth",
+    "ex": "Öppna munnen hos tandläkaren.",
+    "exAr": "افتح فمك عند طبيب الأسنان.",
+    "exEn": "Open your mouth at the dentist."
+  },
+  {
+    "sv": "en människa",
+    "ar": "إنسان / شخص",
+    "en": "a human / person",
+    "ex": "Varje människa behöver vänner och trygghet.",
+    "exAr": "كل إنسان يحتاج إلى أصدقاء وأمان.",
+    "exEn": "Every human being needs friends and security."
+  },
+  {
+    "sv": "en månad",
+    "ar": "شهر",
+    "en": "a month",
+    "ex": "De har bott i Sverige i en månad.",
+    "exAr": "لقد سكنوا في السويد لمدة شهر.",
+    "exEn": "They have lived in Sweden for a month."
+  },
+  {
+    "sv": "en mössa",
+    "ar": "قبعة شتوية",
+    "en": "a beanie / winter hat",
+    "ex": "Barnet har en röd mössa på huvudet.",
+    "exAr": "الطفل يرتدي قبعة حمراء على رأسه.",
+    "exEn": "The child has a red hat on the head."
+  },
+  {
+    "sv": "november",
+    "ar": "شهر نوفمبر (تشرين الثاني)",
+    "en": "November",
+    "ex": "November är ofta en mörk och regnig månad.",
+    "exAr": "نوفمبر غالباً ما يكون شهراً مظلماً وممطراً.",
+    "exEn": "November is often a dark and rainy month."
+  },
+  {
+    "sv": "en nyhet",
+    "ar": "خبر",
+    "en": "a piece of news",
+    "ex": "Nyheten om strejken spreds i hela världen.",
+    "exAr": "انتشر خبر الإضراب في جميع أنحاء العالم.",
+    "exEn": "The news about the strike spread all over the world."
+  },
+  {
+    "sv": "en näsa",
+    "ar": "أنف",
+    "en": "a nose",
+    "ex": "Näsan rinner när man är förkyld.",
+    "exAr": "الأنف يسيل عندما يصاب المرء بالزكام.",
+    "exEn": "The nose runs when you have a cold."
+  },
+  {
+    "sv": "ett nöje",
+    "ar": "متعة / تسلية",
+    "en": "a pleasure / entertainment",
+    "ex": "I centrum finns både affärer och nöjen.",
+    "exAr": "في وسط المدينة توجد متاجر وأماكن ترفيه.",
+    "exEn": "Downtown there are both shops and entertainment."
+  },
+  {
+    "sv": "en ost",
+    "ar": "جبن",
+    "en": "a cheese",
+    "ex": "Hon köper ett paket smör och en bit ost.",
+    "exAr": "هي تشتري علبة زبدة وقطعة جبن.",
+    "exEn": "She buys a pack of butter and a piece of cheese."
+  },
+  {
+    "sv": "en panna",
+    "ar": "جبهة / جبين",
+    "en": "a forehead",
+    "ex": "Han har feber och hans panna är varm.",
+    "exAr": "لديه حمى وجبهته ساخنة.",
+    "exEn": "He has a fever and his forehead is warm."
+  },
+  {
+    "sv": "en pappa",
+    "ar": "أب",
+    "en": "a father / dad",
+    "ex": "Min pappa arbetar på en bilverkstad.",
+    "exAr": "أبي يعمل في ورشة سيارات.",
+    "exEn": "My dad works at a car repair shop."
+  },
+  {
+    "sv": "en pedagog",
+    "ar": "تربوي / معلم روضة",
+    "en": "an educator / preschool teacher",
+    "ex": "Pedagogen läser en bok för barnen.",
+    "exAr": "المعلم التربوي يقرأ كتاباً للأطفال.",
+    "exEn": "The educator reads a book to the children."
+  }
+]

@@ -1,0 +1,274 @@
+[
+  {
+    "sv": "måste (måste)",
+    "ar": "يجب / لا بد",
+    "en": "must / have to",
+    "ex": "Vi måste betala hyran i tid.",
+    "exAr": "يجب علينا دفع الإيجار في الوقت المحدد.",
+    "exEn": "We must pay the rent on time."
+  },
+  {
+    "sv": "nyser (nysa)",
+    "ar": "يعطس",
+    "en": "sneezes",
+    "ex": "Han nyser ofta när blommorna slår ut.",
+    "exAr": "هو يعطس كثيراً عندما تتفتح الأزهار.",
+    "exEn": "He sneezes often when the flowers bloom."
+  },
+  {
+    "sv": "orkar (orka)",
+    "ar": "يملك الطاقة / يطيق",
+    "en": "has the energy / manages",
+    "ex": "Han är så trött att han inte orkar laga mat.",
+    "exAr": "هو متعب جداً لدرجة أنه لا يملك طاقة للطبخ.",
+    "exEn": "He is so tired that he doesn't have the energy to cook."
+  },
+  {
+    "sv": "oroar sig (oroa sig)",
+    "ar": "يقلق",
+    "en": "worries",
+    "ex": "Oroa dig inte, allt kommer att gå bra!",
+    "exAr": "لا تقلق، كل شيء سيسير على ما يرام!",
+    "exEn": "Don't worry, everything will go well!"
+  },
+  {
+    "sv": "plockar (plocka)",
+    "ar": "يقطف / يجمع",
+    "en": "picks / gathers",
+    "ex": "Vi plockar bär i en korg.",
+    "exAr": "نحن نقطف التوت في سلة.",
+    "exEn": "We pick berries into a basket."
+  },
+  {
+    "sv": "pluggar (plugga)",
+    "ar": "يذاكر / يدرس",
+    "en": "studies (informal)",
+    "ex": "Hon pluggar inför provet hela eftermiddagen.",
+    "exAr": "هي تذاكر للامتحان طوال فترة بعد الظهر.",
+    "exEn": "She studies for the test all afternoon."
+  },
+  {
+    "sv": "pratar (prata)",
+    "ar": "يتحدث / يتكلم",
+    "en": "talks / speaks",
+    "ex": "Hon pratar bra svenska med sina vänner.",
+    "exAr": "هي تتحدث السويدية جيداً مع أصدقائها.",
+    "exEn": "She speaks good Swedish with her friends."
+  },
+  {
+    "sv": "promenerar (promenera)",
+    "ar": "يتمشى / يتنزه سيراً",
+    "en": "walks / strolls",
+    "ex": "De promenerar längs sjön varje kväll.",
+    "exAr": "هم يتمشون على طول البحيرة كل مساء.",
+    "exEn": "They walk along the lake every evening."
+  },
+  {
+    "sv": "pustar ut (pusta ut)",
+    "ar": "يتنفس الصعداء / يرتاح بعد تعب",
+    "en": "breathes a sigh of relief",
+    "ex": "När han hann med tåget kunde han pusta ut.",
+    "exAr": "عندما لحق بالقطار استطاع أن يتنفس الصعداء.",
+    "exEn": "When he caught the train he could breathe a sigh of relief."
+  },
+  {
+    "sv": "regnar (regna)",
+    "ar": "تمطر",
+    "en": "rains",
+    "ex": "Idag regnar det så ta med ett paraply.",
+    "exAr": "اليوم تمطر لذا خذ معك مظلة.",
+    "exEn": "Today it is raining so take an umbrella."
+  },
+  {
+    "sv": "reser (resa)",
+    "ar": "يسافر",
+    "en": "travels",
+    "ex": "Hon reser till sitt hemland på semestern.",
+    "exAr": "هي تسافر إلى وطنها في العطلة.",
+    "exEn": "She travels to her homeland during vacation."
+  },
+  {
+    "sv": "reser sig (resa sig)",
+    "ar": "ينهض / يقف",
+    "en": "stands up / gets up",
+    "ex": "Hon reser sig upp och går hem.",
+    "exAr": "هي تنهض وتذهب إلى المنزل.",
+    "exEn": "She stands up and goes home."
+  },
+  {
+    "sv": "ringer (ringa)",
+    "ar": "يتصل هاتفياً",
+    "en": "calls (by phone)",
+    "ex": "Jag ringer dig ikväll.",
+    "exAr": "سأتصل بك هذا المساء.",
+    "exEn": "I will call you tonight."
+  },
+  {
+    "sv": "ringer på (ringa på)",
+    "ar": "يرن الجرس",
+    "en": "rings the doorbell",
+    "ex": "Hon ringer på dörren hos sin vän.",
+    "exAr": "هي ترن جرس الباب عند صديقتها.",
+    "exEn": "She rings the doorbell at her friend's place."
+  },
+  {
+    "sv": "riskerar (riskera)",
+    "ar": "يخاطر بـ",
+    "en": "risks",
+    "ex": "Om man missar för många lektioner riskerar man betyget.",
+    "exAr": "إذا فوّتّ حصصاً كثيرة فإنك تخاطر بدرجتك.",
+    "exEn": "If you miss too many lessons you risk your grade."
+  },
+  {
+    "sv": "ritar (rita)",
+    "ar": "يرسم",
+    "en": "draws",
+    "ex": "Hon ritar en sol och ett grönt träd.",
+    "exAr": "هي ترسم شمساً وشجرة خضراء.",
+    "exEn": "She draws a sun and a green tree."
+  },
+  {
+    "sv": "räddar (rädda)",
+    "ar": "ينقذ",
+    "en": "saves / rescues",
+    "ex": "Forskare försöker rädda vår planet.",
+    "exAr": "العلماء يحاولون إنقاذ كوكبنا.",
+    "exEn": "Scientists try to save our planet."
+  },
+  {
+    "sv": "saknar (sakna)",
+    "ar": "يفتقد / يشتاق لـ",
+    "en": "misses",
+    "ex": "Han saknar sin familj i hemlandet.",
+    "exAr": "هو يشتاق لعائلته في وطنه.",
+    "exEn": "He misses his family in his homeland."
+  },
+  {
+    "sv": "sitter (sitta)",
+    "ar": "يجلس (في وضعية الجلوس)",
+    "en": "sits / is sitting",
+    "ex": "Vi sitter och pratar i två timmar.",
+    "exAr": "نجلس ونتحدث لمدة ساعتين.",
+    "exEn": "We sit and talk for two hours."
+  },
+  {
+    "sv": "sjunger (sjunga)",
+    "ar": "يغني",
+    "en": "sings",
+    "ex": "Barnen sjunger en sång för sina föräldrar.",
+    "exAr": "الأطفال يغنون أغنية لوالديهم.",
+    "exEn": "The children sing a song for their parents."
+  },
+  {
+    "sv": "skiner (skina)",
+    "ar": "تشرق / تلمع",
+    "en": "shines",
+    "ex": "Det är härligt när solen skiner på morgonen.",
+    "exAr": "من الرائع عندما تشرق الشمس في الصباح.",
+    "exEn": "It is lovely when the sun shines in the morning."
+  },
+  {
+    "sv": "skrattar (skratta)",
+    "ar": "يضحك",
+    "en": "laughs",
+    "ex": "De skrattar åt en rolig film.",
+    "exAr": "هم يضحكون على فيلم مضحك.",
+    "exEn": "They laugh at a funny movie."
+  },
+  {
+    "sv": "skriker (skrika)",
+    "ar": "يصرخ",
+    "en": "shouts / screams",
+    "ex": "Barnen leker och skriker högt.",
+    "exAr": "الأطفال يلعبون ويصرخون بصوت عالٍ.",
+    "exEn": "The children play and shout loudly."
+  },
+  {
+    "sv": "skriver (skriva)",
+    "ar": "يكتب",
+    "en": "writes",
+    "ex": "Hon skriver ett svar i sin bok.",
+    "exAr": "هي تكتب إجابة في دفترها.",
+    "exEn": "She writes an answer in her book."
+  },
+  {
+    "sv": "slutar (sluta)",
+    "ar": "ينتهي / يتوقف",
+    "en": "ends / stops / finishes",
+    "ex": "Jag slutar skolan klockan tre.",
+    "exAr": "أنتهي من المدرسة الساعة الثالثة.",
+    "exEn": "I finish school at three o'clock."
+  },
+  {
+    "sv": "släcker (släcka)",
+    "ar": "يُطفئ (النار)",
+    "en": "extinguishes / puts out",
+    "ex": "Brandmännen släcker elden snabbt.",
+    "exAr": "رجال الإطفاء يطفئون النار بسرعة.",
+    "exEn": "The firefighters put out the fire quickly."
+  },
+  {
+    "sv": "släpper ut (släppa ut)",
+    "ar": "يُطلق / ينبعث منه",
+    "en": "emits / releases",
+    "ex": "Bilar och fabriker släpper ut koldioxid.",
+    "exAr": "السيارات والمصانع تطلق ثاني أكسيد الكربون.",
+    "exEn": "Cars and factories emit carbon dioxide."
+  },
+  {
+    "sv": "slår ut (slå ut)",
+    "ar": "تتفتّح (الأزهار)",
+    "en": "blooms / blossoms",
+    "ex": "Blommorna slår ut i april och maj.",
+    "exAr": "تتفتح الأزهار في أبريل ومايو.",
+    "exEn": "The flowers bloom in April and May."
+  },
+  {
+    "sv": "smälter (smälta)",
+    "ar": "يذوب",
+    "en": "melts",
+    "ex": "Snön smälter när våren kommer.",
+    "exAr": "يذوب الثلج عندما يأتي الربيع.",
+    "exEn": "The snow melts when spring arrives."
+  },
+  {
+    "sv": "snöar (snöa)",
+    "ar": "تثلج",
+    "en": "snows",
+    "ex": "Det snöar mycket i januari.",
+    "exAr": "تثلج كثيراً في شهر يناير.",
+    "exEn": "It snows a lot in January."
+  },
+  {
+    "sv": "solar (sola)",
+    "ar": "يتشمّس",
+    "en": "sunbathes",
+    "ex": "Många ligger på stranden och solar i juli.",
+    "exAr": "الكثيرون يستلقون على الشاطئ ويتشمسون في يوليو.",
+    "exEn": "Many lie on the beach and sunbathe in July."
+  },
+  {
+    "sv": "spelar basket (spela basket)",
+    "ar": "يلعب كرة السلة",
+    "en": "plays basketball",
+    "ex": "Eleverna spelar basket på rasten.",
+    "exAr": "الطلاب يلعبون كرة السلة في الاستراحة.",
+    "exEn": "The students play basketball during the break."
+  },
+  {
+    "sv": "spelar fotboll (spela fotboll)",
+    "ar": "يلعب كرة القدم",
+    "en": "plays football / soccer",
+    "ex": "Barnen spelar fotboll på gården.",
+    "exAr": "الأطفال يلعبون كرة القدم في الفناء.",
+    "exEn": "The children play football in the yard."
+  },
+  {
+    "sv": "sprids (spridas)",
+    "ar": "ينتشر",
+    "en": "spreads",
+    "ex": "Information sprids snabbt på nätet.",
+    "exAr": "تنتشر المعلومات بسرعة على الإنترنت.",
+    "exEn": "Information spreads quickly online."
+  }
+]

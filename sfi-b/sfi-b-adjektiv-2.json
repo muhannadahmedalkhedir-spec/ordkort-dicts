@@ -1,0 +1,218 @@
+[
+  {
+    "sv": "lycklig",
+    "ar": "سعيد جداً (سعادة عميقة)",
+    "en": "happy / joyful",
+    "ex": "De är lyckliga tillsammans i sitt nya hem.",
+    "exAr": "هم سعداء معاً في منزلهم الجديد.",
+    "exEn": "They are happy together in their new home."
+  },
+  {
+    "sv": "låg",
+    "ar": "منخفض",
+    "en": "low",
+    "ex": "Hyran är låg i det lilla huset.",
+    "exAr": "الإيجار منخفض في البيت الصغير.",
+    "exEn": "The rent is low in the small house."
+  },
+  {
+    "sv": "mobilfri",
+    "ar": "خالٍ من الهواتف المحمولة",
+    "en": "phone-free",
+    "ex": "Många elever är nöjda med en mobilfri skoldag.",
+    "exAr": "كثير من الطلاب راضون عن يوم دراسي خالٍ من الهواتف.",
+    "exEn": "Many students are happy with a phone-free school day."
+  },
+  {
+    "sv": "mörk",
+    "ar": "مظلم / داكن",
+    "en": "dark",
+    "ex": "På vintern blir det mörkt redan på eftermiddagen.",
+    "exAr": "في الشتاء يصبح الجو مظلماً منذ فترة بعد الظهر.",
+    "exEn": "In winter it gets dark already in the afternoon."
+  },
+  {
+    "sv": "nervös",
+    "ar": "متوتر / قلق",
+    "en": "nervous",
+    "ex": "Han var nervös före det viktiga testet.",
+    "exAr": "كان متوتراً قبل الاختبار المهم.",
+    "exEn": "He was nervous before the important test."
+  },
+  {
+    "sv": "nöjd",
+    "ar": "راضٍ",
+    "en": "satisfied / pleased",
+    "ex": "Läraren är nöjd med elevernas resultat.",
+    "exAr": "المعلم راضٍ عن نتائج الطلاب.",
+    "exEn": "The teacher is satisfied with the students' results."
+  },
+  {
+    "sv": "orange",
+    "ar": "برتقالي",
+    "en": "orange",
+    "ex": "Löven på träden blir orange på hösten.",
+    "exAr": "أوراق الأشجار تصبح برتقالية في الخريف.",
+    "exEn": "The leaves on the trees turn orange in autumn."
+  },
+  {
+    "sv": "pigg",
+    "ar": "نشيط / منتعش",
+    "en": "alert / energetic / fresh",
+    "ex": "Jag känner mig pigg efter en promenad i skogen.",
+    "exAr": "أشعر بالنشاط بعد المشي في الغابة.",
+    "exEn": "I feel energetic after a walk in the forest."
+  },
+  {
+    "sv": "prickig",
+    "ar": "منقّط",
+    "en": "polka-dotted / spotted",
+    "ex": "Barnet har en prickig mössa.",
+    "exAr": "الطفل لديه قبعة منقّطة.",
+    "exEn": "The child has a polka-dotted hat."
+  },
+  {
+    "sv": "randig",
+    "ar": "مخطط / مقلّم",
+    "en": "striped",
+    "ex": "Han har en blå och vit randig skjorta.",
+    "exAr": "لديه قميص مخطط بالأزرق والأبيض.",
+    "exEn": "He has a blue and white striped shirt."
+  },
+  {
+    "sv": "rosa",
+    "ar": "وردي",
+    "en": "pink",
+    "ex": "Flickan har en rosa tröja.",
+    "exAr": "الفتاة ترتدي كنزة وردية.",
+    "exEn": "The girl wears a pink sweater."
+  },
+  {
+    "sv": "rutig",
+    "ar": "مربعات (كاروهات)",
+    "en": "checkered / plaid",
+    "ex": "Hon tycker om sin rutiga halsduk.",
+    "exAr": "هي تحب وشاحها ذا المربعات.",
+    "exEn": "She likes her checkered scarf."
+  },
+  {
+    "sv": "röd",
+    "ar": "أحمر",
+    "en": "red",
+    "ex": "Hon har en röd jacka.",
+    "exAr": "لديها جاكيت أحمر.",
+    "exEn": "She has a red jacket."
+  },
+  {
+    "sv": "samma",
+    "ar": "نفس الشيء",
+    "en": "same",
+    "ex": "Vi går i samma klass på SFI.",
+    "exAr": "نحن في نفس الصف في SFI.",
+    "exEn": "We are in the same class at SFI."
+  },
+  {
+    "sv": "sjuk",
+    "ar": "مريض",
+    "en": "sick / ill",
+    "ex": "Han stannar hemma idag eftersom han är sjuk.",
+    "exAr": "هو يبقى في المنزل اليوم لأنه مريض.",
+    "exEn": "He is staying home today because he is sick."
+  },
+  {
+    "sv": "små",
+    "ar": "صغار / صغيرة (جمع)",
+    "en": "small / little (plural)",
+    "ex": "De små barnen leker i lekparken.",
+    "exAr": "الأطفال الصغار يلعبون في حديقة الألعاب.",
+    "exEn": "The small children play in the playground."
+  },
+  {
+    "sv": "snygg",
+    "ar": "وسيم / أنيق / جميل",
+    "en": "handsome / good-looking / stylish",
+    "ex": "Han har en snygg ny kavaj.",
+    "exAr": "لديه سترة رسمية جديدة وأنيقة.",
+    "exEn": "He has a stylish new blazer."
+  },
+  {
+    "sv": "snäll",
+    "ar": "لطيف / طيب القلب",
+    "en": "kind / nice",
+    "ex": "Vår granne är snäll och hjälper oss ofta.",
+    "exAr": "جارتنا لطيفة وتساعدنا كثيراً.",
+    "exEn": "Our neighbor is kind and helps us often."
+  },
+  {
+    "sv": "svart",
+    "ar": "أسود",
+    "en": "black",
+    "ex": "Han dricker alltid svart kaffe.",
+    "exAr": "هو يشرب دائماً قهوة سوداء.",
+    "exEn": "He always drinks black coffee."
+  },
+  {
+    "sv": "svår",
+    "ar": "صعب",
+    "en": "difficult / hard",
+    "ex": "Provet i historia var ganska svårt.",
+    "exAr": "كان امتحان التاريخ صعباً نوعاً ما.",
+    "exEn": "The history test was quite difficult."
+  },
+  {
+    "sv": "tråkig",
+    "ar": "مملّ",
+    "en": "boring",
+    "ex": "Regniga dagar kan kännas lite tråkiga.",
+    "exAr": "الأيام الممطرة قد تبدو مملة بعض الشيء.",
+    "exEn": "Rainy days can feel a bit boring."
+  },
+  {
+    "sv": "trött",
+    "ar": "متعَب",
+    "en": "tired",
+    "ex": "Jag är trött efter en lång dag i skolan.",
+    "exAr": "أنا متعب بعد يوم طويل في المدرسة.",
+    "exEn": "I am tired after a long day at school."
+  },
+  {
+    "sv": "tyst",
+    "ar": "هادئ / صامت",
+    "en": "quiet / silent",
+    "ex": "Det är helt tyst i skogen på vintern.",
+    "exAr": "الجو هادئ تماماً في الغابة في الشتاء.",
+    "exEn": "It is completely quiet in the forest in winter."
+  },
+  {
+    "sv": "vacker",
+    "ar": "جميل / خلّاب",
+    "en": "beautiful",
+    "ex": "De bor i ett vackert hus vid vattnet.",
+    "exAr": "هم يسكنون في بيت جميل عند الماء.",
+    "exEn": "They live in a beautiful house by the water."
+  },
+  {
+    "sv": "varm",
+    "ar": "دافئ / حار",
+    "en": "warm / hot",
+    "ex": "Sommaren i Thailand är mycket varm.",
+    "exAr": "الصيف في تايلاند حار جداً.",
+    "exEn": "Summer in Thailand is very hot."
+  },
+  {
+    "sv": "viktig",
+    "ar": "مهم",
+    "en": "important",
+    "ex": "Det är viktigt att lära sig språket i ett nytt land.",
+    "exAr": "من المهم تعلم اللغة في بلد جديد.",
+    "exEn": "It is important to learn the language in a new country."
+  },
+  {
+    "sv": "vit",
+    "ar": "أبيض",
+    "en": "white",
+    "ex": "Snön är vit på vintern.",
+    "exAr": "الثلج أبيض في الشتاء.",
+    "exEn": "The snow is white in winter."
+  }
+]

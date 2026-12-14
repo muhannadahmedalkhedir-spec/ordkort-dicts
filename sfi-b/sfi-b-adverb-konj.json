@@ -1,0 +1,282 @@
+[
+  {
+    "sv": "aldrig",
+    "ar": "أبداً",
+    "en": "never",
+    "ex": "Han glömmer aldrig sin mobil hemma.",
+    "exAr": "هو لا ينسى هاتفه في المنزل أبداً.",
+    "exEn": "He never forgets his mobile phone at home."
+  },
+  {
+    "sv": "alltid",
+    "ar": "دائماً",
+    "en": "always",
+    "ex": "Han kommer alltid i tid till skolan.",
+    "exAr": "هو يأتي دائماً في الوقت المحدد إلى المدرسة.",
+    "exEn": "He always arrives on time to school."
+  },
+  {
+    "sv": "bakåt",
+    "ar": "إلى الخلف",
+    "en": "backwards",
+    "ex": "Han lutar sig bakåt och blundar.",
+    "exAr": "هو يتكئ إلى الخلف ويغمض عينيه.",
+    "exEn": "He leans backwards and closes his eyes."
+  },
+  {
+    "sv": "centralt",
+    "ar": "في وسط المدينة / مركزي",
+    "en": "centrally / downtown",
+    "ex": "Det är dyrt att bo centralt.",
+    "exAr": "السكن في وسط المدينة مكلف.",
+    "exEn": "It is expensive to live centrally."
+  },
+  {
+    "sv": "där",
+    "ar": "هناك",
+    "en": "there",
+    "ex": "De flyttade till Sundsvall och trivs bra där.",
+    "exAr": "انتقلوا إلى سوندسفال ويشعرون بالراحة هناك.",
+    "exEn": "They moved to Sundsvall and enjoy it there."
+  },
+  {
+    "sv": "efteråt",
+    "ar": "بعد ذلك / لاحقاً",
+    "en": "afterwards",
+    "ex": "Vi tränar först och fikar efteråt.",
+    "exAr": "نتمرن أولاً ونتناول القهوة بعد ذلك.",
+    "exEn": "We work out first and have fika afterwards."
+  },
+  {
+    "sv": "fortfarande",
+    "ar": "ما زال / لا يزال",
+    "en": "still",
+    "ex": "Hon studerar fortfarande på universitetet.",
+    "exAr": "هي ما زالت تدرس في الجامعة.",
+    "exEn": "She is still studying at the university."
+  },
+  {
+    "sv": "förut",
+    "ar": "سابقاً / من قبل",
+    "en": "previously / before",
+    "ex": "Förut bodde vi i en liten by.",
+    "exAr": "في السابق كنا نسكن في قرية صغيرة.",
+    "exEn": "Previously we lived in a small village."
+  },
+  {
+    "sv": "hans",
+    "ar": "له / خاصته",
+    "en": "his",
+    "ex": "Hans dröm är att studera på universitetet.",
+    "exAr": "حلمه هو الدراسة في الجامعة.",
+    "exEn": "His dream is to study at the university."
+  },
+  {
+    "sv": "hemma",
+    "ar": "في المنزل",
+    "en": "at home",
+    "ex": "Idag stannar jag hemma och vilar.",
+    "exAr": "اليوم أبقى في المنزل وأستريح.",
+    "exEn": "Today I stay at home and rest."
+  },
+  {
+    "sv": "hennes",
+    "ar": "لها / خاصتها",
+    "en": "her / hers",
+    "ex": "Hennes familj bor i ett annat land.",
+    "exAr": "عائلتها تسكن في بلد آخر.",
+    "exEn": "Her family lives in another country."
+  },
+  {
+    "sv": "honom",
+    "ar": "هو (ضمير مفعول به)",
+    "en": "him",
+    "ex": "Jag ringer honom ikväll.",
+    "exAr": "سأتصل به هذا المساء.",
+    "exEn": "I will call him tonight."
+  },
+  {
+    "sv": "ibland",
+    "ar": "أحياناً",
+    "en": "sometimes",
+    "ex": "Ibland går vi på bio på helgen.",
+    "exAr": "أحياناً نذهب إلى السينما في عطلة نهاية الأسبوع.",
+    "exEn": "Sometimes we go to the cinema on the weekend."
+  },
+  {
+    "sv": "ingen",
+    "ar": "لا أحد / لا يوجد",
+    "en": "nobody / no one / none",
+    "ex": "Ingen visste var hunden kom ifrån.",
+    "exAr": "لا أحد كان يعرف من أين جاء الكلب.",
+    "exEn": "Nobody knew where the dog came from."
+  },
+  {
+    "sv": "ingenting",
+    "ar": "لا شيء",
+    "en": "nothing",
+    "ex": "Hon märker ingenting när hon läser.",
+    "exAr": "هي لا تلاحظ شيئاً عندما تقرأ.",
+    "exEn": "She notices nothing when she reads."
+  },
+  {
+    "sv": "inne",
+    "ar": "في الداخل",
+    "en": "inside",
+    "ex": "När det är kallt ute leker barnen inne.",
+    "exAr": "عندما يكون الجو بارداً في الخارج يلعب الأطفال في الداخل.",
+    "exEn": "When it is cold outside the children play inside."
+  },
+  {
+    "sv": "istället",
+    "ar": "بدلاً من ذلك",
+    "en": "instead",
+    "ex": "Hon stannade i Sverige istället för att resa.",
+    "exAr": "بقيت في السويد بدلاً من السفر.",
+    "exEn": "She stayed in Sweden instead of traveling."
+  },
+  {
+    "sv": "kanske",
+    "ar": "ربما",
+    "en": "maybe / perhaps",
+    "ex": "Kanske hinner vi ta en kopp kaffe.",
+    "exAr": "ربما نجد وقتاً لشرب كوب من القهوة.",
+    "exEn": "Maybe we have time for a cup of coffee."
+  },
+  {
+    "sv": "mycket",
+    "ar": "كثيراً / جداً",
+    "en": "very / much / a lot",
+    "ex": "Tack så mycket för hjälpen!",
+    "exAr": "شكراً جزيلاً على المساعدة!",
+    "exEn": "Thank you very much for the help!"
+  },
+  {
+    "sv": "några",
+    "ar": "بعض / بضعة",
+    "en": "some / a few",
+    "ex": "De går några kilometer varje dag.",
+    "exAr": "هم يمشون بضعة كيلومترات كل يوم.",
+    "exEn": "They walk a few kilometers every day."
+  },
+  {
+    "sv": "också",
+    "ar": "أيضاً",
+    "en": "also / too",
+    "ex": "Jag tycker också om att promenera.",
+    "exAr": "أنا أيضاً أحب المشي.",
+    "exEn": "I also like to walk."
+  },
+  {
+    "sv": "ofta",
+    "ar": "غالباً / كثيراً",
+    "en": "often",
+    "ex": "Hon tittar ofta på svensk teve.",
+    "exAr": "هي تشاهد التلفاز السويدي كثيراً.",
+    "exEn": "She often watches Swedish TV."
+  },
+  {
+    "sv": "omkring",
+    "ar": "حول / في الأرجاء",
+    "en": "around",
+    "ex": "Hon tittar sig omkring i affären.",
+    "exAr": "هي تنظر حولها في المتجر.",
+    "exEn": "She looks around in the store."
+  },
+  {
+    "sv": "plötsligt",
+    "ar": "فجأة",
+    "en": "suddenly",
+    "ex": "Plötsligt började det regna ute.",
+    "exAr": "فجأة بدأت تمطر في الخارج.",
+    "exEn": "Suddenly it started raining outside."
+  },
+  {
+    "sv": "sakta",
+    "ar": "ببطء",
+    "en": "slowly",
+    "ex": "De promenerar sakta och njuter av solen.",
+    "exAr": "هم يمشون ببطء ويستمتعون بالشمس.",
+    "exEn": "They walk slowly and enjoy the sun."
+  },
+  {
+    "sv": "samtidigt",
+    "ar": "في نفس الوقت",
+    "en": "at the same time",
+    "ex": "Hon ringer ambulansen och hjälper mannen samtidigt.",
+    "exAr": "هي تتصل بالإسعاف وتساعد الرجل في نفس الوقت.",
+    "exEn": "She calls the ambulance and helps the man at the same time."
+  },
+  {
+    "sv": "sedan",
+    "ar": "ثم / بعد ذلك / منذ",
+    "en": "then / afterwards / since",
+    "ex": "Först äter vi frukost och sedan går vi till skolan.",
+    "exAr": "أولاً نتناول الإفطار ثم نذهب إلى المدرسة.",
+    "exEn": "First we eat breakfast and then we go to school."
+  },
+  {
+    "sv": "snabbt",
+    "ar": "بسرعة",
+    "en": "fast / quickly",
+    "ex": "Tåget går mycket snabbt.",
+    "exAr": "القطار يسير بسرعة كبيرة.",
+    "exEn": "The train goes very fast."
+  },
+  {
+    "sv": "tillbaka",
+    "ar": "عودة / إلى الوراء",
+    "en": "back",
+    "ex": "Han kommer tillbaka hem klockan fem.",
+    "exAr": "هو يعود إلى المنزل الساعة الخامسة.",
+    "exEn": "He comes back home at five o'clock."
+  },
+  {
+    "sv": "tills",
+    "ar": "حتى (إلى أن)",
+    "en": "until",
+    "ex": "De fortsätter hjälpa honom tills ambulansen kommer.",
+    "exAr": "يستمرون في مساعدته حتى تصل سيارة الإسعاف.",
+    "exEn": "They continue helping him until the ambulance arrives."
+  },
+  {
+    "sv": "utanför",
+    "ar": "خارج",
+    "en": "outside",
+    "ex": "Taxin stannar utanför tågstationen.",
+    "exAr": "تتوقف سيارة الأجرة خارج محطة القطار.",
+    "exEn": "The taxi stops outside the train station."
+  },
+  {
+    "sv": "ute",
+    "ar": "في الخارج",
+    "en": "outside",
+    "ex": "På sommaren äter vi ofta lunch ute.",
+    "exAr": "في الصيف غالباً ما نتناول الغداء في الخارج.",
+    "exEn": "In summer we often eat lunch outside."
+  },
+  {
+    "sv": "varandra",
+    "ar": "بعضهم البعض",
+    "en": "each other",
+    "ex": "Grannarna hjälper varandra i huset.",
+    "exAr": "الجيران يساعدون بعضهم البعض في المبنى.",
+    "exEn": "The neighbors help each other in the building."
+  },
+  {
+    "sv": "varje",
+    "ar": "كل",
+    "en": "every / each",
+    "ex": "Jag tränar svenska varje morgon.",
+    "exAr": "أتدرب على السويدية كل صباح.",
+    "exEn": "I practice Swedish every morning."
+  },
+  {
+    "sv": "överallt",
+    "ar": "في كل مكان",
+    "en": "everywhere",
+    "ex": "Hon letade efter sin mobil överallt.",
+    "exAr": "بحثت عن هاتفها المحمول في كل مكان.",
+    "exEn": "She looked for her mobile phone everywhere."
+  }
+]

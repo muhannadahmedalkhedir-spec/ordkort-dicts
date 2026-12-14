@@ -1,0 +1,274 @@
+[
+  {
+    "sv": "använder (använda)",
+    "ar": "يستخدم / يستعمل",
+    "en": "uses",
+    "ex": "Eleverna använder inte mobilen i klassrummet.",
+    "exAr": "الطلاب لا يستخدمون الهاتف في الفصل.",
+    "exEn": "The students do not use the phone in the classroom."
+  },
+  {
+    "sv": "arbetar (arbeta)",
+    "ar": "يعمل",
+    "en": "works",
+    "ex": "Hon arbetar på ett sjukhus.",
+    "exAr": "هي تعمل في مستشفى.",
+    "exEn": "She works at a hospital."
+  },
+  {
+    "sv": "badar (bada)",
+    "ar": "يسبح / يستحم",
+    "en": "swims / bathes",
+    "ex": "Barnen älskar att bada i sjön.",
+    "exAr": "الأطفال يحبون السباحة في البحيرة.",
+    "exEn": "The children love to swim in the lake."
+  },
+  {
+    "sv": "behöver (behöva)",
+    "ar": "يحتاج",
+    "en": "needs",
+    "ex": "Jag behöver köpa mjölk och bröd.",
+    "exAr": "أحتاج إلى شراء الحليب والخبز.",
+    "exEn": "I need to buy milk and bread."
+  },
+  {
+    "sv": "berättar (berätta)",
+    "ar": "يحكي / يروي / يخبر",
+    "en": "tells (a story/news)",
+    "ex": "Han berättar om sin resa till Japan.",
+    "exAr": "هو يحكي عن رحلته إلى اليابان.",
+    "exEn": "He tells about his trip to Japan."
+  },
+  {
+    "sv": "beställer (beställa)",
+    "ar": "يطلب (في مطعم أو مقهى)",
+    "en": "orders",
+    "ex": "De beställer kaffe och en kanelbulle på kaféet.",
+    "exAr": "هم يطلبون قهوة ولفافة قرفة في المقهى.",
+    "exEn": "They order coffee and a cinnamon bun at the café."
+  },
+  {
+    "sv": "betalar (betala)",
+    "ar": "يدفع (مالاً)",
+    "en": "pays",
+    "ex": "Han betalar taxiföraren och springer till tåget.",
+    "exAr": "هو يدفع لسائق التاكسي ويركض إلى القطار.",
+    "exEn": "He pays the taxi driver and runs to the train."
+  },
+  {
+    "sv": "bjuder (bjuda)",
+    "ar": "يدعو / يقدّم ضيافة",
+    "en": "invites / treats / offers",
+    "ex": "Hon bjuder sin granne på kaffe och kaka.",
+    "exAr": "هي تدعو جارتها لتناول القهوة والكعك.",
+    "exEn": "She treats her neighbor to coffee and cake."
+  },
+  {
+    "sv": "blir (bli)",
+    "ar": "يصبح / يصير",
+    "en": "becomes / gets",
+    "ex": "Han studerar hårt för att bli sjuksköterska.",
+    "exAr": "هو يدرس بجد ليصبح ممرضاً.",
+    "exEn": "He studies hard to become a nurse."
+  },
+  {
+    "sv": "blundar (blunda)",
+    "ar": "يغمض عينيه",
+    "en": "closes one's eyes",
+    "ex": "Han blundar och vilar en stund.",
+    "exAr": "هو يغمض عينيه ويستريح قليلاً.",
+    "exEn": "He closes his eyes and rests for a while."
+  },
+  {
+    "sv": "blåser (blåsa)",
+    "ar": "ينفخ / تهب (الرياح)",
+    "en": "blows",
+    "ex": "Han blåser in luft i munnen.",
+    "exAr": "هو ينفخ الهواء في الفم.",
+    "exEn": "He blows air into the mouth."
+  },
+  {
+    "sv": "bor (bo)",
+    "ar": "يسكن / يعيش",
+    "en": "lives / resides",
+    "ex": "Jag bor i Sundsvall med min familj.",
+    "exAr": "أسكن في سوندسفال مع عائلتي.",
+    "exEn": "I live in Sundsvall with my family."
+  },
+  {
+    "sv": "brinner (brinna)",
+    "ar": "يحترق / يشتعل",
+    "en": "burns / is on fire",
+    "ex": "En båt brinner och de ringer brandkåren.",
+    "exAr": "قارب يحترق ويتصلون بالإطفاء.",
+    "exEn": "A boat is burning and they call the fire brigade."
+  },
+  {
+    "sv": "brukar (bruka)",
+    "ar": "يعتاد أن",
+    "en": "usually (does)",
+    "ex": "Vi brukar dricka kaffe efter lunchen.",
+    "exAr": "نحن نعتاد شرب القهوة بعد الغداء.",
+    "exEn": "We usually drink coffee after lunch."
+  },
+  {
+    "sv": "byter (byta)",
+    "ar": "يغيّر / يبدّل",
+    "en": "changes / exchanges",
+    "ex": "Träden byter färg på hösten.",
+    "exAr": "الأشجار تغير لونها في الخريف.",
+    "exEn": "The trees change color in autumn."
+  },
+  {
+    "sv": "börjar (börja)",
+    "ar": "يبدأ",
+    "en": "starts / begins",
+    "ex": "Kursen börjar på måndag.",
+    "exAr": "تبدأ الدورة يوم الاثنين.",
+    "exEn": "The course starts on Monday."
+  },
+  {
+    "sv": "delar ut (dela ut)",
+    "ar": "يوزّع",
+    "en": "hands out / distributes",
+    "ex": "Personalen delar ut mat och medicin.",
+    "exAr": "الموظفون يوزعون الطعام والدواء.",
+    "exEn": "The staff hands out food and medicine."
+  },
+  {
+    "sv": "dog (dö)",
+    "ar": "مات (ماضي)",
+    "en": "died",
+    "ex": "Ägaren dog för många år sedan.",
+    "exAr": "توفي المالك منذ سنوات عديدة.",
+    "exEn": "The owner died many years ago."
+  },
+  {
+    "sv": "dricker (dricka)",
+    "ar": "يشرب",
+    "en": "drinks",
+    "ex": "Han dricker kaffe på morgonen.",
+    "exAr": "هو يشرب القهوة في الصباح.",
+    "exEn": "He drinks coffee in the morning."
+  },
+  {
+    "sv": "dör (dö)",
+    "ar": "يموت",
+    "en": "dies",
+    "ex": "Många djur dör när skogen förstörs.",
+    "exAr": "تموت حيوانات كثيرة عندما تُدمَّر الغابة.",
+    "exEn": "Many animals die when the forest is destroyed."
+  },
+  {
+    "sv": "fikar (fika)",
+    "ar": "يستريح مع القهوة والحلوى (فيكا)",
+    "en": "has a coffee break (fika)",
+    "ex": "Vännerna träffas och fikar varje lördag.",
+    "exAr": "يلتقي الأصدقاء ويتناولون القهوة والحلوى كل سبت.",
+    "exEn": "The friends meet and have fika every Saturday."
+  },
+  {
+    "sv": "flyttar (flytta)",
+    "ar": "ينتقل (للسكن)",
+    "en": "moves (house)",
+    "ex": "Nästa månad flyttar vi till en större lägenhet.",
+    "exAr": "الشهر القادم سننتقل إلى شقة أكبر.",
+    "exEn": "Next month we are moving to a larger apartment."
+  },
+  {
+    "sv": "fokuserar (fokusera)",
+    "ar": "يركّز انتباهه",
+    "en": "focuses",
+    "ex": "Hon fokuserar på sina studier.",
+    "exAr": "هي تركز على دراستها.",
+    "exEn": "She focuses on her studies."
+  },
+  {
+    "sv": "fortsätter (fortsätta)",
+    "ar": "يستمر / يواصل",
+    "en": "continues",
+    "ex": "Vi fortsätter att träna varje dag.",
+    "exAr": "نستمر في التدريب كل يوم.",
+    "exEn": "We continue practicing every day."
+  },
+  {
+    "sv": "funderar (fundera)",
+    "ar": "يتأمل / يفكر بعمق",
+    "en": "ponders / thinks about",
+    "ex": "Hon funderar på vilket yrke hon ska välja.",
+    "exAr": "هي تفكر بعمق في المهنة التي ستختارها.",
+    "exEn": "She is pondering which profession to choose."
+  },
+  {
+    "sv": "färgar (färga)",
+    "ar": "يصبغ / يلوّن",
+    "en": "dyes / colors",
+    "ex": "Frisören färgar kundens hår.",
+    "exAr": "مصفف الشعر يصبغ شعر الزبونة.",
+    "exEn": "The hairdresser dyes the customer's hair."
+  },
+  {
+    "sv": "får (få)",
+    "ar": "يحصل على / يُسمح له",
+    "en": "gets / receives / may",
+    "ex": "Han får ett brev från sin familj.",
+    "exAr": "هو يحصل على رسالة من عائلته.",
+    "exEn": "He receives a letter from his family."
+  },
+  {
+    "sv": "följer med (följa med)",
+    "ar": "يرافق / يذهب مع",
+    "en": "comes along / accompanies",
+    "ex": "Min bror följer med mig till läkaren.",
+    "exAr": "أخي يرافقني إلى الطبيب.",
+    "exEn": "My brother accompanies me to the doctor."
+  },
+  {
+    "sv": "förstör (förstöra)",
+    "ar": "يدمّر / يخرّب",
+    "en": "destroys / ruins",
+    "ex": "Nedskräpning förstör naturen.",
+    "exAr": "رمي النفايات يدمّر الطبيعة.",
+    "exEn": "Littering destroys nature."
+  },
+  {
+    "sv": "försöker (försöka)",
+    "ar": "يحاول",
+    "en": "tries",
+    "ex": "Hon försöker förstå alla nya ord.",
+    "exAr": "هي تحاول فهم جميع الكلمات الجديدة.",
+    "exEn": "She tries to understand all the new words."
+  },
+  {
+    "sv": "ger (ge)",
+    "ar": "يعطي",
+    "en": "gives",
+    "ex": "Hon ger en fin present till sin vän.",
+    "exAr": "هي تعطي هدية جميلة لصديقتها.",
+    "exEn": "She gives a nice gift to her friend."
+  },
+  {
+    "sv": "gifter sig (gifta sig)",
+    "ar": "يتزوج",
+    "en": "gets married",
+    "ex": "Min bästa vän gifter sig i Malmö i sommar.",
+    "exAr": "أفضل أصدقائي سيتزوج في مالمو هذا الصيف.",
+    "exEn": "My best friend is getting married in Malmö this summer."
+  },
+  {
+    "sv": "glömmer (glömma)",
+    "ar": "ينسى",
+    "en": "forgets",
+    "ex": "Glöm inte att låsa dörren!",
+    "exAr": "لا تنسَ أن تقفل الباب!",
+    "exEn": "Don't forget to lock the door!"
+  },
+  {
+    "sv": "grillar (grilla)",
+    "ar": "يشوي (الطعام)",
+    "en": "barbecues / grills",
+    "ex": "På sommaren grillar vi korv och grönsaker.",
+    "exAr": "في الصيف نشوي النقانق والخضروات.",
+    "exEn": "In summer we grill sausages and vegetables."
+  }
+]

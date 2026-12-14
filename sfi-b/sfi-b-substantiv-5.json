@@ -1,0 +1,250 @@
+[
+  {
+    "sv": "en klocka",
+    "ar": "ساعة (لقياس الوقت)",
+    "en": "a clock / watch",
+    "ex": "Han vaknar och tittar på klockan.",
+    "exAr": "هو يستيقظ وينظر إلى الساعة.",
+    "exEn": "He wakes up and looks at the clock."
+  },
+  {
+    "sv": "en klänning",
+    "ar": "فستان",
+    "en": "a dress",
+    "ex": "Hon köpte en blommig klänning till bröllopet.",
+    "exAr": "اشترت فستاناً مشجّراً لحفل الزفاف.",
+    "exEn": "She bought a floral dress for the wedding."
+  },
+  {
+    "sv": "ett knä",
+    "ar": "ركبة",
+    "en": "a knee",
+    "ex": "Han skadade sitt knä när han spelade fotboll.",
+    "exAr": "أصيب في ركبته عندما لعب كرة القدم.",
+    "exEn": "He hurt his knee when he played football."
+  },
+  {
+    "sv": "knän",
+    "ar": "ركب",
+    "en": "knees",
+    "ex": "Mina knän blir trötta i trapporna.",
+    "exAr": "ركبتاي تتعبان في الدرج.",
+    "exEn": "My knees get tired on the stairs."
+  },
+  {
+    "sv": "en kofta",
+    "ar": "سترة صوفية مفتوحة",
+    "en": "a cardigan",
+    "ex": "Hon har en mjuk kofta över klänningen.",
+    "exAr": "هي ترتدي سترة صوفية ناعمة فوق الفستان.",
+    "exEn": "She wears a soft cardigan over the dress."
+  },
+  {
+    "sv": "koldioxid",
+    "ar": "ثاني أكسيد الكربون",
+    "en": "carbon dioxide",
+    "ex": "För mycket koldioxid värmer upp jorden.",
+    "exAr": "الكثير من ثاني أكسيد الكربون يسخّن الأرض.",
+    "exEn": "Too much carbon dioxide warms up the Earth."
+  },
+  {
+    "sv": "en kompis",
+    "ar": "صديق / زميل",
+    "en": "a friend / buddy",
+    "ex": "Han har fått en ny kompis i klassen.",
+    "exAr": "حصل على صديق جديد في الصف.",
+    "exEn": "He has made a new friend in class."
+  },
+  {
+    "sv": "en konduktör",
+    "ar": "مفتش تذاكر القطار",
+    "en": "a train conductor",
+    "ex": "Konduktören säger välkommen ombord på tåget.",
+    "exAr": "يقول مفتش التذاكر أهلاً بكم على متن القطار.",
+    "exEn": "The conductor says welcome aboard the train."
+  },
+  {
+    "sv": "en korg",
+    "ar": "سلّة (تسوق)",
+    "en": "a basket",
+    "ex": "Hon lägger smör och ost i sin korg.",
+    "exAr": "هي تضع الزبدة والجبن في سلتها.",
+    "exEn": "She puts butter and cheese in her basket."
+  },
+  {
+    "sv": "en kund",
+    "ar": "زبون / عميل",
+    "en": "a customer / client",
+    "ex": "Kunden är mycket nöjd med sin nya frisyr.",
+    "exAr": "الزبون راضٍ جداً عن قصة شعره الجديدة.",
+    "exEn": "The customer is very happy with their new haircut."
+  },
+  {
+    "sv": "en kusin",
+    "ar": "ابن/ابنة العم أو الخال",
+    "en": "a cousin",
+    "ex": "Min kusin och jag studerar i samma klass.",
+    "exAr": "ابن عمي وأنا ندرس في نفس الصف.",
+    "exEn": "My cousin and I study in the same class."
+  },
+  {
+    "sv": "kusiner",
+    "ar": "أبناء/بنات العم أو الخال",
+    "en": "cousins",
+    "ex": "Barnen leker med sina kusiner på gården.",
+    "exAr": "الأطفال يلعبون مع أبناء عمومتهم في الفناء.",
+    "exEn": "The children play with their cousins in the yard."
+  },
+  {
+    "sv": "en kvinna",
+    "ar": "امرأة",
+    "en": "a woman",
+    "ex": "En grupp kvinnor promenerar i skogen.",
+    "exAr": "مجموعة من النساء يتمشين في الغابة.",
+    "exEn": "A group of women walk in the forest."
+  },
+  {
+    "sv": "en kväll",
+    "ar": "مساء",
+    "en": "an evening",
+    "ex": "Vi promenerar tillsammans på kvällen.",
+    "exAr": "نحن نمشي معاً في المساء.",
+    "exEn": "We walk together in the evening."
+  },
+  {
+    "sv": "en kyckling",
+    "ar": "دجاج",
+    "en": "a chicken",
+    "ex": "Till lunch äter han kokt kyckling med ris.",
+    "exAr": "على الغداء يأكل دجاجاً مسلوقاً مع الأرز.",
+    "exEn": "For lunch he eats boiled chicken with rice."
+  },
+  {
+    "sv": "ett kök",
+    "ar": "مطبخ",
+    "en": "a kitchen",
+    "ex": "Vi lagar mat tillsammans i köket.",
+    "exAr": "نحن نطبخ الطعام معاً في المطبخ.",
+    "exEn": "We cook food together in the kitchen."
+  },
+  {
+    "sv": "en lekpark",
+    "ar": "حديقة ألعاب للأطفال",
+    "en": "a playground",
+    "ex": "Efter förskolan går de till en lekpark.",
+    "exAr": "بعد الروضة يذهبون إلى حديقة الألعاب.",
+    "exEn": "After preschool they go to a playground."
+  },
+  {
+    "sv": "en leksak",
+    "ar": "لعبة أطفال",
+    "en": "a toy",
+    "ex": "Barnen leker med en leksak på golvet.",
+    "exAr": "الأطفال يلعبون بلعبة على الأرضية.",
+    "exEn": "The children play with a toy on the floor."
+  },
+  {
+    "sv": "en lektion",
+    "ar": "درس / حصة",
+    "en": "a lesson / class",
+    "ex": "Lektionen börjar klockan nio på morgonen.",
+    "exAr": "يبدأ الدرس الساعة التاسعة صباحاً.",
+    "exEn": "The lesson starts at nine in the morning."
+  },
+  {
+    "sv": "en lillebror",
+    "ar": "أخ أصغر",
+    "en": "a younger brother",
+    "ex": "Han hjälper sin lillebror med läxorna.",
+    "exAr": "هو يساعد أخاه الأصغر في الواجبات.",
+    "exEn": "He helps his younger brother with homework."
+  },
+  {
+    "sv": "ett ljus",
+    "ar": "شمعة / ضوء",
+    "en": "a candle / light",
+    "ex": "Det blir mysigt när man tänder ett ljus.",
+    "exAr": "يصبح الجو دافئاً ومريحاً عندما نشعل شمعة.",
+    "exEn": "It gets cozy when you light a candle."
+  },
+  {
+    "sv": "luft",
+    "ar": "هواء",
+    "en": "air",
+    "ex": "Det är skönt att andas frisk luft i skogen.",
+    "exAr": "من الجميل تنفس الهواء النقي في الغابة.",
+    "exEn": "It is nice to breathe fresh air in the forest."
+  },
+  {
+    "sv": "en lunch",
+    "ar": "وجبة غداء",
+    "en": "a lunch",
+    "ex": "Efter träningen äter de en nyttig lunch.",
+    "exAr": "بعد التمرين يتناولون غداءً صحياً.",
+    "exEn": "After the workout they eat a healthy lunch."
+  },
+  {
+    "sv": "en lunga",
+    "ar": "رئة",
+    "en": "a lung",
+    "ex": "Vi andas luft med våra lungor.",
+    "exAr": "نتنفس الهواء برئتينا.",
+    "exEn": "We breathe air with our lungs."
+  },
+  {
+    "sv": "en lägenhet",
+    "ar": "شقة",
+    "en": "an apartment",
+    "ex": "Vi letar efter en ny lägenhet på nätet.",
+    "exAr": "نحن نبحث عن شقة جديدة على الإنترنت.",
+    "exEn": "We are looking for a new apartment online."
+  },
+  {
+    "sv": "en lärare",
+    "ar": "معلم / معلمة",
+    "en": "a teacher",
+    "ex": "Vår lärare förklarar orden på tavlan.",
+    "exAr": "معلمنا يشرح الكلمات على السبورة.",
+    "exEn": "Our teacher explains the words on the board."
+  },
+  {
+    "sv": "ett lår",
+    "ar": "فخذ",
+    "en": "a thigh",
+    "ex": "Muskeln i låret är stor.",
+    "exAr": "العضلة في الفخذ كبيرة.",
+    "exEn": "The muscle in the thigh is large."
+  },
+  {
+    "sv": "lår",
+    "ar": "أفخاذ",
+    "en": "thighs",
+    "ex": "Cykling tränar både lår och vader.",
+    "exAr": "ركوب الدراجة يمرّن كلاً من الفخذين والساقين.",
+    "exEn": "Cycling trains both thighs and calves."
+  },
+  {
+    "sv": "en lördag",
+    "ar": "يوم السبت",
+    "en": "a Saturday",
+    "ex": "På lördag ska vi gå på fest.",
+    "exAr": "يوم السبت سنذهب إلى حفلة.",
+    "exEn": "On Saturday we are going to a party."
+  },
+  {
+    "sv": "en mage",
+    "ar": "بطن / معدة",
+    "en": "a stomach / belly",
+    "ex": "Barnet har ont i magen.",
+    "exAr": "الطفل لديه ألم في بطنه.",
+    "exEn": "The child has a stomach ache."
+  },
+  {
+    "sv": "maj",
+    "ar": "شهر مايو (أيار)",
+    "en": "May",
+    "ex": "I maj blir träden gröna och vackra.",
+    "exAr": "في شهر مايو تصبح الأشجار خضراء وجميلة.",
+    "exEn": "In May the trees turn green and beautiful."
+  }
+]
