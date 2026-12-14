@@ -1,49 +1,331 @@
 [
-  {"sv": "stressig", "ar": "مُجهِد / مليء بالضغوط", "en": "stressful", "sw": "när man har bråttom och mycket att göra"},
-  {"sv": "vaknar", "ar": "يستيقظ", "en": "wakes up", "sw": "slutar sova och öppnar ögonen"},
-  {"sv": "duschar", "ar": "يستحم", "en": "takes a shower", "sw": "tvättar kroppen under rinnande vatten"},
-  {"sv": "länge", "ar": "لوقت طويل", "en": "for a long time", "sw": "under lång tid"},
-  {"sv": "fixar", "ar": "يُحضّر / يُجهّز", "en": "prepares / fixes", "sw": "ordnar eller gör i ordning något"},
-  {"sv": "en frukost", "ar": "فطور", "en": "a breakfast", "sw": "dagens första måltid på morgonen"},
-  {"sv": "ställer", "ar": "يضع (بشكل عمودي/على الطاولة)", "en": "puts / places", "sw": "sätter något på en plats, till exempel på ett bord"},
-  {"sv": "juice", "ar": "عصير", "en": "juice", "sw": "dryck gjord av pressad frukt"},
-  {"sv": "bröd", "ar": "خبز", "en": "bread", "sw": "mat bakad av mjöl, vatten och jäst"},
-  {"sv": "en ost", "ar": "جبن", "en": "a cheese", "sw": "pålägg gjort av mjölk"},
-  {"sv": "smör", "ar": "زبدة", "en": "butter", "sw": "fett som man brer på bröd eller steker i"},
-  {"sv": "ett bord", "ar": "طاولة", "en": "a table", "sw": "möbel med en skiva och ben som man äter eller arbetar vid"},
-  {"sv": "väcker", "ar": "يُوقظ (شخصاً آخر)", "en": "wakes someone up", "sw": "får någon annan att sluta sova"},
-  {"sv": "ett barn", "ar": "طفل", "en": "a child", "sw": "en ung människa, pojke eller flicka"},
-  {"sv": "trött", "ar": "متعب / نعسان", "en": "tired", "sw": "när man behöver sova eller vila"},
-  {"sv": "skyndar sig", "ar": "يُسرع / يستعجل", "en": "hurries up", "sw": "gör något snabbt för att hinna i tid"},
-  {"sv": "äter", "ar": "يأكل", "en": "eats", "sw": "tuggar och sväljer mat"},
-  {"sv": "en skola", "ar": "مدرسة", "en": "a school", "sw": "plats där barn och vuxna studerar och lär sig"},
-  {"sv": "börjar", "ar": "يبدأ", "en": "starts / begins", "sw": "sätter igång med något"},
-  {"sv": "bråttom", "ar": "مستعجل / على عجلة", "en": "in a hurry", "sw": "att ha ont om tid"},
-  {"sv": "släcker", "ar": "يُطفئ (الضوء أو النار)", "en": "turns off (light)", "sw": "stänger av en lampa eller eld"},
-  {"sv": "ett hus", "ar": "بيت / منزل", "en": "a house", "sw": "byggnad där människor bor"},
-  {"sv": "låser", "ar": "يُقفل (بالمفتاح)", "en": "locks", "sw": "stänger en dörr med nyckel"},
-  {"sv": "en dörr", "ar": "باب", "en": "a door", "sw": "öppning in till ett hus eller ett rum som kan stängas"},
-  {"sv": "springer", "ar": "يركض / يجري", "en": "runs", "sw": "förflyttar sig snabbt med benen"},
-  {"sv": "en buss", "ar": "حافلة / باص", "en": "a bus", "sw": "stort fordon som kör många passagerare i trafik"},
-  {"sv": "slutar", "ar": "ينتهي / يُنهي (العمل أو الدراسة)", "en": "finishes / ends", "sw": "blir färdig med skolan eller jobbet för dagen"},
-  {"sv": "ett jobb", "ar": "عمل / وظيفة", "en": "a job / work", "sw": "arbete som man tjänar pengar på"},
-  {"sv": "hämtar", "ar": "يُحضر / يأخذ (طفله من الروضة مثلاً)", "en": "picks up / fetches", "sw": "går och tar med sig någon eller något tillbaka"},
-  {"sv": "ett fritids", "ar": "نادي ما بعد المدرسة للأطفال", "en": "after-school care center", "sw": "verksamhet för skolbarn före och efter skoldagen"},
-  {"sv": "åker", "ar": "يذهب (بواسطة وسيلة نقل)", "en": "goes / travels (by vehicle)", "sw": "reser med buss, bil eller tåg"},
-  {"sv": "handlar", "ar": "يتسوّق / يشتري", "en": "shops / buys groceries", "sw": "köper mat eller varor i en affär"},
-  {"sv": "gråter", "ar": "يبكي", "en": "cries", "sw": "fäller tårar när man är ledsen eller arg"},
-  {"sv": "en affär", "ar": "متجر / دكان", "en": "a store / shop", "sw": "butik där man köper mat eller andra saker"},
-  {"sv": "stressad", "ar": "متوتر / مضغوط", "en": "stressed", "sw": "känsla av oro när man har för mycket att göra på kort tid"},
-  {"sv": "lagar mat", "ar": "يطبخ الطعام", "en": "cooks food", "sw": "tillagar en måltid i köket"},
-  {"sv": "steker", "ar": "يقلي / يشوي في المقلاة", "en": "fries", "sw": "tillagar mat i en varm stekpanna med smör eller olja"},
-  {"sv": "en köttbulle", "ar": "كرة لحم سويدية", "en": "a meatball", "sw": "liten rund bulle av stekt köttfärs"},
-  {"sv": "kokar", "ar": "يسلق / يغلي", "en": "boils", "sw": "tillagar mat i bubblande hett vatten"},
-  {"sv": "pasta", "ar": "معكرونة", "en": "pasta", "sw": "mat gjort av mjöl och vatten som kokas, t.ex. spagetti"},
-  {"sv": "en läxa", "ar": "واجب منزلي", "en": "homework", "sw": "skolarbete som man gör hemma"},
-  {"sv": "diskar", "ar": "يغسل الأطباق", "en": "washes the dishes", "sw": "rengör tallrikar, glas och bestick efter maten"},
-  {"sv": "tvättar", "ar": "يغسل الملابس", "en": "washes clothes / does laundry", "sw": "rengör smutsiga kläder i tvättmaskin"},
-  {"sv": "somnar", "ar": "يغفو / يغلبه النوم", "en": "falls asleep", "sw": "börjar sova"},
-  {"sv": "en soffa", "ar": "أريكة / كنبة", "en": "a sofa / couch", "sw": "mjuk sittmöbel för flera personer i vardagsrummet"},
-  {"sv": "längtar till", "ar": "يشتاق إلى / يتوق إلى", "en": "longs for / looks forward to", "sw": "önskar starkt att något ska komma snart"},
-  {"sv": "en helg", "ar": "عطلة نهاية الأسبوع", "en": "a weekend", "sw": "lördag och söndag när många är lediga"}
+  {
+    "sv": "stressig",
+    "ar": "مُجهِد / مليء بالضغوط",
+    "en": "stressful",
+    "sw": "när man har bråttom och mycket att göra",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/stressig.mp3"
+  },
+  {
+    "sv": "vaknar",
+    "ar": "يستيقظ",
+    "en": "wakes up",
+    "sw": "slutar sova och öppnar ögonen",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/vaknar.mp3"
+  },
+  {
+    "sv": "duschar",
+    "ar": "يستحم",
+    "en": "takes a shower",
+    "sw": "tvättar kroppen under rinnande vatten",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/duschar.mp3"
+  },
+  {
+    "sv": "länge",
+    "ar": "لوقت طويل",
+    "en": "for a long time",
+    "sw": "under lång tid",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/lange.mp3"
+  },
+  {
+    "sv": "fixar",
+    "ar": "يُحضّر / يُجهّز",
+    "en": "prepares / fixes",
+    "sw": "ordnar eller gör i ordning något",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/fixar.mp3"
+  },
+  {
+    "sv": "en frukost",
+    "ar": "فطور",
+    "en": "a breakfast",
+    "sw": "dagens första måltid på morgonen",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-frukost.mp3"
+  },
+  {
+    "sv": "ställer",
+    "ar": "يضع (بشكل عمودي/على الطاولة)",
+    "en": "puts / places",
+    "sw": "sätter något på en plats, till exempel på ett bord",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/staller.mp3"
+  },
+  {
+    "sv": "juice",
+    "ar": "عصير",
+    "en": "juice",
+    "sw": "dryck gjord av pressad frukt",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/juice.mp3"
+  },
+  {
+    "sv": "bröd",
+    "ar": "خبز",
+    "en": "bread",
+    "sw": "mat bakad av mjöl, vatten och jäst",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/brod.mp3"
+  },
+  {
+    "sv": "en ost",
+    "ar": "جبن",
+    "en": "a cheese",
+    "sw": "pålägg gjort av mjölk",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-ost.mp3"
+  },
+  {
+    "sv": "smör",
+    "ar": "زبدة",
+    "en": "butter",
+    "sw": "fett som man brer på bröd eller steker i",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/smor.mp3"
+  },
+  {
+    "sv": "ett bord",
+    "ar": "طاولة",
+    "en": "a table",
+    "sw": "möbel med en skiva och ben som man äter eller arbetar vid",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ett-bord.mp3"
+  },
+  {
+    "sv": "väcker",
+    "ar": "يُوقظ (شخصاً آخر)",
+    "en": "wakes someone up",
+    "sw": "får någon annan att sluta sova",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/vacker.mp3"
+  },
+  {
+    "sv": "ett barn",
+    "ar": "طفل",
+    "en": "a child",
+    "sw": "en ung människa, pojke eller flicka",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ett-barn.mp3"
+  },
+  {
+    "sv": "trött",
+    "ar": "متعب / نعسان",
+    "en": "tired",
+    "sw": "när man behöver sova eller vila",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/trott.mp3"
+  },
+  {
+    "sv": "skyndar sig",
+    "ar": "يُسرع / يستعجل",
+    "en": "hurries up",
+    "sw": "gör något snabbt för att hinna i tid",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/skyndar-sig.mp3"
+  },
+  {
+    "sv": "äter",
+    "ar": "يأكل",
+    "en": "eats",
+    "sw": "tuggar och sväljer mat",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ater.mp3"
+  },
+  {
+    "sv": "en skola",
+    "ar": "مدرسة",
+    "en": "a school",
+    "sw": "plats där barn och vuxna studerar och lär sig",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-skola.mp3"
+  },
+  {
+    "sv": "börjar",
+    "ar": "يبدأ",
+    "en": "starts / begins",
+    "sw": "sätter igång med något",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/borjar.mp3"
+  },
+  {
+    "sv": "bråttom",
+    "ar": "مستعجل / على عجلة",
+    "en": "in a hurry",
+    "sw": "att ha ont om tid",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/brattom.mp3"
+  },
+  {
+    "sv": "släcker",
+    "ar": "يُطفئ (الضوء أو النار)",
+    "en": "turns off (light)",
+    "sw": "stänger av en lampa eller eld",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/slacker.mp3"
+  },
+  {
+    "sv": "ett hus",
+    "ar": "بيت / منزل",
+    "en": "a house",
+    "sw": "byggnad där människor bor",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ett-hus.mp3"
+  },
+  {
+    "sv": "låser",
+    "ar": "يُقفل (بالمفتاح)",
+    "en": "locks",
+    "sw": "stänger en dörr med nyckel",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/laser.mp3"
+  },
+  {
+    "sv": "en dörr",
+    "ar": "باب",
+    "en": "a door",
+    "sw": "öppning in till ett hus eller ett rum som kan stängas",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-dorr.mp3"
+  },
+  {
+    "sv": "springer",
+    "ar": "يركض / يجري",
+    "en": "runs",
+    "sw": "förflyttar sig snabbt med benen",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/springer.mp3"
+  },
+  {
+    "sv": "en buss",
+    "ar": "حافلة / باص",
+    "en": "a bus",
+    "sw": "stort fordon som kör många passagerare i trafik",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-buss.mp3"
+  },
+  {
+    "sv": "slutar",
+    "ar": "ينتهي / يُنهي (العمل أو الدراسة)",
+    "en": "finishes / ends",
+    "sw": "blir färdig med skolan eller jobbet för dagen",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/slutar.mp3"
+  },
+  {
+    "sv": "ett jobb",
+    "ar": "عمل / وظيفة",
+    "en": "a job / work",
+    "sw": "arbete som man tjänar pengar på",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ett-jobb.mp3"
+  },
+  {
+    "sv": "hämtar",
+    "ar": "يُحضر / يأخذ (طفله من الروضة مثلاً)",
+    "en": "picks up / fetches",
+    "sw": "går och tar med sig någon eller något tillbaka",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/hamtar.mp3"
+  },
+  {
+    "sv": "ett fritids",
+    "ar": "نادي ما بعد المدرسة للأطفال",
+    "en": "after-school care center",
+    "sw": "verksamhet för skolbarn före och efter skoldagen",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/ett-fritids.mp3"
+  },
+  {
+    "sv": "åker",
+    "ar": "يذهب (بواسطة وسيلة نقل)",
+    "en": "goes / travels (by vehicle)",
+    "sw": "reser med buss, bil eller tåg",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/aker.mp3"
+  },
+  {
+    "sv": "handlar",
+    "ar": "يتسوّق / يشتري",
+    "en": "shops / buys groceries",
+    "sw": "köper mat eller varor i en affär",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/handlar.mp3"
+  },
+  {
+    "sv": "gråter",
+    "ar": "يبكي",
+    "en": "cries",
+    "sw": "fäller tårar när man är ledsen eller arg",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/grater.mp3"
+  },
+  {
+    "sv": "en affär",
+    "ar": "متجر / دكان",
+    "en": "a store / shop",
+    "sw": "butik där man köper mat eller andra saker",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-affar.mp3"
+  },
+  {
+    "sv": "stressad",
+    "ar": "متوتر / مضغوط",
+    "en": "stressed",
+    "sw": "känsla av oro när man har för mycket att göra på kort tid",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/stressad.mp3"
+  },
+  {
+    "sv": "lagar mat",
+    "ar": "يطبخ الطعام",
+    "en": "cooks food",
+    "sw": "tillagar en måltid i köket",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/lagar-mat.mp3"
+  },
+  {
+    "sv": "steker",
+    "ar": "يقلي / يشوي في المقلاة",
+    "en": "fries",
+    "sw": "tillagar mat i en varm stekpanna med smör eller olja",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/steker.mp3"
+  },
+  {
+    "sv": "en köttbulle",
+    "ar": "كرة لحم سويدية",
+    "en": "a meatball",
+    "sw": "liten rund bulle av stekt köttfärs",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-kottbulle.mp3"
+  },
+  {
+    "sv": "kokar",
+    "ar": "يسلق / يغلي",
+    "en": "boils",
+    "sw": "tillagar mat i bubblande hett vatten",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/kokar.mp3"
+  },
+  {
+    "sv": "pasta",
+    "ar": "معكرونة",
+    "en": "pasta",
+    "sw": "mat gjort av mjöl och vatten som kokas, t.ex. spagetti",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/pasta.mp3"
+  },
+  {
+    "sv": "en läxa",
+    "ar": "واجب منزلي",
+    "en": "homework",
+    "sw": "skolarbete som man gör hemma",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-laxa.mp3"
+  },
+  {
+    "sv": "diskar",
+    "ar": "يغسل الأطباق",
+    "en": "washes the dishes",
+    "sw": "rengör tallrikar, glas och bestick efter maten",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/diskar.mp3"
+  },
+  {
+    "sv": "tvättar",
+    "ar": "يغسل الملابس",
+    "en": "washes clothes / does laundry",
+    "sw": "rengör smutsiga kläder i tvättmaskin",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/tvattar.mp3"
+  },
+  {
+    "sv": "somnar",
+    "ar": "يغفو / يغلبه النوم",
+    "en": "falls asleep",
+    "sw": "börjar sova",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/somnar.mp3"
+  },
+  {
+    "sv": "en soffa",
+    "ar": "أريكة / كنبة",
+    "en": "a sofa / couch",
+    "sw": "mjuk sittmöbel för flera personer i vardagsrummet",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-soffa.mp3"
+  },
+  {
+    "sv": "längtar till",
+    "ar": "يشتاق إلى / يتوق إلى",
+    "en": "longs for / looks forward to",
+    "sw": "önskar starkt att något ska komma snart",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/langtar-till.mp3"
+  },
+  {
+    "sv": "en helg",
+    "ar": "عطلة نهاية الأسبوع",
+    "en": "a weekend",
+    "sw": "lördag och söndag när många är lediga",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/audio/en-helg.mp3"
+  }
 ]
