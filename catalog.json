@@ -2,149 +2,149 @@
   "sv": [
     {
       "id": "sfi-kurs-b",
-      "ar": "منهج SFI B — المستوى الأساسي",
-      "en": "SFI Kurs B — Core Curriculum",
-      "sw": "SFI Kurs B",
+      "ar": "SFI B",
+      "en": "SFI B",
+      "sw": "SFI B",
       "books": [
         {
           "id": "sfi-b-grammar",
-          "ar": "التصنيف النحوي الشامل (17 مجموعة)",
-          "en": "Comprehensive Grammatical Classification (17 Sets)",
-          "sw": "Grammatisk ordlista (17 delar)",
+          "ar": "SFI B",
+          "en": "SFI B",
+          "sw": "SFI B",
           "topics": [
             {
               "id": "sfi-b-verb-1",
-              "ar": "الأفعال — الجزء 1",
-              "en": "Verbs — Part 1",
-              "sw": "Verb — Del 1",
+              "ar": "مجموعة الأفعال 1",
+              "en": "Verbs Group 1",
+              "sw": "Verbgrupp 1",
               "count": 34,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-verb-1.json"
             },
             {
               "id": "sfi-b-verb-2",
-              "ar": "الأفعال — الجزء 2",
-              "en": "Verbs — Part 2",
-              "sw": "Verb — Del 2",
+              "ar": "مجموعة الأفعال 2",
+              "en": "Verbs Group 2",
+              "sw": "Verbgrupp 2",
               "count": 34,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-verb-2.json"
             },
             {
               "id": "sfi-b-verb-3",
-              "ar": "الأفعال — الجزء 3",
-              "en": "Verbs — Part 3",
-              "sw": "Verb — Del 3",
+              "ar": "مجموعة الأفعال 3",
+              "en": "Verbs Group 3",
+              "sw": "Verbgrupp 3",
               "count": 34,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-verb-3.json"
             },
             {
               "id": "sfi-b-verb-4",
-              "ar": "الأفعال — الجزء 4",
-              "en": "Verbs — Part 4",
-              "sw": "Verb — Del 4",
+              "ar": "مجموعة الأفعال 4",
+              "en": "Verbs Group 4",
+              "sw": "Verbgrupp 4",
               "count": 33,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-verb-4.json"
             },
             {
               "id": "sfi-b-substantiv-1",
-              "ar": "الأسماء — الجزء 1",
-              "en": "Nouns — Part 1",
-              "sw": "Substantiv — Del 1",
+              "ar": "مجموعة الأسماء 1",
+              "en": "Nouns Group 1",
+              "sw": "Substantivgrupp 1",
               "count": 32,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-1.json"
             },
             {
               "id": "sfi-b-substantiv-2",
-              "ar": "الأسماء — الجزء 2",
-              "en": "Nouns — Part 2",
-              "sw": "Substantiv — Del 2",
+              "ar": "مجموعة الأسماء 2",
+              "en": "Nouns Group 2",
+              "sw": "Substantivgrupp 2",
               "count": 32,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-2.json"
             },
             {
               "id": "sfi-b-substantiv-3",
-              "ar": "الأسماء — الجزء 3",
-              "en": "Nouns — Part 3",
-              "sw": "Substantiv — Del 3",
+              "ar": "مجموعة الأسماء 3",
+              "en": "Nouns Group 3",
+              "sw": "Substantivgrupp 3",
               "count": 32,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-3.json"
             },
             {
               "id": "sfi-b-substantiv-4",
-              "ar": "الأسماء — الجزء 4",
-              "en": "Nouns — Part 4",
-              "sw": "Substantiv — Del 4",
+              "ar": "مجموعة الأسماء 4",
+              "en": "Nouns Group 4",
+              "sw": "Substantivgrupp 4",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-4.json"
             },
             {
               "id": "sfi-b-substantiv-5",
-              "ar": "الأسماء — الجزء 5",
-              "en": "Nouns — Part 5",
-              "sw": "Substantiv — Del 5",
+              "ar": "مجموعة الأسماء 5",
+              "en": "Nouns Group 5",
+              "sw": "Substantivgrupp 5",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-5.json"
             },
             {
               "id": "sfi-b-substantiv-6",
-              "ar": "الأسماء — الجزء 6",
-              "en": "Nouns — Part 6",
-              "sw": "Substantiv — Del 6",
+              "ar": "مجموعة الأسماء 6",
+              "en": "Nouns Group 6",
+              "sw": "Substantivgrupp 6",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-6.json"
             },
             {
               "id": "sfi-b-substantiv-7",
-              "ar": "الأسماء — الجزء 7",
-              "en": "Nouns — Part 7",
-              "sw": "Substantiv — Del 7",
+              "ar": "مجموعة الأسماء 7",
+              "en": "Nouns Group 7",
+              "sw": "Substantivgrupp 7",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-7.json"
             },
             {
               "id": "sfi-b-substantiv-8",
-              "ar": "الأسماء — الجزء 8",
-              "en": "Nouns — Part 8",
-              "sw": "Substantiv — Del 8",
+              "ar": "مجموعة الأسماء 8",
+              "en": "Nouns Group 8",
+              "sw": "Substantivgrupp 8",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-8.json"
             },
             {
               "id": "sfi-b-substantiv-9",
-              "ar": "الأسماء — الجزء 9",
-              "en": "Nouns — Part 9",
-              "sw": "Substantiv — Del 9",
+              "ar": "مجموعة الأسماء 9",
+              "en": "Nouns Group 9",
+              "sw": "Substantivgrupp 9",
               "count": 31,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-substantiv-9.json"
             },
             {
               "id": "sfi-b-adjektiv-1",
-              "ar": "الصفات — الجزء 1",
-              "en": "Adjectives — Part 1",
-              "sw": "Adjektiv — Del 1",
+              "ar": "مجموعة الصفات 1",
+              "en": "Adjectives Group 1",
+              "sw": "Adjektivgrupp 1",
               "count": 27,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-adjektiv-1.json"
             },
             {
               "id": "sfi-b-adjektiv-2",
-              "ar": "الصفات — الجزء 2",
-              "en": "Adjectives — Part 2",
-              "sw": "Adjektiv — Del 2",
+              "ar": "مجموعة الصفات 2",
+              "en": "Adjectives Group 2",
+              "sw": "Adjektivgrupp 2",
               "count": 27,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-adjektiv-2.json"
             },
             {
               "id": "sfi-b-adverb-konj",
-              "ar": "الظروف والروابط والكلمات الوظيفية",
-              "en": "Adverbs, Conjunctions & Function Words",
-              "sw": "Adverb, konjunktioner och småord",
+              "ar": "مجموعة الظروف والروابط",
+              "en": "Adverbs & Conjunctions Group",
+              "sw": "Adverb och konjunktioner",
               "count": 35,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-adverb-konj.json"
             },
             {
               "id": "sfi-b-uttryck",
-              "ar": "التعابير والعبارات الشائعة",
-              "en": "Common Expressions & Phrases",
-              "sw": "Vanliga uttryck och fraser",
+              "ar": "مجموعة التعابير والعبارات",
+              "en": "Expressions & Phrases Group",
+              "sw": "Uttryck och fraser",
               "count": 12,
               "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/sfi-b-uttryck.json"
             }
