@@ -2,14 +2,12 @@
   "sv": [
     {
       "id": "sfi-b",
-      "icon": "🎓",
       "ar": "مقرر SFI B (المرحلة ب)",
       "en": "Course SFI B",
       "sw": "Kurs SFI B",
       "books": [
         {
           "id": "sprakvagen-b",
-          "icon": "📘",
           "ar": "كتاب Språkvägen SFI B",
           "en": "Book: Språkvägen SFI B",
           "sw": "Bok: Språkvägen SFI B",
@@ -18,13 +16,13 @@
               "id": "sv-b-stressig-dag",
               "sw": "En stressig dag",
               "count": 47,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/courses/sv-b-stressig-dag.json"
+              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/courses/sv-b-stressig-dag.json"
             },
             {
               "id": "sv-b-basta-vanner",
               "sw": "Bästa vänner",
               "count": 17,
-              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/courses/sv-b-basta-vanner.json"
+              "url": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/dicts/courses/sv-b-basta-vanner.json"
             }
           ]
         }
