@@ -5,7 +5,9 @@
     "en": "never",
     "ex": "Han glömmer aldrig sin mobil hemma.",
     "exAr": "هو لا ينسى هاتفه في المنزل أبداً.",
-    "exEn": "He never forgets his mobile phone at home."
+    "exEn": "He never forgets his mobile phone at home.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aldrig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aldrig-ex.mp3"
   },
   {
     "sv": "alltid",
@@ -13,7 +15,9 @@
     "en": "always",
     "ex": "Han kommer alltid i tid till skolan.",
     "exAr": "هو يأتي دائماً في الوقت المحدد إلى المدرسة.",
-    "exEn": "He always arrives on time to school."
+    "exEn": "He always arrives on time to school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/alltid.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/alltid-ex.mp3"
   },
   {
     "sv": "bakåt",
@@ -21,7 +25,9 @@
     "en": "backwards",
     "ex": "Han lutar sig bakåt och blundar.",
     "exAr": "هو يتكئ إلى الخلف ويغمض عينيه.",
-    "exEn": "He leans backwards and closes his eyes."
+    "exEn": "He leans backwards and closes his eyes.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bakat.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bakat-ex.mp3"
   },
   {
     "sv": "centralt",
@@ -29,7 +35,9 @@
     "en": "centrally / downtown",
     "ex": "Det är dyrt att bo centralt.",
     "exAr": "السكن في وسط المدينة مكلف.",
-    "exEn": "It is expensive to live centrally."
+    "exEn": "It is expensive to live centrally.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/centralt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/centralt-ex.mp3"
   },
   {
     "sv": "där",
@@ -37,7 +45,9 @@
     "en": "there",
     "ex": "De flyttade till Sundsvall och trivs bra där.",
     "exAr": "انتقلوا إلى سوندسفال ويشعرون بالراحة هناك.",
-    "exEn": "They moved to Sundsvall and enjoy it there."
+    "exEn": "They moved to Sundsvall and enjoy it there.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dar.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dar-ex.mp3"
   },
   {
     "sv": "efteråt",
@@ -45,7 +55,9 @@
     "en": "afterwards",
     "ex": "Vi tränar först och fikar efteråt.",
     "exAr": "نتمرن أولاً ونتناول القهوة بعد ذلك.",
-    "exEn": "We work out first and have fika afterwards."
+    "exEn": "We work out first and have fika afterwards.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/efterat.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/efterat-ex.mp3"
   },
   {
     "sv": "fortfarande",
@@ -53,7 +65,9 @@
     "en": "still",
     "ex": "Hon studerar fortfarande på universitetet.",
     "exAr": "هي ما زالت تدرس في الجامعة.",
-    "exEn": "She is still studying at the university."
+    "exEn": "She is still studying at the university.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fortfarande.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fortfarande-ex.mp3"
   },
   {
     "sv": "förut",
@@ -61,7 +75,9 @@
     "en": "previously / before",
     "ex": "Förut bodde vi i en liten by.",
     "exAr": "في السابق كنا نسكن في قرية صغيرة.",
-    "exEn": "Previously we lived in a small village."
+    "exEn": "Previously we lived in a small village.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forut.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forut-ex.mp3"
   },
   {
     "sv": "hans",
@@ -69,7 +85,9 @@
     "en": "his",
     "ex": "Hans dröm är att studera på universitetet.",
     "exAr": "حلمه هو الدراسة في الجامعة.",
-    "exEn": "His dream is to study at the university."
+    "exEn": "His dream is to study at the university.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hans.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hans-ex.mp3"
   },
   {
     "sv": "hemma",
@@ -77,7 +95,9 @@
     "en": "at home",
     "ex": "Idag stannar jag hemma och vilar.",
     "exAr": "اليوم أبقى في المنزل وأستريح.",
-    "exEn": "Today I stay at home and rest."
+    "exEn": "Today I stay at home and rest.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hemma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hemma-ex.mp3"
   },
   {
     "sv": "hennes",
@@ -85,7 +105,9 @@
     "en": "her / hers",
     "ex": "Hennes familj bor i ett annat land.",
     "exAr": "عائلتها تسكن في بلد آخر.",
-    "exEn": "Her family lives in another country."
+    "exEn": "Her family lives in another country.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hennes.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hennes-ex.mp3"
   },
   {
     "sv": "honom",
@@ -93,7 +115,9 @@
     "en": "him",
     "ex": "Jag ringer honom ikväll.",
     "exAr": "سأتصل به هذا المساء.",
-    "exEn": "I will call him tonight."
+    "exEn": "I will call him tonight.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/honom.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/honom-ex.mp3"
   },
   {
     "sv": "ibland",
@@ -101,7 +125,9 @@
     "en": "sometimes",
     "ex": "Ibland går vi på bio på helgen.",
     "exAr": "أحياناً نذهب إلى السينما في عطلة نهاية الأسبوع.",
-    "exEn": "Sometimes we go to the cinema on the weekend."
+    "exEn": "Sometimes we go to the cinema on the weekend.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ibland.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ibland-ex.mp3"
   },
   {
     "sv": "ingen",
@@ -109,7 +135,9 @@
     "en": "nobody / no one / none",
     "ex": "Ingen visste var hunden kom ifrån.",
     "exAr": "لا أحد كان يعرف من أين جاء الكلب.",
-    "exEn": "Nobody knew where the dog came from."
+    "exEn": "Nobody knew where the dog came from.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ingen.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ingen-ex.mp3"
   },
   {
     "sv": "ingenting",
@@ -117,7 +145,9 @@
     "en": "nothing",
     "ex": "Hon märker ingenting när hon läser.",
     "exAr": "هي لا تلاحظ شيئاً عندما تقرأ.",
-    "exEn": "She notices nothing when she reads."
+    "exEn": "She notices nothing when she reads.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ingenting.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ingenting-ex.mp3"
   },
   {
     "sv": "inne",
@@ -125,7 +155,9 @@
     "en": "inside",
     "ex": "När det är kallt ute leker barnen inne.",
     "exAr": "عندما يكون الجو بارداً في الخارج يلعب الأطفال في الداخل.",
-    "exEn": "When it is cold outside the children play inside."
+    "exEn": "When it is cold outside the children play inside.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/inne.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/inne-ex.mp3"
   },
   {
     "sv": "istället",
@@ -133,7 +165,9 @@
     "en": "instead",
     "ex": "Hon stannade i Sverige istället för att resa.",
     "exAr": "بقيت في السويد بدلاً من السفر.",
-    "exEn": "She stayed in Sweden instead of traveling."
+    "exEn": "She stayed in Sweden instead of traveling.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/istallet.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/istallet-ex.mp3"
   },
   {
     "sv": "kanske",
@@ -141,7 +175,9 @@
     "en": "maybe / perhaps",
     "ex": "Kanske hinner vi ta en kopp kaffe.",
     "exAr": "ربما نجد وقتاً لشرب كوب من القهوة.",
-    "exEn": "Maybe we have time for a cup of coffee."
+    "exEn": "Maybe we have time for a cup of coffee.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanske.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanske-ex.mp3"
   },
   {
     "sv": "mycket",
@@ -149,7 +185,9 @@
     "en": "very / much / a lot",
     "ex": "Tack så mycket för hjälpen!",
     "exAr": "شكراً جزيلاً على المساعدة!",
-    "exEn": "Thank you very much for the help!"
+    "exEn": "Thank you very much for the help!",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mycket.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mycket-ex.mp3"
   },
   {
     "sv": "några",
@@ -157,7 +195,9 @@
     "en": "some / a few",
     "ex": "De går några kilometer varje dag.",
     "exAr": "هم يمشون بضعة كيلومترات كل يوم.",
-    "exEn": "They walk a few kilometers every day."
+    "exEn": "They walk a few kilometers every day.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nagra.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nagra-ex.mp3"
   },
   {
     "sv": "också",
@@ -165,7 +205,9 @@
     "en": "also / too",
     "ex": "Jag tycker också om att promenera.",
     "exAr": "أنا أيضاً أحب المشي.",
-    "exEn": "I also like to walk."
+    "exEn": "I also like to walk.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ocksa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ocksa-ex.mp3"
   },
   {
     "sv": "ofta",
@@ -173,7 +215,9 @@
     "en": "often",
     "ex": "Hon tittar ofta på svensk teve.",
     "exAr": "هي تشاهد التلفاز السويدي كثيراً.",
-    "exEn": "She often watches Swedish TV."
+    "exEn": "She often watches Swedish TV.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ofta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ofta-ex.mp3"
   },
   {
     "sv": "omkring",
@@ -181,7 +225,9 @@
     "en": "around",
     "ex": "Hon tittar sig omkring i affären.",
     "exAr": "هي تنظر حولها في المتجر.",
-    "exEn": "She looks around in the store."
+    "exEn": "She looks around in the store.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/omkring.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/omkring-ex.mp3"
   },
   {
     "sv": "plötsligt",
@@ -189,7 +235,9 @@
     "en": "suddenly",
     "ex": "Plötsligt började det regna ute.",
     "exAr": "فجأة بدأت تمطر في الخارج.",
-    "exEn": "Suddenly it started raining outside."
+    "exEn": "Suddenly it started raining outside.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/plotsligt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/plotsligt-ex.mp3"
   },
   {
     "sv": "sakta",
@@ -197,7 +245,9 @@
     "en": "slowly",
     "ex": "De promenerar sakta och njuter av solen.",
     "exAr": "هم يمشون ببطء ويستمتعون بالشمس.",
-    "exEn": "They walk slowly and enjoy the sun."
+    "exEn": "They walk slowly and enjoy the sun.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sakta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sakta-ex.mp3"
   },
   {
     "sv": "samtidigt",
@@ -205,7 +255,9 @@
     "en": "at the same time",
     "ex": "Hon ringer ambulansen och hjälper mannen samtidigt.",
     "exAr": "هي تتصل بالإسعاف وتساعد الرجل في نفس الوقت.",
-    "exEn": "She calls the ambulance and helps the man at the same time."
+    "exEn": "She calls the ambulance and helps the man at the same time.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/samtidigt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/samtidigt-ex.mp3"
   },
   {
     "sv": "sedan",
@@ -213,7 +265,9 @@
     "en": "then / afterwards / since",
     "ex": "Först äter vi frukost och sedan går vi till skolan.",
     "exAr": "أولاً نتناول الإفطار ثم نذهب إلى المدرسة.",
-    "exEn": "First we eat breakfast and then we go to school."
+    "exEn": "First we eat breakfast and then we go to school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sedan.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sedan-ex.mp3"
   },
   {
     "sv": "snabbt",
@@ -221,7 +275,9 @@
     "en": "fast / quickly",
     "ex": "Tåget går mycket snabbt.",
     "exAr": "القطار يسير بسرعة كبيرة.",
-    "exEn": "The train goes very fast."
+    "exEn": "The train goes very fast.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snabbt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snabbt-ex.mp3"
   },
   {
     "sv": "tillbaka",
@@ -229,7 +285,9 @@
     "en": "back",
     "ex": "Han kommer tillbaka hem klockan fem.",
     "exAr": "هو يعود إلى المنزل الساعة الخامسة.",
-    "exEn": "He comes back home at five o'clock."
+    "exEn": "He comes back home at five o'clock.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tillbaka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tillbaka-ex.mp3"
   },
   {
     "sv": "tills",
@@ -237,7 +295,9 @@
     "en": "until",
     "ex": "De fortsätter hjälpa honom tills ambulansen kommer.",
     "exAr": "يستمرون في مساعدته حتى تصل سيارة الإسعاف.",
-    "exEn": "They continue helping him until the ambulance arrives."
+    "exEn": "They continue helping him until the ambulance arrives.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tills.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tills-ex.mp3"
   },
   {
     "sv": "utanför",
@@ -245,7 +305,9 @@
     "en": "outside",
     "ex": "Taxin stannar utanför tågstationen.",
     "exAr": "تتوقف سيارة الأجرة خارج محطة القطار.",
-    "exEn": "The taxi stops outside the train station."
+    "exEn": "The taxi stops outside the train station.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/utanfor.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/utanfor-ex.mp3"
   },
   {
     "sv": "ute",
@@ -253,7 +315,9 @@
     "en": "outside",
     "ex": "På sommaren äter vi ofta lunch ute.",
     "exAr": "في الصيف غالباً ما نتناول الغداء في الخارج.",
-    "exEn": "In summer we often eat lunch outside."
+    "exEn": "In summer we often eat lunch outside.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ute.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ute-ex.mp3"
   },
   {
     "sv": "varandra",
@@ -261,7 +325,9 @@
     "en": "each other",
     "ex": "Grannarna hjälper varandra i huset.",
     "exAr": "الجيران يساعدون بعضهم البعض في المبنى.",
-    "exEn": "The neighbors help each other in the building."
+    "exEn": "The neighbors help each other in the building.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varandra.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varandra-ex.mp3"
   },
   {
     "sv": "varje",
@@ -269,7 +335,9 @@
     "en": "every / each",
     "ex": "Jag tränar svenska varje morgon.",
     "exAr": "أتدرب على السويدية كل صباح.",
-    "exEn": "I practice Swedish every morning."
+    "exEn": "I practice Swedish every morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varje.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varje-ex.mp3"
   },
   {
     "sv": "överallt",
@@ -277,6 +345,8 @@
     "en": "everywhere",
     "ex": "Hon letade efter sin mobil överallt.",
     "exAr": "بحثت عن هاتفها المحمول في كل مكان.",
-    "exEn": "She looked for her mobile phone everywhere."
+    "exEn": "She looked for her mobile phone everywhere.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/overallt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/overallt-ex.mp3"
   }
 ]

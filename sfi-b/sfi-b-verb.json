@@ -5,7 +5,9 @@
     "en": "uses",
     "ex": "Eleverna använder inte mobilen i klassrummet.",
     "exAr": "الطلاب لا يستخدمون الهاتف في الفصل.",
-    "exEn": "The students do not use the phone in the classroom."
+    "exEn": "The students do not use the phone in the classroom.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/anvander-anvanda.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/anvander-anvanda-ex.mp3"
   },
   {
     "sv": "arbetar (arbeta)",
@@ -13,7 +15,9 @@
     "en": "works",
     "ex": "Hon arbetar på ett sjukhus.",
     "exAr": "هي تعمل في مستشفى.",
-    "exEn": "She works at a hospital."
+    "exEn": "She works at a hospital.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/arbetar-arbeta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/arbetar-arbeta-ex.mp3"
   },
   {
     "sv": "badar (bada)",
@@ -21,7 +25,9 @@
     "en": "swims / bathes",
     "ex": "Barnen älskar att bada i sjön.",
     "exAr": "الأطفال يحبون السباحة في البحيرة.",
-    "exEn": "The children love to swim in the lake."
+    "exEn": "The children love to swim in the lake.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/badar-bada.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/badar-bada-ex.mp3"
   },
   {
     "sv": "behöver (behöva)",
@@ -29,7 +35,9 @@
     "en": "needs",
     "ex": "Jag behöver köpa mjölk och bröd.",
     "exAr": "أحتاج إلى شراء الحليب والخبز.",
-    "exEn": "I need to buy milk and bread."
+    "exEn": "I need to buy milk and bread.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/behover-behova.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/behover-behova-ex.mp3"
   },
   {
     "sv": "berättar (berätta)",
@@ -37,7 +45,9 @@
     "en": "tells (a story/news)",
     "ex": "Han berättar om sin resa till Japan.",
     "exAr": "هو يحكي عن رحلته إلى اليابان.",
-    "exEn": "He tells about his trip to Japan."
+    "exEn": "He tells about his trip to Japan.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/berattar-beratta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/berattar-beratta-ex.mp3"
   },
   {
     "sv": "beställer (beställa)",
@@ -45,7 +55,9 @@
     "en": "orders",
     "ex": "De beställer kaffe och en kanelbulle på kaféet.",
     "exAr": "هم يطلبون قهوة ولفافة قرفة في المقهى.",
-    "exEn": "They order coffee and a cinnamon bun at the café."
+    "exEn": "They order coffee and a cinnamon bun at the café.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bestaller-bestalla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bestaller-bestalla-ex.mp3"
   },
   {
     "sv": "betalar (betala)",
@@ -53,7 +65,9 @@
     "en": "pays",
     "ex": "Han betalar taxiföraren och springer till tåget.",
     "exAr": "هو يدفع لسائق التاكسي ويركض إلى القطار.",
-    "exEn": "He pays the taxi driver and runs to the train."
+    "exEn": "He pays the taxi driver and runs to the train.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/betalar-betala.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/betalar-betala-ex.mp3"
   },
   {
     "sv": "bjuder (bjuda)",
@@ -61,7 +75,9 @@
     "en": "invites / treats / offers",
     "ex": "Hon bjuder sin granne på kaffe och kaka.",
     "exAr": "هي تدعو جارتها لتناول القهوة والكعك.",
-    "exEn": "She treats her neighbor to coffee and cake."
+    "exEn": "She treats her neighbor to coffee and cake.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bjuder-bjuda.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bjuder-bjuda-ex.mp3"
   },
   {
     "sv": "blir (bli)",
@@ -69,7 +85,9 @@
     "en": "becomes / gets",
     "ex": "Han studerar hårt för att bli sjuksköterska.",
     "exAr": "هو يدرس بجد ليصبح ممرضاً.",
-    "exEn": "He studies hard to become a nurse."
+    "exEn": "He studies hard to become a nurse.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blir-bli.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blir-bli-ex.mp3"
   },
   {
     "sv": "blundar (blunda)",
@@ -77,7 +95,9 @@
     "en": "closes one's eyes",
     "ex": "Han blundar och vilar en stund.",
     "exAr": "هو يغمض عينيه ويستريح قليلاً.",
-    "exEn": "He closes his eyes and rests for a while."
+    "exEn": "He closes his eyes and rests for a while.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blundar-blunda.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blundar-blunda-ex.mp3"
   },
   {
     "sv": "blåser (blåsa)",
@@ -85,7 +105,9 @@
     "en": "blows",
     "ex": "Han blåser in luft i munnen.",
     "exAr": "هو ينفخ الهواء في الفم.",
-    "exEn": "He blows air into the mouth."
+    "exEn": "He blows air into the mouth.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blaser-blasa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blaser-blasa-ex.mp3"
   },
   {
     "sv": "bor (bo)",
@@ -93,7 +115,9 @@
     "en": "lives / resides",
     "ex": "Jag bor i Sundsvall med min familj.",
     "exAr": "أسكن في سوندسفال مع عائلتي.",
-    "exEn": "I live in Sundsvall with my family."
+    "exEn": "I live in Sundsvall with my family.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bor-bo.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bor-bo-ex.mp3"
   },
   {
     "sv": "brinner (brinna)",
@@ -101,7 +125,9 @@
     "en": "burns / is on fire",
     "ex": "En båt brinner och de ringer brandkåren.",
     "exAr": "قارب يحترق ويتصلون بالإطفاء.",
-    "exEn": "A boat is burning and they call the fire brigade."
+    "exEn": "A boat is burning and they call the fire brigade.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brinner-brinna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brinner-brinna-ex.mp3"
   },
   {
     "sv": "brukar (bruka)",
@@ -109,7 +135,9 @@
     "en": "usually (does)",
     "ex": "Vi brukar dricka kaffe efter lunchen.",
     "exAr": "نحن نعتاد شرب القهوة بعد الغداء.",
-    "exEn": "We usually drink coffee after lunch."
+    "exEn": "We usually drink coffee after lunch.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brukar-bruka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brukar-bruka-ex.mp3"
   },
   {
     "sv": "byter (byta)",
@@ -117,7 +145,9 @@
     "en": "changes / exchanges",
     "ex": "Träden byter färg på hösten.",
     "exAr": "الأشجار تغير لونها في الخريف.",
-    "exEn": "The trees change color in autumn."
+    "exEn": "The trees change color in autumn.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/byter-byta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/byter-byta-ex.mp3"
   },
   {
     "sv": "börjar (börja)",
@@ -125,7 +155,9 @@
     "en": "starts / begins",
     "ex": "Kursen börjar på måndag.",
     "exAr": "تبدأ الدورة يوم الاثنين.",
-    "exEn": "The course starts on Monday."
+    "exEn": "The course starts on Monday.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/borjar-borja.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/borjar-borja-ex.mp3"
   },
   {
     "sv": "delar ut (dela ut)",
@@ -133,7 +165,9 @@
     "en": "hands out / distributes",
     "ex": "Personalen delar ut mat och medicin.",
     "exAr": "الموظفون يوزعون الطعام والدواء.",
-    "exEn": "The staff hands out food and medicine."
+    "exEn": "The staff hands out food and medicine.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/delar-ut-dela-ut.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/delar-ut-dela-ut-ex.mp3"
   },
   {
     "sv": "dog (dö)",
@@ -141,7 +175,9 @@
     "en": "died",
     "ex": "Ägaren dog för många år sedan.",
     "exAr": "توفي المالك منذ سنوات عديدة.",
-    "exEn": "The owner died many years ago."
+    "exEn": "The owner died many years ago.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dog-do.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dog-do-ex.mp3"
   },
   {
     "sv": "dricker (dricka)",
@@ -149,7 +185,9 @@
     "en": "drinks",
     "ex": "Han dricker kaffe på morgonen.",
     "exAr": "هو يشرب القهوة في الصباح.",
-    "exEn": "He drinks coffee in the morning."
+    "exEn": "He drinks coffee in the morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dricker-dricka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dricker-dricka-ex.mp3"
   },
   {
     "sv": "dör (dö)",
@@ -157,7 +195,9 @@
     "en": "dies",
     "ex": "Många djur dör när skogen förstörs.",
     "exAr": "تموت حيوانات كثيرة عندما تُدمَّر الغابة.",
-    "exEn": "Many animals die when the forest is destroyed."
+    "exEn": "Many animals die when the forest is destroyed.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dor-do.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dor-do-ex.mp3"
   },
   {
     "sv": "fikar (fika)",
@@ -165,7 +205,9 @@
     "en": "has a coffee break (fika)",
     "ex": "Vännerna träffas och fikar varje lördag.",
     "exAr": "يلتقي الأصدقاء ويتناولون القهوة والحلوى كل سبت.",
-    "exEn": "The friends meet and have fika every Saturday."
+    "exEn": "The friends meet and have fika every Saturday.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fikar-fika.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fikar-fika-ex.mp3"
   },
   {
     "sv": "flyttar (flytta)",
@@ -173,7 +215,9 @@
     "en": "moves (house)",
     "ex": "Nästa månad flyttar vi till en större lägenhet.",
     "exAr": "الشهر القادم سننتقل إلى شقة أكبر.",
-    "exEn": "Next month we are moving to a larger apartment."
+    "exEn": "Next month we are moving to a larger apartment.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/flyttar-flytta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/flyttar-flytta-ex.mp3"
   },
   {
     "sv": "fokuserar (fokusera)",
@@ -181,7 +225,9 @@
     "en": "focuses",
     "ex": "Hon fokuserar på sina studier.",
     "exAr": "هي تركز على دراستها.",
-    "exEn": "She focuses on her studies."
+    "exEn": "She focuses on her studies.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fokuserar-fokusera.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fokuserar-fokusera-ex.mp3"
   },
   {
     "sv": "fortsätter (fortsätta)",
@@ -189,7 +235,9 @@
     "en": "continues",
     "ex": "Vi fortsätter att träna varje dag.",
     "exAr": "نستمر في التدريب كل يوم.",
-    "exEn": "We continue practicing every day."
+    "exEn": "We continue practicing every day.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fortsatter-fortsatta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fortsatter-fortsatta-ex.mp3"
   },
   {
     "sv": "funderar (fundera)",
@@ -197,7 +245,9 @@
     "en": "ponders / thinks about",
     "ex": "Hon funderar på vilket yrke hon ska välja.",
     "exAr": "هي تفكر بعمق في المهنة التي ستختارها.",
-    "exEn": "She is pondering which profession to choose."
+    "exEn": "She is pondering which profession to choose.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/funderar-fundera.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/funderar-fundera-ex.mp3"
   },
   {
     "sv": "färgar (färga)",
@@ -205,7 +255,9 @@
     "en": "dyes / colors",
     "ex": "Frisören färgar kundens hår.",
     "exAr": "مصفف الشعر يصبغ شعر الزبونة.",
-    "exEn": "The hairdresser dyes the customer's hair."
+    "exEn": "The hairdresser dyes the customer's hair.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fargar-farga.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/fargar-farga-ex.mp3"
   },
   {
     "sv": "får (få)",
@@ -213,7 +265,9 @@
     "en": "gets / receives / may",
     "ex": "Han får ett brev från sin familj.",
     "exAr": "هو يحصل على رسالة من عائلته.",
-    "exEn": "He receives a letter from his family."
+    "exEn": "He receives a letter from his family.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/far-fa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/far-fa-ex.mp3"
   },
   {
     "sv": "följer med (följa med)",
@@ -221,7 +275,9 @@
     "en": "comes along / accompanies",
     "ex": "Min bror följer med mig till läkaren.",
     "exAr": "أخي يرافقني إلى الطبيب.",
-    "exEn": "My brother accompanies me to the doctor."
+    "exEn": "My brother accompanies me to the doctor.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/foljer-med-folja-med.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/foljer-med-folja-med-ex.mp3"
   },
   {
     "sv": "förstör (förstöra)",
@@ -229,7 +285,9 @@
     "en": "destroys / ruins",
     "ex": "Nedskräpning förstör naturen.",
     "exAr": "رمي النفايات يدمّر الطبيعة.",
-    "exEn": "Littering destroys nature."
+    "exEn": "Littering destroys nature.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forstor-forstora.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forstor-forstora-ex.mp3"
   },
   {
     "sv": "försöker (försöka)",
@@ -237,7 +295,9 @@
     "en": "tries",
     "ex": "Hon försöker förstå alla nya ord.",
     "exAr": "هي تحاول فهم جميع الكلمات الجديدة.",
-    "exEn": "She tries to understand all the new words."
+    "exEn": "She tries to understand all the new words.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forsoker-forsoka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/forsoker-forsoka-ex.mp3"
   },
   {
     "sv": "ger (ge)",
@@ -245,7 +305,9 @@
     "en": "gives",
     "ex": "Hon ger en fin present till sin vän.",
     "exAr": "هي تعطي هدية جميلة لصديقتها.",
-    "exEn": "She gives a nice gift to her friend."
+    "exEn": "She gives a nice gift to her friend.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ger-ge.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ger-ge-ex.mp3"
   },
   {
     "sv": "gifter sig (gifta sig)",
@@ -253,7 +315,9 @@
     "en": "gets married",
     "ex": "Min bästa vän gifter sig i Malmö i sommar.",
     "exAr": "أفضل أصدقائي سيتزوج في مالمو هذا الصيف.",
-    "exEn": "My best friend is getting married in Malmö this summer."
+    "exEn": "My best friend is getting married in Malmö this summer.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gifter-sig-gifta-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gifter-sig-gifta-sig-ex.mp3"
   },
   {
     "sv": "glömmer (glömma)",
@@ -261,7 +325,9 @@
     "en": "forgets",
     "ex": "Glöm inte att låsa dörren!",
     "exAr": "لا تنسَ أن تقفل الباب!",
-    "exEn": "Don't forget to lock the door!"
+    "exEn": "Don't forget to lock the door!",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/glommer-glomma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/glommer-glomma-ex.mp3"
   },
   {
     "sv": "grillar (grilla)",
@@ -269,7 +335,9 @@
     "en": "barbecues / grills",
     "ex": "På sommaren grillar vi korv och grönsaker.",
     "exAr": "في الصيف نشوي النقانق والخضروات.",
-    "exEn": "In summer we grill sausages and vegetables."
+    "exEn": "In summer we grill sausages and vegetables.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/grillar-grilla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/grillar-grilla-ex.mp3"
   },
   {
     "sv": "gör (göra)",
@@ -277,7 +345,9 @@
     "en": "does / makes",
     "ex": "Vad gör du på helgen?",
     "exAr": "ماذا تفعل في عطلة نهاية الأسبوع؟",
-    "exEn": "What do you do on the weekend?"
+    "exEn": "What do you do on the weekend?",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gor-gora.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gor-gora-ex.mp3"
   },
   {
     "sv": "hinner (hinna)",
@@ -285,7 +355,9 @@
     "en": "makes it in time / catches",
     "ex": "Han springer för att hinna med tåget.",
     "exAr": "هو يركض ليلحق بالقطار.",
-    "exEn": "He runs to catch the train."
+    "exEn": "He runs to catch the train.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hinner-hinna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hinner-hinna-ex.mp3"
   },
   {
     "sv": "hittar (hitta)",
@@ -293,7 +365,9 @@
     "en": "finds",
     "ex": "De hittar en fin lägenhet i annonsen.",
     "exAr": "يجدون شقة جميلة في الإعلان.",
-    "exEn": "They find a nice apartment in the ad."
+    "exEn": "They find a nice apartment in the ad.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hittar-hitta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hittar-hitta-ex.mp3"
   },
   {
     "sv": "hjälper (hjälpa)",
@@ -301,7 +375,9 @@
     "en": "helps",
     "ex": "Vi hjälper varandra att lära oss svenska.",
     "exAr": "نحن نساعد بعضنا البعض لتعلم السويدية.",
-    "exEn": "We help each other learn Swedish."
+    "exEn": "We help each other learn Swedish.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hjalper-hjalpa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hjalper-hjalpa-ex.mp3"
   },
   {
     "sv": "häller upp (hälla upp)",
@@ -309,7 +385,9 @@
     "en": "pours",
     "ex": "Hon häller upp varmt te i två koppar.",
     "exAr": "هي تصب الشاي الساخن في كوبين.",
-    "exEn": "She pours warm tea into two cups."
+    "exEn": "She pours warm tea into two cups.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/haller-upp-halla-upp.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/haller-upp-halla-upp-ex.mp3"
   },
   {
     "sv": "hämtar (hämta)",
@@ -317,7 +395,9 @@
     "en": "picks up / fetches",
     "ex": "Pappa hämtar barnen från skolan klockan tre.",
     "exAr": "الأب يصطحب الأطفال من المدرسة الساعة الثالثة.",
-    "exEn": "Dad picks up the children from school at three."
+    "exEn": "Dad picks up the children from school at three.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hamtar-hamta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hamtar-hamta-ex.mp3"
   },
   {
     "sv": "jobbar (jobba)",
@@ -325,7 +405,9 @@
     "en": "works",
     "ex": "Han jobbar extra på kvällar och helger.",
     "exAr": "هو يعمل عملاً إضافياً في المساء وعطلات نهاية الأسبوع.",
-    "exEn": "He works extra on evenings and weekends."
+    "exEn": "He works extra on evenings and weekends.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/jobbar-jobba.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/jobbar-jobba-ex.mp3"
   },
   {
     "sv": "kastar (kasta)",
@@ -333,7 +415,9 @@
     "en": "throws",
     "ex": "Pojkarna kastar papper på varandra.",
     "exAr": "الأولاد يرمون الورق على بعضهم البعض.",
-    "exEn": "The boys throw paper at each other."
+    "exEn": "The boys throw paper at each other.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kastar-kasta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kastar-kasta-ex.mp3"
   },
   {
     "sv": "klarar (klara)",
@@ -341,7 +425,9 @@
     "en": "passes / manages",
     "ex": "Han klarar testet på första försöket.",
     "exAr": "هو يجتاز الاختبار من المحاولة الأولى.",
-    "exEn": "He passes the test on the first try."
+    "exEn": "He passes the test on the first try.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klarar-klara.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klarar-klara-ex.mp3"
   },
   {
     "sv": "kliar (klia)",
@@ -349,7 +435,9 @@
     "en": "itches",
     "ex": "Mina ögon kliar på grund av allergi.",
     "exAr": "عيناي تحكاني بسبب الحساسية.",
-    "exEn": "My eyes itch because of allergies."
+    "exEn": "My eyes itch because of allergies.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kliar-klia.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kliar-klia-ex.mp3"
   },
   {
     "sv": "klipper (klippa)",
@@ -357,7 +445,9 @@
     "en": "cuts (with scissors)",
     "ex": "Hon klipper kundens hår mycket noggrant.",
     "exAr": "هي تقص شعر الزبون بعناية فائقة.",
-    "exEn": "She cuts the customer's hair very carefully."
+    "exEn": "She cuts the customer's hair very carefully.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klipper-klippa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klipper-klippa-ex.mp3"
   },
   {
     "sv": "klär på sig (klä på sig)",
@@ -365,7 +455,9 @@
     "en": "gets dressed",
     "ex": "Han vaknar tidigt och klär på sig snabbt.",
     "exAr": "هو يستيقظ مبكراً ويرتدي ملابسه بسرعة.",
-    "exEn": "He wakes up early and gets dressed quickly."
+    "exEn": "He wakes up early and gets dressed quickly.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klar-pa-sig-kla-pa-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/klar-pa-sig-kla-pa-sig-ex.mp3"
   },
   {
     "sv": "kollar (kolla)",
@@ -373,7 +465,9 @@
     "en": "checks / looks",
     "ex": "Eleverna kollar ofta på sina mobiler.",
     "exAr": "الطلاب ينظرون كثيراً إلى هواتفهم.",
-    "exEn": "The students often check their phones."
+    "exEn": "The students often check their phones.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kollar-kolla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kollar-kolla-ex.mp3"
   },
   {
     "sv": "kommer (komma)",
@@ -381,7 +475,9 @@
     "en": "comes",
     "ex": "Min syster kommer på besök imorgon.",
     "exAr": "أختي ستأتي للزيارة غداً.",
-    "exEn": "My sister is coming to visit tomorrow."
+    "exEn": "My sister is coming to visit tomorrow.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kommer-komma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kommer-komma-ex.mp3"
   },
   {
     "sv": "koncentrerar sig (koncentrera sig)",
@@ -389,7 +485,9 @@
     "en": "concentrates",
     "ex": "Det är svårt att koncentrera sig när folk skriker.",
     "exAr": "من الصعب التركيز عندما يصرخ الناس.",
-    "exEn": "It is hard to concentrate when people shout."
+    "exEn": "It is hard to concentrate when people shout.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/koncentrerar-sig-koncentrera-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/koncentrerar-sig-koncentrera-sig-ex.mp3"
   },
   {
     "sv": "känner sig (känna sig)",
@@ -397,7 +495,9 @@
     "en": "feels",
     "ex": "Hon känner sig glad och nöjd idag.",
     "exAr": "هي تشعر بالسعادة والرضا اليوم.",
-    "exEn": "She feels happy and satisfied today."
+    "exEn": "She feels happy and satisfied today.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanner-sig-kanna-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanner-sig-kanna-sig-ex.mp3"
   },
   {
     "sv": "känns (kännas)",
@@ -405,7 +505,9 @@
     "en": "feels (like)",
     "ex": "Det känns bra att kunna prata svenska.",
     "exAr": "يبدو شعوراً رائعاً أن تستطيع التحدث بالسويدية.",
-    "exEn": "It feels good to be able to speak Swedish."
+    "exEn": "It feels good to be able to speak Swedish.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanns-kannas.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kanns-kannas-ex.mp3"
   },
   {
     "sv": "köper (köpa)",
@@ -413,7 +515,9 @@
     "en": "buys",
     "ex": "Vi köper färska grönsaker varje vecka.",
     "exAr": "نشتري خضروات طازجة كل أسبوع.",
-    "exEn": "We buy fresh vegetables every week."
+    "exEn": "We buy fresh vegetables every week.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/koper-kopa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/koper-kopa-ex.mp3"
   },
   {
     "sv": "lagar mat (laga mat)",
@@ -421,7 +525,9 @@
     "en": "cooks food",
     "ex": "Hon lagar mat åt sin sjuka granne.",
     "exAr": "هي تطبخ الطعام لجارتها المريضة.",
-    "exEn": "She cooks food for her sick neighbor."
+    "exEn": "She cooks food for her sick neighbor.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lagar-mat-laga-mat.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lagar-mat-laga-mat-ex.mp3"
   },
   {
     "sv": "leker (leka)",
@@ -429,7 +535,9 @@
     "en": "plays",
     "ex": "Barnen leker i lekparken efter skolan.",
     "exAr": "الأطفال يلعبون في حديقة الألعاب بعد المدرسة.",
-    "exEn": "The children play in the playground after school."
+    "exEn": "The children play in the playground after school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/leker-leka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/leker-leka-ex.mp3"
   },
   {
     "sv": "ler (le)",
@@ -437,7 +545,9 @@
     "en": "smiles",
     "ex": "Hon ler när hon ser sin gamla vän.",
     "exAr": "هي تبتسم عندما ترى صديقتها القديمة.",
-    "exEn": "She smiles when she sees her old friend."
+    "exEn": "She smiles when she sees her old friend.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ler-le.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ler-le-ex.mp3"
   },
   {
     "sv": "letar (leta)",
@@ -445,7 +555,9 @@
     "en": "searches / looks for",
     "ex": "Han letar efter sina nycklar överallt.",
     "exAr": "هو يبحث عن مفاتيحه في كل مكان.",
-    "exEn": "He looks for his keys everywhere."
+    "exEn": "He looks for his keys everywhere.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/letar-leta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/letar-leta-ex.mp3"
   },
   {
     "sv": "lutar sig (luta sig)",
@@ -453,7 +565,9 @@
     "en": "leans",
     "ex": "Han lutar sig bakåt i sätet på tåget.",
     "exAr": "هو يتكئ إلى الخلف في مقعد القطار.",
-    "exEn": "He leans back in the train seat."
+    "exEn": "He leans back in the train seat.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lutar-sig-luta-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lutar-sig-luta-sig-ex.mp3"
   },
   {
     "sv": "lyfter (lyfta)",
@@ -461,7 +575,9 @@
     "en": "lifts",
     "ex": "Hon lyfter tunga vikter på gymmet.",
     "exAr": "هي ترفع أوزاناً ثقيلة في النادي الرياضي.",
-    "exEn": "She lifts heavy weights at the gym."
+    "exEn": "She lifts heavy weights at the gym.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lyfter-lyfta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lyfter-lyfta-ex.mp3"
   },
   {
     "sv": "lägger (lägga)",
@@ -469,7 +585,9 @@
     "en": "puts / lays",
     "ex": "Hon lägger boken på bordet.",
     "exAr": "هي تضع الكتاب على الطاولة.",
-    "exEn": "She puts the book on the table."
+    "exEn": "She puts the book on the table.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lagger-lagga.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lagger-lagga-ex.mp3"
   },
   {
     "sv": "lämnar (lämna)",
@@ -477,7 +595,9 @@
     "en": "drops off / leaves",
     "ex": "Hon lämnar barnen på förskolan på morgonen.",
     "exAr": "هي توصل الأطفال إلى الروضة في الصباح.",
-    "exEn": "She drops off the children at preschool in the morning."
+    "exEn": "She drops off the children at preschool in the morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lamnar-lamna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lamnar-lamna-ex.mp3"
   },
   {
     "sv": "lämnar in (lämna in)",
@@ -485,7 +605,9 @@
     "en": "hands in / submits",
     "ex": "Eleverna lämnar in sina prov till läraren.",
     "exAr": "يسلّم الطلاب امتحاناتهم للمعلم.",
-    "exEn": "The students hand in their tests to the teacher."
+    "exEn": "The students hand in their tests to the teacher.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lamnar-in-lamna-in.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lamnar-in-lamna-in-ex.mp3"
   },
   {
     "sv": "längtar efter (längta efter)",
@@ -493,7 +615,9 @@
     "en": "longs for",
     "ex": "Vi längtar efter sol och värme.",
     "exAr": "نحن نتوق إلى الشمس والدفء.",
-    "exEn": "We long for sun and warmth."
+    "exEn": "We long for sun and warmth.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/langtar-efter-langta-efter.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/langtar-efter-langta-efter-ex.mp3"
   },
   {
     "sv": "lär sig (lära sig)",
@@ -501,7 +625,9 @@
     "en": "learns",
     "ex": "Man lär sig snabbt när man tränar varje dag.",
     "exAr": "يتعلم المرء بسرعة عندما يتدرب كل يوم.",
-    "exEn": "You learn quickly when you practice every day."
+    "exEn": "You learn quickly when you practice every day.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lar-sig-lara-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lar-sig-lara-sig-ex.mp3"
   },
   {
     "sv": "läser (läsa)",
@@ -509,7 +635,9 @@
     "en": "reads / studies",
     "ex": "Vi läser och skriver nya meningar.",
     "exAr": "نحن نقرأ ونكتب جملاً جديدة.",
-    "exEn": "We read and write new sentences."
+    "exEn": "We read and write new sentences.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/laser-lasa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/laser-lasa-ex.mp3"
   },
   {
     "sv": "låser (låsa)",
@@ -517,7 +645,9 @@
     "en": "locks",
     "ex": "Frisören låser salongen på kvällen.",
     "exAr": "مصفف الشعر يقفل الصالون في المساء.",
-    "exEn": "The hairdresser locks the salon in the evening."
+    "exEn": "The hairdresser locks the salon in the evening.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/laser-lasa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/laser-lasa-ex.mp3"
   },
   {
     "sv": "meddelar (meddela)",
@@ -525,7 +655,9 @@
     "en": "announces / informs",
     "ex": "Skolan meddelar resultatet på nätet.",
     "exAr": "تُعلن المدرسة النتيجة عبر الإنترنت.",
-    "exEn": "The school announces the result online."
+    "exEn": "The school announces the result online.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/meddelar-meddela.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/meddelar-meddela-ex.mp3"
   },
   {
     "sv": "missar (missa)",
@@ -533,7 +665,9 @@
     "en": "misses",
     "ex": "Han missar en lektion för att gå till tandläkaren.",
     "exAr": "هو يفوّت حصة ليذهب إلى طبيب الأسنان.",
-    "exEn": "He misses a lesson to go to the dentist."
+    "exEn": "He misses a lesson to go to the dentist.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/missar-missa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/missar-missa-ex.mp3"
   },
   {
     "sv": "märker (märka)",
@@ -541,7 +675,9 @@
     "en": "notices",
     "ex": "Hon märker ingenting när hon pluggar.",
     "exAr": "هي لا تلاحظ شيئاً عندما تذاكر.",
-    "exEn": "She notices nothing when she studies."
+    "exEn": "She notices nothing when she studies.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/marker-marka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/marker-marka-ex.mp3"
   },
   {
     "sv": "måste (måste)",
@@ -549,7 +685,9 @@
     "en": "must / have to",
     "ex": "Vi måste betala hyran i tid.",
     "exAr": "يجب علينا دفع الإيجار في الوقت المحدد.",
-    "exEn": "We must pay the rent on time."
+    "exEn": "We must pay the rent on time.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/maste-maste.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/maste-maste-ex.mp3"
   },
   {
     "sv": "nyser (nysa)",
@@ -557,7 +695,9 @@
     "en": "sneezes",
     "ex": "Han nyser ofta när blommorna slår ut.",
     "exAr": "هو يعطس كثيراً عندما تتفتح الأزهار.",
-    "exEn": "He sneezes often when the flowers bloom."
+    "exEn": "He sneezes often when the flowers bloom.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nyser-nysa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nyser-nysa-ex.mp3"
   },
   {
     "sv": "orkar (orka)",
@@ -565,7 +705,9 @@
     "en": "has the energy / manages",
     "ex": "Han är så trött att han inte orkar laga mat.",
     "exAr": "هو متعب جداً لدرجة أنه لا يملك طاقة للطبخ.",
-    "exEn": "He is so tired that he doesn't have the energy to cook."
+    "exEn": "He is so tired that he doesn't have the energy to cook.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/orkar-orka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/orkar-orka-ex.mp3"
   },
   {
     "sv": "oroar sig (oroa sig)",
@@ -573,7 +715,9 @@
     "en": "worries",
     "ex": "Oroa dig inte, allt kommer att gå bra!",
     "exAr": "لا تقلق، كل شيء سيسير على ما يرام!",
-    "exEn": "Don't worry, everything will go well!"
+    "exEn": "Don't worry, everything will go well!",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/oroar-sig-oroa-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/oroar-sig-oroa-sig-ex.mp3"
   },
   {
     "sv": "plockar (plocka)",
@@ -581,7 +725,9 @@
     "en": "picks / gathers",
     "ex": "Vi plockar bär i en korg.",
     "exAr": "نحن نقطف التوت في سلة.",
-    "exEn": "We pick berries into a basket."
+    "exEn": "We pick berries into a basket.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/plockar-plocka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/plockar-plocka-ex.mp3"
   },
   {
     "sv": "pluggar (plugga)",
@@ -589,7 +735,9 @@
     "en": "studies (informal)",
     "ex": "Hon pluggar inför provet hela eftermiddagen.",
     "exAr": "هي تذاكر للامتحان طوال فترة بعد الظهر.",
-    "exEn": "She studies for the test all afternoon."
+    "exEn": "She studies for the test all afternoon.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pluggar-plugga.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pluggar-plugga-ex.mp3"
   },
   {
     "sv": "pratar (prata)",
@@ -597,7 +745,9 @@
     "en": "talks / speaks",
     "ex": "Hon pratar bra svenska med sina vänner.",
     "exAr": "هي تتحدث السويدية جيداً مع أصدقائها.",
-    "exEn": "She speaks good Swedish with her friends."
+    "exEn": "She speaks good Swedish with her friends.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pratar-prata.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pratar-prata-ex.mp3"
   },
   {
     "sv": "promenerar (promenera)",
@@ -605,7 +755,9 @@
     "en": "walks / strolls",
     "ex": "De promenerar längs sjön varje kväll.",
     "exAr": "هم يتمشون على طول البحيرة كل مساء.",
-    "exEn": "They walk along the lake every evening."
+    "exEn": "They walk along the lake every evening.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/promenerar-promenera.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/promenerar-promenera-ex.mp3"
   },
   {
     "sv": "pustar ut (pusta ut)",
@@ -613,7 +765,9 @@
     "en": "breathes a sigh of relief",
     "ex": "När han hann med tåget kunde han pusta ut.",
     "exAr": "عندما لحق بالقطار استطاع أن يتنفس الصعداء.",
-    "exEn": "When he caught the train he could breathe a sigh of relief."
+    "exEn": "When he caught the train he could breathe a sigh of relief.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pustar-ut-pusta-ut.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pustar-ut-pusta-ut-ex.mp3"
   },
   {
     "sv": "regnar (regna)",
@@ -621,7 +775,9 @@
     "en": "rains",
     "ex": "Idag regnar det så ta med ett paraply.",
     "exAr": "اليوم تمطر لذا خذ معك مظلة.",
-    "exEn": "Today it is raining so take an umbrella."
+    "exEn": "Today it is raining so take an umbrella.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/regnar-regna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/regnar-regna-ex.mp3"
   },
   {
     "sv": "reser (resa)",
@@ -629,7 +785,9 @@
     "en": "travels",
     "ex": "Hon reser till sitt hemland på semestern.",
     "exAr": "هي تسافر إلى وطنها في العطلة.",
-    "exEn": "She travels to her homeland during vacation."
+    "exEn": "She travels to her homeland during vacation.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/reser-resa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/reser-resa-ex.mp3"
   },
   {
     "sv": "reser sig (resa sig)",
@@ -637,7 +795,9 @@
     "en": "stands up / gets up",
     "ex": "Hon reser sig upp och går hem.",
     "exAr": "هي تنهض وتذهب إلى المنزل.",
-    "exEn": "She stands up and goes home."
+    "exEn": "She stands up and goes home.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/reser-sig-resa-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/reser-sig-resa-sig-ex.mp3"
   },
   {
     "sv": "ringer (ringa)",
@@ -645,7 +805,9 @@
     "en": "calls (by phone)",
     "ex": "Jag ringer dig ikväll.",
     "exAr": "سأتصل بك هذا المساء.",
-    "exEn": "I will call you tonight."
+    "exEn": "I will call you tonight.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ringer-ringa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ringer-ringa-ex.mp3"
   },
   {
     "sv": "ringer på (ringa på)",
@@ -653,7 +815,9 @@
     "en": "rings the doorbell",
     "ex": "Hon ringer på dörren hos sin vän.",
     "exAr": "هي ترن جرس الباب عند صديقتها.",
-    "exEn": "She rings the doorbell at her friend's place."
+    "exEn": "She rings the doorbell at her friend's place.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ringer-pa-ringa-pa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ringer-pa-ringa-pa-ex.mp3"
   },
   {
     "sv": "riskerar (riskera)",
@@ -661,7 +825,9 @@
     "en": "risks",
     "ex": "Om man missar för många lektioner riskerar man betyget.",
     "exAr": "إذا فوّتّ حصصاً كثيرة فإنك تخاطر بدرجتك.",
-    "exEn": "If you miss too many lessons you risk your grade."
+    "exEn": "If you miss too many lessons you risk your grade.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/riskerar-riskera.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/riskerar-riskera-ex.mp3"
   },
   {
     "sv": "ritar (rita)",
@@ -669,7 +835,9 @@
     "en": "draws",
     "ex": "Hon ritar en sol och ett grönt träd.",
     "exAr": "هي ترسم شمساً وشجرة خضراء.",
-    "exEn": "She draws a sun and a green tree."
+    "exEn": "She draws a sun and a green tree.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ritar-rita.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ritar-rita-ex.mp3"
   },
   {
     "sv": "räddar (rädda)",
@@ -677,7 +845,9 @@
     "en": "saves / rescues",
     "ex": "Forskare försöker rädda vår planet.",
     "exAr": "العلماء يحاولون إنقاذ كوكبنا.",
-    "exEn": "Scientists try to save our planet."
+    "exEn": "Scientists try to save our planet.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/raddar-radda.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/raddar-radda-ex.mp3"
   },
   {
     "sv": "saknar (sakna)",
@@ -685,7 +855,9 @@
     "en": "misses",
     "ex": "Han saknar sin familj i hemlandet.",
     "exAr": "هو يشتاق لعائلته في وطنه.",
-    "exEn": "He misses his family in his homeland."
+    "exEn": "He misses his family in his homeland.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/saknar-sakna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/saknar-sakna-ex.mp3"
   },
   {
     "sv": "sitter (sitta)",
@@ -693,7 +865,9 @@
     "en": "sits / is sitting",
     "ex": "Vi sitter och pratar i två timmar.",
     "exAr": "نجلس ونتحدث لمدة ساعتين.",
-    "exEn": "We sit and talk for two hours."
+    "exEn": "We sit and talk for two hours.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sitter-sitta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sitter-sitta-ex.mp3"
   },
   {
     "sv": "sjunger (sjunga)",
@@ -701,7 +875,9 @@
     "en": "sings",
     "ex": "Barnen sjunger en sång för sina föräldrar.",
     "exAr": "الأطفال يغنون أغنية لوالديهم.",
-    "exEn": "The children sing a song for their parents."
+    "exEn": "The children sing a song for their parents.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sjunger-sjunga.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sjunger-sjunga-ex.mp3"
   },
   {
     "sv": "skiner (skina)",
@@ -709,7 +885,9 @@
     "en": "shines",
     "ex": "Det är härligt när solen skiner på morgonen.",
     "exAr": "من الرائع عندما تشرق الشمس في الصباح.",
-    "exEn": "It is lovely when the sun shines in the morning."
+    "exEn": "It is lovely when the sun shines in the morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skiner-skina.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skiner-skina-ex.mp3"
   },
   {
     "sv": "skrattar (skratta)",
@@ -717,7 +895,9 @@
     "en": "laughs",
     "ex": "De skrattar åt en rolig film.",
     "exAr": "هم يضحكون على فيلم مضحك.",
-    "exEn": "They laugh at a funny movie."
+    "exEn": "They laugh at a funny movie.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skrattar-skratta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skrattar-skratta-ex.mp3"
   },
   {
     "sv": "skriker (skrika)",
@@ -725,7 +905,9 @@
     "en": "shouts / screams",
     "ex": "Barnen leker och skriker högt.",
     "exAr": "الأطفال يلعبون ويصرخون بصوت عالٍ.",
-    "exEn": "The children play and shout loudly."
+    "exEn": "The children play and shout loudly.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skriker-skrika.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skriker-skrika-ex.mp3"
   },
   {
     "sv": "skriver (skriva)",
@@ -733,7 +915,9 @@
     "en": "writes",
     "ex": "Hon skriver ett svar i sin bok.",
     "exAr": "هي تكتب إجابة في دفترها.",
-    "exEn": "She writes an answer in her book."
+    "exEn": "She writes an answer in her book.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skriver-skriva.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/skriver-skriva-ex.mp3"
   },
   {
     "sv": "slutar (sluta)",
@@ -741,7 +925,9 @@
     "en": "ends / stops / finishes",
     "ex": "Jag slutar skolan klockan tre.",
     "exAr": "أنتهي من المدرسة الساعة الثالثة.",
-    "exEn": "I finish school at three o'clock."
+    "exEn": "I finish school at three o'clock.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slutar-sluta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slutar-sluta-ex.mp3"
   },
   {
     "sv": "släcker (släcka)",
@@ -749,7 +935,9 @@
     "en": "extinguishes / puts out",
     "ex": "Brandmännen släcker elden snabbt.",
     "exAr": "رجال الإطفاء يطفئون النار بسرعة.",
-    "exEn": "The firefighters put out the fire quickly."
+    "exEn": "The firefighters put out the fire quickly.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slacker-slacka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slacker-slacka-ex.mp3"
   },
   {
     "sv": "släpper ut (släppa ut)",
@@ -757,7 +945,9 @@
     "en": "emits / releases",
     "ex": "Bilar och fabriker släpper ut koldioxid.",
     "exAr": "السيارات والمصانع تطلق ثاني أكسيد الكربون.",
-    "exEn": "Cars and factories emit carbon dioxide."
+    "exEn": "Cars and factories emit carbon dioxide.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slapper-ut-slappa-ut.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slapper-ut-slappa-ut-ex.mp3"
   },
   {
     "sv": "slår ut (slå ut)",
@@ -765,7 +955,9 @@
     "en": "blooms / blossoms",
     "ex": "Blommorna slår ut i april och maj.",
     "exAr": "تتفتح الأزهار في أبريل ومايو.",
-    "exEn": "The flowers bloom in April and May."
+    "exEn": "The flowers bloom in April and May.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slar-ut-sla-ut.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/slar-ut-sla-ut-ex.mp3"
   },
   {
     "sv": "smälter (smälta)",
@@ -773,7 +965,9 @@
     "en": "melts",
     "ex": "Snön smälter när våren kommer.",
     "exAr": "يذوب الثلج عندما يأتي الربيع.",
-    "exEn": "The snow melts when spring arrives."
+    "exEn": "The snow melts when spring arrives.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/smalter-smalta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/smalter-smalta-ex.mp3"
   },
   {
     "sv": "snöar (snöa)",
@@ -781,7 +975,9 @@
     "en": "snows",
     "ex": "Det snöar mycket i januari.",
     "exAr": "تثلج كثيراً في شهر يناير.",
-    "exEn": "It snows a lot in January."
+    "exEn": "It snows a lot in January.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snoar-snoa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snoar-snoa-ex.mp3"
   },
   {
     "sv": "solar (sola)",
@@ -789,7 +985,9 @@
     "en": "sunbathes",
     "ex": "Många ligger på stranden och solar i juli.",
     "exAr": "الكثيرون يستلقون على الشاطئ ويتشمسون في يوليو.",
-    "exEn": "Many lie on the beach and sunbathe in July."
+    "exEn": "Many lie on the beach and sunbathe in July.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/solar-sola.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/solar-sola-ex.mp3"
   },
   {
     "sv": "spelar basket (spela basket)",
@@ -797,7 +995,9 @@
     "en": "plays basketball",
     "ex": "Eleverna spelar basket på rasten.",
     "exAr": "الطلاب يلعبون كرة السلة في الاستراحة.",
-    "exEn": "The students play basketball during the break."
+    "exEn": "The students play basketball during the break.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/spelar-basket-spela-basket.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/spelar-basket-spela-basket-ex.mp3"
   },
   {
     "sv": "spelar fotboll (spela fotboll)",
@@ -805,7 +1005,9 @@
     "en": "plays football / soccer",
     "ex": "Barnen spelar fotboll på gården.",
     "exAr": "الأطفال يلعبون كرة القدم في الفناء.",
-    "exEn": "The children play football in the yard."
+    "exEn": "The children play football in the yard.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/spelar-fotboll-spela-fotboll.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/spelar-fotboll-spela-fotboll-ex.mp3"
   },
   {
     "sv": "sprids (spridas)",
@@ -813,7 +1015,9 @@
     "en": "spreads",
     "ex": "Information sprids snabbt på nätet.",
     "exAr": "تنتشر المعلومات بسرعة على الإنترنت.",
-    "exEn": "Information spreads quickly online."
+    "exEn": "Information spreads quickly online.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sprids-spridas.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sprids-spridas-ex.mp3"
   },
   {
     "sv": "springer (springa)",
@@ -821,7 +1025,9 @@
     "en": "runs",
     "ex": "Han springer fem kilometer tre gånger i veckan.",
     "exAr": "هو يركض خمسة كيلومترات ثلاث مرات في الأسبوع.",
-    "exEn": "He runs five kilometers three times a week."
+    "exEn": "He runs five kilometers three times a week.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/springer-springa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/springer-springa-ex.mp3"
   },
   {
     "sv": "stannar (stanna)",
@@ -829,7 +1035,9 @@
     "en": "stops / stays",
     "ex": "Bussen stannar vid varje hållplats.",
     "exAr": "تتوقف الحافلة عند كل موقف.",
-    "exEn": "The bus stops at every stop."
+    "exEn": "The bus stops at every stop.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stannar-stanna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stannar-stanna-ex.mp3"
   },
   {
     "sv": "stiger av (stiga av)",
@@ -837,7 +1045,9 @@
     "en": "gets off / alights",
     "ex": "Hon stiger av bussen vid skolan.",
     "exAr": "هي تنزل من الحافلة عند المدرسة.",
-    "exEn": "She gets off the bus at the school."
+    "exEn": "She gets off the bus at the school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stiger-av-stiga-av.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stiger-av-stiga-av-ex.mp3"
   },
   {
     "sv": "stiger på (stiga på)",
@@ -845,7 +1055,9 @@
     "en": "gets on / boards",
     "ex": "Många elever stiger på bussen på morgonen.",
     "exAr": "يصعد كثير من الطلاب إلى الحافلة في الصباح.",
-    "exEn": "Many students get on the bus in the morning."
+    "exEn": "Many students get on the bus in the morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stiger-pa-stiga-pa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stiger-pa-stiga-pa-ex.mp3"
   },
   {
     "sv": "studerar (studera)",
@@ -853,7 +1065,9 @@
     "en": "studies",
     "ex": "Jag studerar på SFI för att lära mig svenska.",
     "exAr": "أدرس في SFI لأتعلم اللغة السويدية.",
-    "exEn": "I study at SFI to learn Swedish."
+    "exEn": "I study at SFI to learn Swedish.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/studerar-studera.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/studerar-studera-ex.mp3"
   },
   {
     "sv": "städar (städa)",
@@ -861,7 +1075,9 @@
     "en": "cleans",
     "ex": "Han städar lägenheten på lördagen.",
     "exAr": "هو ينظف الشقة يوم السبت.",
-    "exEn": "He cleans the apartment on Saturday."
+    "exEn": "He cleans the apartment on Saturday.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stadar-stada.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/stadar-stada-ex.mp3"
   },
   {
     "sv": "ställer (ställa)",
@@ -869,7 +1085,9 @@
     "en": "puts / places (upright)",
     "ex": "Hon ställer skorna i hallen.",
     "exAr": "هي تضع الأحذية في المدخل.",
-    "exEn": "She puts the shoes in the hallway."
+    "exEn": "She puts the shoes in the hallway.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/staller-stalla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/staller-stalla-ex.mp3"
   },
   {
     "sv": "ställer sig (ställa sig)",
@@ -877,7 +1095,9 @@
     "en": "stands up / positions oneself",
     "ex": "Han ställer sig vid busshållplatsen.",
     "exAr": "هو يقف عند موقف الحافلات.",
-    "exEn": "He stands at the bus stop."
+    "exEn": "He stands at the bus stop.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/staller-sig-stalla-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/staller-sig-stalla-sig-ex.mp3"
   },
   {
     "sv": "suckar (sucka)",
@@ -885,7 +1105,9 @@
     "en": "sighs",
     "ex": "Hon suckar djupt när det är för högt ljud.",
     "exAr": "هي تتنهد بعمق عندما يكون الصوت مرتفعاً جداً.",
-    "exEn": "She sighs deeply when it is too loud."
+    "exEn": "She sighs deeply when it is too loud.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/suckar-sucka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/suckar-sucka-ex.mp3"
   },
   {
     "sv": "svimmar (svimma)",
@@ -893,7 +1115,9 @@
     "en": "faints",
     "ex": "En person svimmar plötsligt på gymmet.",
     "exAr": "شخص يُغمى عليه فجأة في النادي الرياضي.",
-    "exEn": "A person suddenly faints at the gym."
+    "exEn": "A person suddenly faints at the gym.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svimmar-svimma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svimmar-svimma-ex.mp3"
   },
   {
     "sv": "säger (säga)",
@@ -901,7 +1125,9 @@
     "en": "says",
     "ex": "Läraren säger att vi är duktiga.",
     "exAr": "يقول المعلم إننا مجتهدون.",
-    "exEn": "The teacher says that we are doing well."
+    "exEn": "The teacher says that we are doing well.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sager-saga.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sager-saga-ex.mp3"
   },
   {
     "sv": "säger till (säga till)",
@@ -909,7 +1135,9 @@
     "en": "tells / lets someone know",
     "ex": "Hon säger till barnen att vara lite tystare.",
     "exAr": "هي تنبّه الأطفال ليكونوا أكثر هدوءاً.",
-    "exEn": "She tells the children to be a bit quieter."
+    "exEn": "She tells the children to be a bit quieter.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sager-till-saga-till.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sager-till-saga-till-ex.mp3"
   },
   {
     "sv": "sätter sig (sätta sig)",
@@ -917,7 +1145,9 @@
     "en": "sits down",
     "ex": "Hon sätter sig på en stol vid fönstret.",
     "exAr": "هي تجلس على كرسي بجانب النافذة.",
-    "exEn": "She sits down on a chair by the window."
+    "exEn": "She sits down on a chair by the window.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/satter-sig-satta-sig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/satter-sig-satta-sig-ex.mp3"
   },
   {
     "sv": "söker (söka)",
@@ -925,7 +1155,9 @@
     "en": "searches / applies for",
     "ex": "Hon söker information om utbildningen.",
     "exAr": "هي تبحث عن معلومات حول التعليم.",
-    "exEn": "She searches for information about the education."
+    "exEn": "She searches for information about the education.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/soker-soka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/soker-soka-ex.mp3"
   },
   {
     "sv": "tackar (tacka)",
@@ -933,7 +1165,9 @@
     "en": "thanks",
     "ex": "Hon tackar busschauffören för hjälpen.",
     "exAr": "هي تشكر سائق الحافلة على المساعدة.",
-    "exEn": "She thanks the bus driver for the help."
+    "exEn": "She thanks the bus driver for the help.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tackar-tacka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tackar-tacka-ex.mp3"
   },
   {
     "sv": "tar med (ta med)",
@@ -941,7 +1175,9 @@
     "en": "brings / takes along",
     "ex": "Ta med en bok till lektionen.",
     "exAr": "أحضر معك كتاباً إلى الدرس.",
-    "exEn": "Bring a book to the lesson."
+    "exEn": "Bring a book to the lesson.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tar-med-ta-med.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tar-med-ta-med-ex.mp3"
   },
   {
     "sv": "tar över (ta över)",
@@ -949,7 +1185,9 @@
     "en": "takes over",
     "ex": "Personalen i ambulansen tar över arbetet.",
     "exAr": "طاقم سيارة الإسعاف يتولى المهمة.",
-    "exEn": "The ambulance staff takes over the work."
+    "exEn": "The ambulance staff takes over the work.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tar-over-ta-over.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tar-over-ta-over-ex.mp3"
   },
   {
     "sv": "tittar (titta)",
@@ -957,7 +1195,9 @@
     "en": "looks / watches",
     "ex": "Hon tittar ut genom fönstret.",
     "exAr": "هي تنظر من خلال النافذة.",
-    "exEn": "She looks out the window."
+    "exEn": "She looks out the window.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tittar-titta.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tittar-titta-ex.mp3"
   },
   {
     "sv": "trivs (trivas)",
@@ -965,7 +1205,9 @@
     "en": "enjoys living/being somewhere",
     "ex": "Vi trivs väldigt bra i vår nya lägenhet.",
     "exAr": "نشعر براحة كبيرة في شقتنا الجديدة.",
-    "exEn": "We feel very comfortable in our new apartment."
+    "exEn": "We feel very comfortable in our new apartment.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trivs-trivas.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trivs-trivas-ex.mp3"
   },
   {
     "sv": "tror (tro)",
@@ -973,7 +1215,9 @@
     "en": "believes / thinks",
     "ex": "Jag tror att det blir soligt imorgon.",
     "exAr": "أعتقد أن الجو سيكون مشمساً غداً.",
-    "exEn": "I think it will be sunny tomorrow."
+    "exEn": "I think it will be sunny tomorrow.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tror-tro.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tror-tro-ex.mp3"
   },
   {
     "sv": "trycker (trycka)",
@@ -981,7 +1225,9 @@
     "en": "presses / pushes",
     "ex": "Hon trycker hårt på bröstet trettio gånger.",
     "exAr": "هي تضغط بقوة على الصدر ثلاثين مرة.",
-    "exEn": "She presses firmly on the chest thirty times."
+    "exEn": "She presses firmly on the chest thirty times.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trycker-trycka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trycker-trycka-ex.mp3"
   },
   {
     "sv": "träffas (träffas)",
@@ -989,7 +1235,9 @@
     "en": "meet (each other)",
     "ex": "Ska vi träffas på kaféet klockan tre?",
     "exAr": "هل نلتقي في المقهى الساعة الثالثة؟",
-    "exEn": "Shall we meet at the café at three o'clock?"
+    "exEn": "Shall we meet at the café at three o'clock?",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/traffas-traffas.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/traffas-traffas-ex.mp3"
   },
   {
     "sv": "tränar (träna)",
@@ -997,7 +1245,9 @@
     "en": "exercises / practices",
     "ex": "Vi tränar på gymmet tillsammans.",
     "exAr": "نحن نتمرن في النادي الرياضي معاً.",
-    "exEn": "We work out at the gym together."
+    "exEn": "We work out at the gym together.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tranar-trana.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tranar-trana-ex.mp3"
   },
   {
     "sv": "tycker om (tycka om)",
@@ -1005,7 +1255,9 @@
     "en": "likes",
     "ex": "Hon tycker om att läsa böcker.",
     "exAr": "هي تحب قراءة الكتب.",
-    "exEn": "She likes to read books."
+    "exEn": "She likes to read books.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tycker-om-tycka-om.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tycker-om-tycka-om-ex.mp3"
   },
   {
     "sv": "tänker (tänka)",
@@ -1013,7 +1265,9 @@
     "en": "thinks / intends",
     "ex": "Jag tänker studera vidare efter SFI.",
     "exAr": "أنوي مواصلة الدراسة بعد SFI.",
-    "exEn": "I intend to study further after SFI."
+    "exEn": "I intend to study further after SFI.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tanker-tanka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tanker-tanka-ex.mp3"
   },
   {
     "sv": "vaknar (vakna)",
@@ -1021,7 +1275,9 @@
     "en": "wakes up",
     "ex": "Jag vaknar klockan halv sju varje morgon.",
     "exAr": "أستيقظ الساعة السادسة والنصف كل صباح.",
-    "exEn": "I wake up at half past six every morning."
+    "exEn": "I wake up at half past six every morning.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vaknar-vakna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vaknar-vakna-ex.mp3"
   },
   {
     "sv": "vill (vilja)",
@@ -1029,7 +1285,9 @@
     "en": "wants",
     "ex": "Jag vill lära mig prata svenska flytande.",
     "exAr": "أريد أن أتعلم التحدث بالسويدية بطلاقة.",
-    "exEn": "I want to learn to speak Swedish fluently."
+    "exEn": "I want to learn to speak Swedish fluently.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vill-vilja.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vill-vilja-ex.mp3"
   },
   {
     "sv": "väljer (välja)",
@@ -1037,7 +1295,9 @@
     "en": "chooses",
     "ex": "Vi väljer att bo nära skolan.",
     "exAr": "نختار أن نسكن بالقرب من المدرسة.",
-    "exEn": "We choose to live close to the school."
+    "exEn": "We choose to live close to the school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/valjer-valja.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/valjer-valja-ex.mp3"
   },
   {
     "sv": "älskar (älska)",
@@ -1045,7 +1305,9 @@
     "en": "loves",
     "ex": "Jag älskar min familj över allt annat.",
     "exAr": "أحب عائلتي فوق كل شيء.",
-    "exEn": "I love my family above all else."
+    "exEn": "I love my family above all else.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/alskar-alska.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/alskar-alska-ex.mp3"
   },
   {
     "sv": "äter (äta)",
@@ -1053,7 +1315,9 @@
     "en": "eats",
     "ex": "Vi äter middag tillsammans klockan sex.",
     "exAr": "نتناول العشاء معاً الساعة السادسة.",
-    "exEn": "We eat dinner together at six o'clock."
+    "exEn": "We eat dinner together at six o'clock.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ater-ata.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ater-ata-ex.mp3"
   },
   {
     "sv": "åker (åka)",
@@ -1061,7 +1325,9 @@
     "en": "goes / travels (by vehicle)",
     "ex": "Jag åker buss till skolan varje dag.",
     "exAr": "أذهب بالحافلة إلى المدرسة كل يوم.",
-    "exEn": "I take the bus to school every day."
+    "exEn": "I take the bus to school every day.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aker-aka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aker-aka-ex.mp3"
   },
   {
     "sv": "ökar (öka)",
@@ -1069,7 +1335,9 @@
     "en": "increases",
     "ex": "Intresset för miljöfrågor ökar varje år.",
     "exAr": "الاهتمام بقضايا البيئة يزداد كل عام.",
-    "exEn": "Interest in environmental issues increases every year."
+    "exEn": "Interest in environmental issues increases every year.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/okar-oka.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/okar-oka-ex.mp3"
   },
   {
     "sv": "öppnar (öppna)",
@@ -1077,6 +1345,8 @@
     "en": "opens",
     "ex": "Grannen öppnar dörren och säger hej.",
     "exAr": "الجار يفتح الباب ويقول مرحباً.",
-    "exEn": "The neighbor opens the door and says hello."
+    "exEn": "The neighbor opens the door and says hello.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/oppnar-oppna.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/oppnar-oppna-ex.mp3"
   }
 ]

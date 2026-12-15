@@ -5,7 +5,9 @@
     "en": "active",
     "ex": "Han är en mycket aktiv pensionär.",
     "exAr": "هو متقاعد نشيط جداً.",
-    "exEn": "He is a very active retiree."
+    "exEn": "He is a very active retiree.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aktiv.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/aktiv-ex.mp3"
   },
   {
     "sv": "allergisk",
@@ -13,7 +15,9 @@
     "en": "allergic",
     "ex": "Många är allergiska mot pollen på våren.",
     "exAr": "الكثيرون مصابون بحساسية حبوب اللقاح في الربيع.",
-    "exEn": "Many are allergic to pollen in spring."
+    "exEn": "Many are allergic to pollen in spring.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/allergisk.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/allergisk-ex.mp3"
   },
   {
     "sv": "blommig",
@@ -21,7 +25,9 @@
     "en": "floral",
     "ex": "Det är en fin blommig klänning.",
     "exAr": "إنه فستان مشجّر جميل.",
-    "exEn": "It is a nice floral dress."
+    "exEn": "It is a nice floral dress.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blommig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blommig-ex.mp3"
   },
   {
     "sv": "blyg",
@@ -29,7 +35,9 @@
     "en": "shy",
     "ex": "Hon var blyg i början men nu pratar hon mycket.",
     "exAr": "كانت خجولة في البداية ولكنها الآن تتحدث كثيراً.",
-    "exEn": "She was shy at first but now she talks a lot."
+    "exEn": "She was shy at first but now she talks a lot.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blyg.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/blyg-ex.mp3"
   },
   {
     "sv": "blå",
@@ -37,7 +45,9 @@
     "en": "blue",
     "ex": "Himlen är blå idag.",
     "exAr": "السماء زرقاء اليوم.",
-    "exEn": "The sky is blue today."
+    "exEn": "The sky is blue today.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bla-ex.mp3"
   },
   {
     "sv": "bra",
@@ -45,7 +55,9 @@
     "en": "good",
     "ex": "Det var en riktigt bra film.",
     "exAr": "لقد كان فيلماً جيداً حقاً.",
-    "exEn": "That was a really good movie."
+    "exEn": "That was a really good movie.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bra.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bra-ex.mp3"
   },
   {
     "sv": "brun",
@@ -53,7 +65,9 @@
     "en": "brown",
     "ex": "Han köpte ett par bruna skor.",
     "exAr": "اشترى زوجاً من الأحذية البنية.",
-    "exEn": "He bought a pair of brown shoes."
+    "exEn": "He bought a pair of brown shoes.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brun.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/brun-ex.mp3"
   },
   {
     "sv": "bäst",
@@ -61,7 +75,9 @@
     "en": "best",
     "ex": "Hon är min bästa vän.",
     "exAr": "هي أفضل صديقة لي.",
-    "exEn": "She is my best friend."
+    "exEn": "She is my best friend.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bast.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/bast-ex.mp3"
   },
   {
     "sv": "chockad",
@@ -69,7 +85,9 @@
     "en": "shocked",
     "ex": "Alla blev chockade när olyckan hände.",
     "exAr": "أُصيب الجميع بالصدمة عندما وقع الحادث.",
-    "exEn": "Everyone was shocked when the accident happened."
+    "exEn": "Everyone was shocked when the accident happened.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/chockad.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/chockad-ex.mp3"
   },
   {
     "sv": "duktig",
@@ -77,7 +95,9 @@
     "en": "clever / skilled / good at",
     "ex": "Hon är mycket duktig på att tala svenska.",
     "exAr": "هي ماهرة جداً في التحدث بالسويدية.",
-    "exEn": "She is very good at speaking Swedish."
+    "exEn": "She is very good at speaking Swedish.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/duktig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/duktig-ex.mp3"
   },
   {
     "sv": "dyr",
@@ -85,7 +105,9 @@
     "en": "expensive",
     "ex": "Den här tröjan är fin men lite för dyr.",
     "exAr": "هذه الكنزة جميلة ولكنها غالية بعض الشيء.",
-    "exEn": "This sweater is nice but a bit too expensive."
+    "exEn": "This sweater is nice but a bit too expensive.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dyr.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dyr-ex.mp3"
   },
   {
     "sv": "död",
@@ -93,7 +115,9 @@
     "en": "dead",
     "ex": "Hunden är tyvärr död nu.",
     "exAr": "الكلب ميت للأسف الآن.",
-    "exEn": "The dog is unfortunately dead now."
+    "exEn": "The dog is unfortunately dead now.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dod.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/dod-ex.mp3"
   },
   {
     "sv": "ensam",
@@ -101,7 +125,9 @@
     "en": "alone / lonely",
     "ex": "Han kom ensam till Sverige för ett år sedan.",
     "exAr": "جاء وحيداً إلى السويد قبل عام.",
-    "exEn": "He came alone to Sweden a year ago."
+    "exEn": "He came alone to Sweden a year ago.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ensam.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ensam-ex.mp3"
   },
   {
     "sv": "favorit",
@@ -109,7 +135,9 @@
     "en": "favorite",
     "ex": "Sommar är min favoritårstid.",
     "exAr": "الصيف هو فصلي المفضل.",
-    "exEn": "Summer is my favorite season."
+    "exEn": "Summer is my favorite season.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/favorit.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/favorit-ex.mp3"
   },
   {
     "sv": "gamla",
@@ -117,7 +145,9 @@
     "en": "old (plural)",
     "ex": "I hemtjänsten hjälper man gamla människor.",
     "exAr": "في الرعاية المنزلية نساعد كبار السن.",
-    "exEn": "In home care you help elderly people."
+    "exEn": "In home care you help elderly people.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gamla.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gamla-ex.mp3"
   },
   {
     "sv": "gammal",
@@ -125,7 +155,9 @@
     "en": "old",
     "ex": "Hon hjälper en gammal dam att bära kassarna.",
     "exAr": "هي تساعد سيدة مسنة في حمل الأكياس.",
-    "exEn": "She helps an elderly lady carry the bags."
+    "exEn": "She helps an elderly lady carry the bags.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gammal.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gammal-ex.mp3"
   },
   {
     "sv": "glad",
@@ -133,7 +165,9 @@
     "en": "happy / glad",
     "ex": "Han blev mycket glad när han hittade sin väska.",
     "exAr": "أصبح سعيداً جداً عندما وجد حقيبته.",
-    "exEn": "He became very happy when he found his bag."
+    "exEn": "He became very happy when he found his bag.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/glad.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/glad-ex.mp3"
   },
   {
     "sv": "grön",
@@ -141,7 +175,9 @@
     "en": "green",
     "ex": "Skogen blir grön i maj.",
     "exAr": "تصبح الغابة خضراء في شهر مايو.",
-    "exEn": "The forest turns green in May."
+    "exEn": "The forest turns green in May.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gron.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gron-ex.mp3"
   },
   {
     "sv": "gul",
@@ -149,7 +185,9 @@
     "en": "yellow",
     "ex": "Solen är gul och varm.",
     "exAr": "الشمس صفراء ودافئة.",
-    "exEn": "The sun is yellow and warm."
+    "exEn": "The sun is yellow and warm.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gul.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/gul-ex.mp3"
   },
   {
     "sv": "halt",
@@ -157,7 +195,9 @@
     "en": "slippery",
     "ex": "Gå försiktigt för det är halt på gatan.",
     "exAr": "امشِ بحذر لأن الشارع زلق.",
-    "exEn": "Walk carefully because it is slippery on the street."
+    "exEn": "Walk carefully because it is slippery on the street.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/halt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/halt-ex.mp3"
   },
   {
     "sv": "hög",
@@ -165,7 +205,9 @@
     "en": "high / tall",
     "ex": "Hyran är väldigt hög i centrum.",
     "exAr": "الإيجار مرتفع جداً في وسط المدينة.",
-    "exEn": "The rent is very high downtown."
+    "exEn": "The rent is very high downtown.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hog.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/hog-ex.mp3"
   },
   {
     "sv": "kall",
@@ -173,7 +215,9 @@
     "en": "cold",
     "ex": "Vinden är kall idag.",
     "exAr": "الرياح باردة اليوم.",
-    "exEn": "The wind is cold today."
+    "exEn": "The wind is cold today.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kall.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kall-ex.mp3"
   },
   {
     "sv": "kokt",
@@ -181,7 +225,9 @@
     "en": "boiled / cooked",
     "ex": "Kokt potatis är gott till fisk.",
     "exAr": "البطاطا المسلوقة لذيذة مع السمك.",
-    "exEn": "Boiled potatoes are tasty with fish."
+    "exEn": "Boiled potatoes are tasty with fish.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kokt.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kokt-ex.mp3"
   },
   {
     "sv": "kvar",
@@ -189,7 +235,9 @@
     "en": "left / remaining",
     "ex": "Hennes väska är kvar på bussen.",
     "exAr": "حقيبتها بقيت في الحافلة.",
-    "exEn": "Her bag is left on the bus."
+    "exEn": "Her bag is left on the bus.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kvar.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/kvar-ex.mp3"
   },
   {
     "sv": "ledsen",
@@ -197,7 +245,9 @@
     "en": "sad",
     "ex": "Hon blev ledsen när hon inte kunde resa hem.",
     "exAr": "أصبحت حزينة عندما لم تستطع السفر إلى وطنها.",
-    "exEn": "She became sad when she could not travel home."
+    "exEn": "She became sad when she could not travel home.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ledsen.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/ledsen-ex.mp3"
   },
   {
     "sv": "lila",
@@ -205,7 +255,9 @@
     "en": "purple",
     "ex": "Lila är hennes favoritfärg.",
     "exAr": "البنفسجي هو لونها المفضل.",
-    "exEn": "Purple is her favorite color."
+    "exEn": "Purple is her favorite color.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lila.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lila-ex.mp3"
   },
   {
     "sv": "liten",
@@ -213,7 +265,9 @@
     "en": "small / little",
     "ex": "De bor i en liten etta i centrum.",
     "exAr": "هم يسكنون في شقة صغيرة من غرفة واحدة في المركز.",
-    "exEn": "They live in a small studio downtown."
+    "exEn": "They live in a small studio downtown.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/liten.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/liten-ex.mp3"
   },
   {
     "sv": "lycklig",
@@ -221,7 +275,9 @@
     "en": "happy / joyful",
     "ex": "De är lyckliga tillsammans i sitt nya hem.",
     "exAr": "هم سعداء معاً في منزلهم الجديد.",
-    "exEn": "They are happy together in their new home."
+    "exEn": "They are happy together in their new home.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lycklig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lycklig-ex.mp3"
   },
   {
     "sv": "låg",
@@ -229,7 +285,9 @@
     "en": "low",
     "ex": "Hyran är låg i det lilla huset.",
     "exAr": "الإيجار منخفض في البيت الصغير.",
-    "exEn": "The rent is low in the small house."
+    "exEn": "The rent is low in the small house.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lag.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/lag-ex.mp3"
   },
   {
     "sv": "mobilfri",
@@ -237,7 +295,9 @@
     "en": "phone-free",
     "ex": "Många elever är nöjda med en mobilfri skoldag.",
     "exAr": "كثير من الطلاب راضون عن يوم دراسي خالٍ من الهواتف.",
-    "exEn": "Many students are happy with a phone-free school day."
+    "exEn": "Many students are happy with a phone-free school day.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mobilfri.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mobilfri-ex.mp3"
   },
   {
     "sv": "mörk",
@@ -245,7 +305,9 @@
     "en": "dark",
     "ex": "På vintern blir det mörkt redan på eftermiddagen.",
     "exAr": "في الشتاء يصبح الجو مظلماً منذ فترة بعد الظهر.",
-    "exEn": "In winter it gets dark already in the afternoon."
+    "exEn": "In winter it gets dark already in the afternoon.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mork.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/mork-ex.mp3"
   },
   {
     "sv": "nervös",
@@ -253,7 +315,9 @@
     "en": "nervous",
     "ex": "Han var nervös före det viktiga testet.",
     "exAr": "كان متوتراً قبل الاختبار المهم.",
-    "exEn": "He was nervous before the important test."
+    "exEn": "He was nervous before the important test.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nervos.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nervos-ex.mp3"
   },
   {
     "sv": "nöjd",
@@ -261,7 +325,9 @@
     "en": "satisfied / pleased",
     "ex": "Läraren är nöjd med elevernas resultat.",
     "exAr": "المعلم راضٍ عن نتائج الطلاب.",
-    "exEn": "The teacher is satisfied with the students' results."
+    "exEn": "The teacher is satisfied with the students' results.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nojd.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/nojd-ex.mp3"
   },
   {
     "sv": "orange",
@@ -269,7 +335,9 @@
     "en": "orange",
     "ex": "Löven på träden blir orange på hösten.",
     "exAr": "أوراق الأشجار تصبح برتقالية في الخريف.",
-    "exEn": "The leaves on the trees turn orange in autumn."
+    "exEn": "The leaves on the trees turn orange in autumn.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/orange.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/orange-ex.mp3"
   },
   {
     "sv": "pigg",
@@ -277,7 +345,9 @@
     "en": "alert / energetic / fresh",
     "ex": "Jag känner mig pigg efter en promenad i skogen.",
     "exAr": "أشعر بالنشاط بعد المشي في الغابة.",
-    "exEn": "I feel energetic after a walk in the forest."
+    "exEn": "I feel energetic after a walk in the forest.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pigg.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/pigg-ex.mp3"
   },
   {
     "sv": "prickig",
@@ -285,7 +355,9 @@
     "en": "polka-dotted / spotted",
     "ex": "Barnet har en prickig mössa.",
     "exAr": "الطفل لديه قبعة منقّطة.",
-    "exEn": "The child has a polka-dotted hat."
+    "exEn": "The child has a polka-dotted hat.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/prickig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/prickig-ex.mp3"
   },
   {
     "sv": "randig",
@@ -293,7 +365,9 @@
     "en": "striped",
     "ex": "Han har en blå och vit randig skjorta.",
     "exAr": "لديه قميص مخطط بالأزرق والأبيض.",
-    "exEn": "He has a blue and white striped shirt."
+    "exEn": "He has a blue and white striped shirt.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/randig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/randig-ex.mp3"
   },
   {
     "sv": "rosa",
@@ -301,7 +375,9 @@
     "en": "pink",
     "ex": "Flickan har en rosa tröja.",
     "exAr": "الفتاة ترتدي كنزة وردية.",
-    "exEn": "The girl wears a pink sweater."
+    "exEn": "The girl wears a pink sweater.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rosa.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rosa-ex.mp3"
   },
   {
     "sv": "rutig",
@@ -309,7 +385,9 @@
     "en": "checkered / plaid",
     "ex": "Hon tycker om sin rutiga halsduk.",
     "exAr": "هي تحب وشاحها ذا المربعات.",
-    "exEn": "She likes her checkered scarf."
+    "exEn": "She likes her checkered scarf.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rutig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rutig-ex.mp3"
   },
   {
     "sv": "röd",
@@ -317,7 +395,9 @@
     "en": "red",
     "ex": "Hon har en röd jacka.",
     "exAr": "لديها جاكيت أحمر.",
-    "exEn": "She has a red jacket."
+    "exEn": "She has a red jacket.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rod.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/rod-ex.mp3"
   },
   {
     "sv": "samma",
@@ -325,7 +405,9 @@
     "en": "same",
     "ex": "Vi går i samma klass på SFI.",
     "exAr": "نحن في نفس الصف في SFI.",
-    "exEn": "We are in the same class at SFI."
+    "exEn": "We are in the same class at SFI.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/samma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/samma-ex.mp3"
   },
   {
     "sv": "sjuk",
@@ -333,7 +415,9 @@
     "en": "sick / ill",
     "ex": "Han stannar hemma idag eftersom han är sjuk.",
     "exAr": "هو يبقى في المنزل اليوم لأنه مريض.",
-    "exEn": "He is staying home today because he is sick."
+    "exEn": "He is staying home today because he is sick.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sjuk.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sjuk-ex.mp3"
   },
   {
     "sv": "små",
@@ -341,7 +425,9 @@
     "en": "small / little (plural)",
     "ex": "De små barnen leker i lekparken.",
     "exAr": "الأطفال الصغار يلعبون في حديقة الألعاب.",
-    "exEn": "The small children play in the playground."
+    "exEn": "The small children play in the playground.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sma.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/sma-ex.mp3"
   },
   {
     "sv": "snygg",
@@ -349,7 +435,9 @@
     "en": "handsome / good-looking / stylish",
     "ex": "Han har en snygg ny kavaj.",
     "exAr": "لديه سترة رسمية جديدة وأنيقة.",
-    "exEn": "He has a stylish new blazer."
+    "exEn": "He has a stylish new blazer.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snygg.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snygg-ex.mp3"
   },
   {
     "sv": "snäll",
@@ -357,7 +445,9 @@
     "en": "kind / nice",
     "ex": "Vår granne är snäll och hjälper oss ofta.",
     "exAr": "جارتنا لطيفة وتساعدنا كثيراً.",
-    "exEn": "Our neighbor is kind and helps us often."
+    "exEn": "Our neighbor is kind and helps us often.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snall.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/snall-ex.mp3"
   },
   {
     "sv": "svart",
@@ -365,7 +455,9 @@
     "en": "black",
     "ex": "Han dricker alltid svart kaffe.",
     "exAr": "هو يشرب دائماً قهوة سوداء.",
-    "exEn": "He always drinks black coffee."
+    "exEn": "He always drinks black coffee.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svart.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svart-ex.mp3"
   },
   {
     "sv": "svår",
@@ -373,7 +465,9 @@
     "en": "difficult / hard",
     "ex": "Provet i historia var ganska svårt.",
     "exAr": "كان امتحان التاريخ صعباً نوعاً ما.",
-    "exEn": "The history test was quite difficult."
+    "exEn": "The history test was quite difficult.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svar.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/svar-ex.mp3"
   },
   {
     "sv": "tråkig",
@@ -381,7 +475,9 @@
     "en": "boring",
     "ex": "Regniga dagar kan kännas lite tråkiga.",
     "exAr": "الأيام الممطرة قد تبدو مملة بعض الشيء.",
-    "exEn": "Rainy days can feel a bit boring."
+    "exEn": "Rainy days can feel a bit boring.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trakig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trakig-ex.mp3"
   },
   {
     "sv": "trött",
@@ -389,7 +485,9 @@
     "en": "tired",
     "ex": "Jag är trött efter en lång dag i skolan.",
     "exAr": "أنا متعب بعد يوم طويل في المدرسة.",
-    "exEn": "I am tired after a long day at school."
+    "exEn": "I am tired after a long day at school.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trott.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/trott-ex.mp3"
   },
   {
     "sv": "tyst",
@@ -397,7 +495,9 @@
     "en": "quiet / silent",
     "ex": "Det är helt tyst i skogen på vintern.",
     "exAr": "الجو هادئ تماماً في الغابة في الشتاء.",
-    "exEn": "It is completely quiet in the forest in winter."
+    "exEn": "It is completely quiet in the forest in winter.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tyst.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/tyst-ex.mp3"
   },
   {
     "sv": "vacker",
@@ -405,7 +505,9 @@
     "en": "beautiful",
     "ex": "De bor i ett vackert hus vid vattnet.",
     "exAr": "هم يسكنون في بيت جميل عند الماء.",
-    "exEn": "They live in a beautiful house by the water."
+    "exEn": "They live in a beautiful house by the water.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vacker.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vacker-ex.mp3"
   },
   {
     "sv": "varm",
@@ -413,7 +515,9 @@
     "en": "warm / hot",
     "ex": "Sommaren i Thailand är mycket varm.",
     "exAr": "الصيف في تايلاند حار جداً.",
-    "exEn": "Summer in Thailand is very hot."
+    "exEn": "Summer in Thailand is very hot.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varm.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/varm-ex.mp3"
   },
   {
     "sv": "viktig",
@@ -421,7 +525,9 @@
     "en": "important",
     "ex": "Det är viktigt att lära sig språket i ett nytt land.",
     "exAr": "من المهم تعلم اللغة في بلد جديد.",
-    "exEn": "It is important to learn the language in a new country."
+    "exEn": "It is important to learn the language in a new country.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/viktig.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/viktig-ex.mp3"
   },
   {
     "sv": "vit",
@@ -429,6 +535,8 @@
     "en": "white",
     "ex": "Snön är vit på vintern.",
     "exAr": "الثلج أبيض في الشتاء.",
-    "exEn": "The snow is white in winter."
+    "exEn": "The snow is white in winter.",
+    "audioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vit.mp3",
+    "exAudioUrl": "https://muhannadahmedalkhedir-spec.github.io/ordkort-dicts/sfi-b/audio/vit-ex.mp3"
   }
 ]
