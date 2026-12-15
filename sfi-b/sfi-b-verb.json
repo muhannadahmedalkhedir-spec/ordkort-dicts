@@ -1,0 +1,1082 @@
+[
+  {
+    "sv": "använder (använda)",
+    "ar": "يستخدم / يستعمل",
+    "en": "uses",
+    "ex": "Eleverna använder inte mobilen i klassrummet.",
+    "exAr": "الطلاب لا يستخدمون الهاتف في الفصل.",
+    "exEn": "The students do not use the phone in the classroom."
+  },
+  {
+    "sv": "arbetar (arbeta)",
+    "ar": "يعمل",
+    "en": "works",
+    "ex": "Hon arbetar på ett sjukhus.",
+    "exAr": "هي تعمل في مستشفى.",
+    "exEn": "She works at a hospital."
+  },
+  {
+    "sv": "badar (bada)",
+    "ar": "يسبح / يستحم",
+    "en": "swims / bathes",
+    "ex": "Barnen älskar att bada i sjön.",
+    "exAr": "الأطفال يحبون السباحة في البحيرة.",
+    "exEn": "The children love to swim in the lake."
+  },
+  {
+    "sv": "behöver (behöva)",
+    "ar": "يحتاج",
+    "en": "needs",
+    "ex": "Jag behöver köpa mjölk och bröd.",
+    "exAr": "أحتاج إلى شراء الحليب والخبز.",
+    "exEn": "I need to buy milk and bread."
+  },
+  {
+    "sv": "berättar (berätta)",
+    "ar": "يحكي / يروي / يخبر",
+    "en": "tells (a story/news)",
+    "ex": "Han berättar om sin resa till Japan.",
+    "exAr": "هو يحكي عن رحلته إلى اليابان.",
+    "exEn": "He tells about his trip to Japan."
+  },
+  {
+    "sv": "beställer (beställa)",
+    "ar": "يطلب (في مطعم أو مقهى)",
+    "en": "orders",
+    "ex": "De beställer kaffe och en kanelbulle på kaféet.",
+    "exAr": "هم يطلبون قهوة ولفافة قرفة في المقهى.",
+    "exEn": "They order coffee and a cinnamon bun at the café."
+  },
+  {
+    "sv": "betalar (betala)",
+    "ar": "يدفع (مالاً)",
+    "en": "pays",
+    "ex": "Han betalar taxiföraren och springer till tåget.",
+    "exAr": "هو يدفع لسائق التاكسي ويركض إلى القطار.",
+    "exEn": "He pays the taxi driver and runs to the train."
+  },
+  {
+    "sv": "bjuder (bjuda)",
+    "ar": "يدعو / يقدّم ضيافة",
+    "en": "invites / treats / offers",
+    "ex": "Hon bjuder sin granne på kaffe och kaka.",
+    "exAr": "هي تدعو جارتها لتناول القهوة والكعك.",
+    "exEn": "She treats her neighbor to coffee and cake."
+  },
+  {
+    "sv": "blir (bli)",
+    "ar": "يصبح / يصير",
+    "en": "becomes / gets",
+    "ex": "Han studerar hårt för att bli sjuksköterska.",
+    "exAr": "هو يدرس بجد ليصبح ممرضاً.",
+    "exEn": "He studies hard to become a nurse."
+  },
+  {
+    "sv": "blundar (blunda)",
+    "ar": "يغمض عينيه",
+    "en": "closes one's eyes",
+    "ex": "Han blundar och vilar en stund.",
+    "exAr": "هو يغمض عينيه ويستريح قليلاً.",
+    "exEn": "He closes his eyes and rests for a while."
+  },
+  {
+    "sv": "blåser (blåsa)",
+    "ar": "ينفخ / تهب (الرياح)",
+    "en": "blows",
+    "ex": "Han blåser in luft i munnen.",
+    "exAr": "هو ينفخ الهواء في الفم.",
+    "exEn": "He blows air into the mouth."
+  },
+  {
+    "sv": "bor (bo)",
+    "ar": "يسكن / يعيش",
+    "en": "lives / resides",
+    "ex": "Jag bor i Sundsvall med min familj.",
+    "exAr": "أسكن في سوندسفال مع عائلتي.",
+    "exEn": "I live in Sundsvall with my family."
+  },
+  {
+    "sv": "brinner (brinna)",
+    "ar": "يحترق / يشتعل",
+    "en": "burns / is on fire",
+    "ex": "En båt brinner och de ringer brandkåren.",
+    "exAr": "قارب يحترق ويتصلون بالإطفاء.",
+    "exEn": "A boat is burning and they call the fire brigade."
+  },
+  {
+    "sv": "brukar (bruka)",
+    "ar": "يعتاد أن",
+    "en": "usually (does)",
+    "ex": "Vi brukar dricka kaffe efter lunchen.",
+    "exAr": "نحن نعتاد شرب القهوة بعد الغداء.",
+    "exEn": "We usually drink coffee after lunch."
+  },
+  {
+    "sv": "byter (byta)",
+    "ar": "يغيّر / يبدّل",
+    "en": "changes / exchanges",
+    "ex": "Träden byter färg på hösten.",
+    "exAr": "الأشجار تغير لونها في الخريف.",
+    "exEn": "The trees change color in autumn."
+  },
+  {
+    "sv": "börjar (börja)",
+    "ar": "يبدأ",
+    "en": "starts / begins",
+    "ex": "Kursen börjar på måndag.",
+    "exAr": "تبدأ الدورة يوم الاثنين.",
+    "exEn": "The course starts on Monday."
+  },
+  {
+    "sv": "delar ut (dela ut)",
+    "ar": "يوزّع",
+    "en": "hands out / distributes",
+    "ex": "Personalen delar ut mat och medicin.",
+    "exAr": "الموظفون يوزعون الطعام والدواء.",
+    "exEn": "The staff hands out food and medicine."
+  },
+  {
+    "sv": "dog (dö)",
+    "ar": "مات (ماضي)",
+    "en": "died",
+    "ex": "Ägaren dog för många år sedan.",
+    "exAr": "توفي المالك منذ سنوات عديدة.",
+    "exEn": "The owner died many years ago."
+  },
+  {
+    "sv": "dricker (dricka)",
+    "ar": "يشرب",
+    "en": "drinks",
+    "ex": "Han dricker kaffe på morgonen.",
+    "exAr": "هو يشرب القهوة في الصباح.",
+    "exEn": "He drinks coffee in the morning."
+  },
+  {
+    "sv": "dör (dö)",
+    "ar": "يموت",
+    "en": "dies",
+    "ex": "Många djur dör när skogen förstörs.",
+    "exAr": "تموت حيوانات كثيرة عندما تُدمَّر الغابة.",
+    "exEn": "Many animals die when the forest is destroyed."
+  },
+  {
+    "sv": "fikar (fika)",
+    "ar": "يستريح مع القهوة والحلوى (فيكا)",
+    "en": "has a coffee break (fika)",
+    "ex": "Vännerna träffas och fikar varje lördag.",
+    "exAr": "يلتقي الأصدقاء ويتناولون القهوة والحلوى كل سبت.",
+    "exEn": "The friends meet and have fika every Saturday."
+  },
+  {
+    "sv": "flyttar (flytta)",
+    "ar": "ينتقل (للسكن)",
+    "en": "moves (house)",
+    "ex": "Nästa månad flyttar vi till en större lägenhet.",
+    "exAr": "الشهر القادم سننتقل إلى شقة أكبر.",
+    "exEn": "Next month we are moving to a larger apartment."
+  },
+  {
+    "sv": "fokuserar (fokusera)",
+    "ar": "يركّز انتباهه",
+    "en": "focuses",
+    "ex": "Hon fokuserar på sina studier.",
+    "exAr": "هي تركز على دراستها.",
+    "exEn": "She focuses on her studies."
+  },
+  {
+    "sv": "fortsätter (fortsätta)",
+    "ar": "يستمر / يواصل",
+    "en": "continues",
+    "ex": "Vi fortsätter att träna varje dag.",
+    "exAr": "نستمر في التدريب كل يوم.",
+    "exEn": "We continue practicing every day."
+  },
+  {
+    "sv": "funderar (fundera)",
+    "ar": "يتأمل / يفكر بعمق",
+    "en": "ponders / thinks about",
+    "ex": "Hon funderar på vilket yrke hon ska välja.",
+    "exAr": "هي تفكر بعمق في المهنة التي ستختارها.",
+    "exEn": "She is pondering which profession to choose."
+  },
+  {
+    "sv": "färgar (färga)",
+    "ar": "يصبغ / يلوّن",
+    "en": "dyes / colors",
+    "ex": "Frisören färgar kundens hår.",
+    "exAr": "مصفف الشعر يصبغ شعر الزبونة.",
+    "exEn": "The hairdresser dyes the customer's hair."
+  },
+  {
+    "sv": "får (få)",
+    "ar": "يحصل على / يُسمح له",
+    "en": "gets / receives / may",
+    "ex": "Han får ett brev från sin familj.",
+    "exAr": "هو يحصل على رسالة من عائلته.",
+    "exEn": "He receives a letter from his family."
+  },
+  {
+    "sv": "följer med (följa med)",
+    "ar": "يرافق / يذهب مع",
+    "en": "comes along / accompanies",
+    "ex": "Min bror följer med mig till läkaren.",
+    "exAr": "أخي يرافقني إلى الطبيب.",
+    "exEn": "My brother accompanies me to the doctor."
+  },
+  {
+    "sv": "förstör (förstöra)",
+    "ar": "يدمّر / يخرّب",
+    "en": "destroys / ruins",
+    "ex": "Nedskräpning förstör naturen.",
+    "exAr": "رمي النفايات يدمّر الطبيعة.",
+    "exEn": "Littering destroys nature."
+  },
+  {
+    "sv": "försöker (försöka)",
+    "ar": "يحاول",
+    "en": "tries",
+    "ex": "Hon försöker förstå alla nya ord.",
+    "exAr": "هي تحاول فهم جميع الكلمات الجديدة.",
+    "exEn": "She tries to understand all the new words."
+  },
+  {
+    "sv": "ger (ge)",
+    "ar": "يعطي",
+    "en": "gives",
+    "ex": "Hon ger en fin present till sin vän.",
+    "exAr": "هي تعطي هدية جميلة لصديقتها.",
+    "exEn": "She gives a nice gift to her friend."
+  },
+  {
+    "sv": "gifter sig (gifta sig)",
+    "ar": "يتزوج",
+    "en": "gets married",
+    "ex": "Min bästa vän gifter sig i Malmö i sommar.",
+    "exAr": "أفضل أصدقائي سيتزوج في مالمو هذا الصيف.",
+    "exEn": "My best friend is getting married in Malmö this summer."
+  },
+  {
+    "sv": "glömmer (glömma)",
+    "ar": "ينسى",
+    "en": "forgets",
+    "ex": "Glöm inte att låsa dörren!",
+    "exAr": "لا تنسَ أن تقفل الباب!",
+    "exEn": "Don't forget to lock the door!"
+  },
+  {
+    "sv": "grillar (grilla)",
+    "ar": "يشوي (الطعام)",
+    "en": "barbecues / grills",
+    "ex": "På sommaren grillar vi korv och grönsaker.",
+    "exAr": "في الصيف نشوي النقانق والخضروات.",
+    "exEn": "In summer we grill sausages and vegetables."
+  },
+  {
+    "sv": "gör (göra)",
+    "ar": "يفعل / يعمل",
+    "en": "does / makes",
+    "ex": "Vad gör du på helgen?",
+    "exAr": "ماذا تفعل في عطلة نهاية الأسبوع؟",
+    "exEn": "What do you do on the weekend?"
+  },
+  {
+    "sv": "hinner (hinna)",
+    "ar": "يلحق / يجد وقتاً كافياً",
+    "en": "makes it in time / catches",
+    "ex": "Han springer för att hinna med tåget.",
+    "exAr": "هو يركض ليلحق بالقطار.",
+    "exEn": "He runs to catch the train."
+  },
+  {
+    "sv": "hittar (hitta)",
+    "ar": "يجد",
+    "en": "finds",
+    "ex": "De hittar en fin lägenhet i annonsen.",
+    "exAr": "يجدون شقة جميلة في الإعلان.",
+    "exEn": "They find a nice apartment in the ad."
+  },
+  {
+    "sv": "hjälper (hjälpa)",
+    "ar": "يساعد",
+    "en": "helps",
+    "ex": "Vi hjälper varandra att lära oss svenska.",
+    "exAr": "نحن نساعد بعضنا البعض لتعلم السويدية.",
+    "exEn": "We help each other learn Swedish."
+  },
+  {
+    "sv": "häller upp (hälla upp)",
+    "ar": "يسكب / يصبّ",
+    "en": "pours",
+    "ex": "Hon häller upp varmt te i två koppar.",
+    "exAr": "هي تصب الشاي الساخن في كوبين.",
+    "exEn": "She pours warm tea into two cups."
+  },
+  {
+    "sv": "hämtar (hämta)",
+    "ar": "يجلب / يصطحب (شخصاً)",
+    "en": "picks up / fetches",
+    "ex": "Pappa hämtar barnen från skolan klockan tre.",
+    "exAr": "الأب يصطحب الأطفال من المدرسة الساعة الثالثة.",
+    "exEn": "Dad picks up the children from school at three."
+  },
+  {
+    "sv": "jobbar (jobba)",
+    "ar": "يعمل / يشتغل",
+    "en": "works",
+    "ex": "Han jobbar extra på kvällar och helger.",
+    "exAr": "هو يعمل عملاً إضافياً في المساء وعطلات نهاية الأسبوع.",
+    "exEn": "He works extra on evenings and weekends."
+  },
+  {
+    "sv": "kastar (kasta)",
+    "ar": "يرمي",
+    "en": "throws",
+    "ex": "Pojkarna kastar papper på varandra.",
+    "exAr": "الأولاد يرمون الورق على بعضهم البعض.",
+    "exEn": "The boys throw paper at each other."
+  },
+  {
+    "sv": "klarar (klara)",
+    "ar": "ينجح / يجتاز / يستطيع",
+    "en": "passes / manages",
+    "ex": "Han klarar testet på första försöket.",
+    "exAr": "هو يجتاز الاختبار من المحاولة الأولى.",
+    "exEn": "He passes the test on the first try."
+  },
+  {
+    "sv": "kliar (klia)",
+    "ar": "يحك / يسبب حكة",
+    "en": "itches",
+    "ex": "Mina ögon kliar på grund av allergi.",
+    "exAr": "عيناي تحكاني بسبب الحساسية.",
+    "exEn": "My eyes itch because of allergies."
+  },
+  {
+    "sv": "klipper (klippa)",
+    "ar": "يقصّ",
+    "en": "cuts (with scissors)",
+    "ex": "Hon klipper kundens hår mycket noggrant.",
+    "exAr": "هي تقص شعر الزبون بعناية فائقة.",
+    "exEn": "She cuts the customer's hair very carefully."
+  },
+  {
+    "sv": "klär på sig (klä på sig)",
+    "ar": "يرتدي ملابسه",
+    "en": "gets dressed",
+    "ex": "Han vaknar tidigt och klär på sig snabbt.",
+    "exAr": "هو يستيقظ مبكراً ويرتدي ملابسه بسرعة.",
+    "exEn": "He wakes up early and gets dressed quickly."
+  },
+  {
+    "sv": "kollar (kolla)",
+    "ar": "يتحقق / ينظر / يراقب",
+    "en": "checks / looks",
+    "ex": "Eleverna kollar ofta på sina mobiler.",
+    "exAr": "الطلاب ينظرون كثيراً إلى هواتفهم.",
+    "exEn": "The students often check their phones."
+  },
+  {
+    "sv": "kommer (komma)",
+    "ar": "يأتي",
+    "en": "comes",
+    "ex": "Min syster kommer på besök imorgon.",
+    "exAr": "أختي ستأتي للزيارة غداً.",
+    "exEn": "My sister is coming to visit tomorrow."
+  },
+  {
+    "sv": "koncentrerar sig (koncentrera sig)",
+    "ar": "يركّز",
+    "en": "concentrates",
+    "ex": "Det är svårt att koncentrera sig när folk skriker.",
+    "exAr": "من الصعب التركيز عندما يصرخ الناس.",
+    "exEn": "It is hard to concentrate when people shout."
+  },
+  {
+    "sv": "känner sig (känna sig)",
+    "ar": "يشعر (بحالة نفسية أو جسدية)",
+    "en": "feels",
+    "ex": "Hon känner sig glad och nöjd idag.",
+    "exAr": "هي تشعر بالسعادة والرضا اليوم.",
+    "exEn": "She feels happy and satisfied today."
+  },
+  {
+    "sv": "känns (kännas)",
+    "ar": "يبدو / يُشعَر به",
+    "en": "feels (like)",
+    "ex": "Det känns bra att kunna prata svenska.",
+    "exAr": "يبدو شعوراً رائعاً أن تستطيع التحدث بالسويدية.",
+    "exEn": "It feels good to be able to speak Swedish."
+  },
+  {
+    "sv": "köper (köpa)",
+    "ar": "يشتري",
+    "en": "buys",
+    "ex": "Vi köper färska grönsaker varje vecka.",
+    "exAr": "نشتري خضروات طازجة كل أسبوع.",
+    "exEn": "We buy fresh vegetables every week."
+  },
+  {
+    "sv": "lagar mat (laga mat)",
+    "ar": "يطبخ الطعام",
+    "en": "cooks food",
+    "ex": "Hon lagar mat åt sin sjuka granne.",
+    "exAr": "هي تطبخ الطعام لجارتها المريضة.",
+    "exEn": "She cooks food for her sick neighbor."
+  },
+  {
+    "sv": "leker (leka)",
+    "ar": "يلعب (للأطفال والحيوانات)",
+    "en": "plays",
+    "ex": "Barnen leker i lekparken efter skolan.",
+    "exAr": "الأطفال يلعبون في حديقة الألعاب بعد المدرسة.",
+    "exEn": "The children play in the playground after school."
+  },
+  {
+    "sv": "ler (le)",
+    "ar": "يبتسم",
+    "en": "smiles",
+    "ex": "Hon ler när hon ser sin gamla vän.",
+    "exAr": "هي تبتسم عندما ترى صديقتها القديمة.",
+    "exEn": "She smiles when she sees her old friend."
+  },
+  {
+    "sv": "letar (leta)",
+    "ar": "يبحث عن",
+    "en": "searches / looks for",
+    "ex": "Han letar efter sina nycklar överallt.",
+    "exAr": "هو يبحث عن مفاتيحه في كل مكان.",
+    "exEn": "He looks for his keys everywhere."
+  },
+  {
+    "sv": "lutar sig (luta sig)",
+    "ar": "يتكئ / يميل",
+    "en": "leans",
+    "ex": "Han lutar sig bakåt i sätet på tåget.",
+    "exAr": "هو يتكئ إلى الخلف في مقعد القطار.",
+    "exEn": "He leans back in the train seat."
+  },
+  {
+    "sv": "lyfter (lyfta)",
+    "ar": "يرفع",
+    "en": "lifts",
+    "ex": "Hon lyfter tunga vikter på gymmet.",
+    "exAr": "هي ترفع أوزاناً ثقيلة في النادي الرياضي.",
+    "exEn": "She lifts heavy weights at the gym."
+  },
+  {
+    "sv": "lägger (lägga)",
+    "ar": "يضع (بشكل أفقي)",
+    "en": "puts / lays",
+    "ex": "Hon lägger boken på bordet.",
+    "exAr": "هي تضع الكتاب على الطاولة.",
+    "exEn": "She puts the book on the table."
+  },
+  {
+    "sv": "lämnar (lämna)",
+    "ar": "يوصل / يترك / يغادر",
+    "en": "drops off / leaves",
+    "ex": "Hon lämnar barnen på förskolan på morgonen.",
+    "exAr": "هي توصل الأطفال إلى الروضة في الصباح.",
+    "exEn": "She drops off the children at preschool in the morning."
+  },
+  {
+    "sv": "lämnar in (lämna in)",
+    "ar": "يسلّم (واجباً أو هاتفاً)",
+    "en": "hands in / submits",
+    "ex": "Eleverna lämnar in sina prov till läraren.",
+    "exAr": "يسلّم الطلاب امتحاناتهم للمعلم.",
+    "exEn": "The students hand in their tests to the teacher."
+  },
+  {
+    "sv": "längtar efter (längta efter)",
+    "ar": "يتوق إلى / يشتاق لـ",
+    "en": "longs for",
+    "ex": "Vi längtar efter sol och värme.",
+    "exAr": "نحن نتوق إلى الشمس والدفء.",
+    "exEn": "We long for sun and warmth."
+  },
+  {
+    "sv": "lär sig (lära sig)",
+    "ar": "يتعلّم",
+    "en": "learns",
+    "ex": "Man lär sig snabbt när man tränar varje dag.",
+    "exAr": "يتعلم المرء بسرعة عندما يتدرب كل يوم.",
+    "exEn": "You learn quickly when you practice every day."
+  },
+  {
+    "sv": "läser (läsa)",
+    "ar": "يقرأ / يدرس",
+    "en": "reads / studies",
+    "ex": "Vi läser och skriver nya meningar.",
+    "exAr": "نحن نقرأ ونكتب جملاً جديدة.",
+    "exEn": "We read and write new sentences."
+  },
+  {
+    "sv": "låser (låsa)",
+    "ar": "يقفل (بالمفتاح)",
+    "en": "locks",
+    "ex": "Frisören låser salongen på kvällen.",
+    "exAr": "مصفف الشعر يقفل الصالون في المساء.",
+    "exEn": "The hairdresser locks the salon in the evening."
+  },
+  {
+    "sv": "meddelar (meddela)",
+    "ar": "يُبلغ / يعلن",
+    "en": "announces / informs",
+    "ex": "Skolan meddelar resultatet på nätet.",
+    "exAr": "تُعلن المدرسة النتيجة عبر الإنترنت.",
+    "exEn": "The school announces the result online."
+  },
+  {
+    "sv": "missar (missa)",
+    "ar": "يفوّت / يغيب عن",
+    "en": "misses",
+    "ex": "Han missar en lektion för att gå till tandläkaren.",
+    "exAr": "هو يفوّت حصة ليذهب إلى طبيب الأسنان.",
+    "exEn": "He misses a lesson to go to the dentist."
+  },
+  {
+    "sv": "märker (märka)",
+    "ar": "يلاحظ / يشعر بـ",
+    "en": "notices",
+    "ex": "Hon märker ingenting när hon pluggar.",
+    "exAr": "هي لا تلاحظ شيئاً عندما تذاكر.",
+    "exEn": "She notices nothing when she studies."
+  },
+  {
+    "sv": "måste (måste)",
+    "ar": "يجب / لا بد",
+    "en": "must / have to",
+    "ex": "Vi måste betala hyran i tid.",
+    "exAr": "يجب علينا دفع الإيجار في الوقت المحدد.",
+    "exEn": "We must pay the rent on time."
+  },
+  {
+    "sv": "nyser (nysa)",
+    "ar": "يعطس",
+    "en": "sneezes",
+    "ex": "Han nyser ofta när blommorna slår ut.",
+    "exAr": "هو يعطس كثيراً عندما تتفتح الأزهار.",
+    "exEn": "He sneezes often when the flowers bloom."
+  },
+  {
+    "sv": "orkar (orka)",
+    "ar": "يملك الطاقة / يطيق",
+    "en": "has the energy / manages",
+    "ex": "Han är så trött att han inte orkar laga mat.",
+    "exAr": "هو متعب جداً لدرجة أنه لا يملك طاقة للطبخ.",
+    "exEn": "He is so tired that he doesn't have the energy to cook."
+  },
+  {
+    "sv": "oroar sig (oroa sig)",
+    "ar": "يقلق",
+    "en": "worries",
+    "ex": "Oroa dig inte, allt kommer att gå bra!",
+    "exAr": "لا تقلق، كل شيء سيسير على ما يرام!",
+    "exEn": "Don't worry, everything will go well!"
+  },
+  {
+    "sv": "plockar (plocka)",
+    "ar": "يقطف / يجمع",
+    "en": "picks / gathers",
+    "ex": "Vi plockar bär i en korg.",
+    "exAr": "نحن نقطف التوت في سلة.",
+    "exEn": "We pick berries into a basket."
+  },
+  {
+    "sv": "pluggar (plugga)",
+    "ar": "يذاكر / يدرس",
+    "en": "studies (informal)",
+    "ex": "Hon pluggar inför provet hela eftermiddagen.",
+    "exAr": "هي تذاكر للامتحان طوال فترة بعد الظهر.",
+    "exEn": "She studies for the test all afternoon."
+  },
+  {
+    "sv": "pratar (prata)",
+    "ar": "يتحدث / يتكلم",
+    "en": "talks / speaks",
+    "ex": "Hon pratar bra svenska med sina vänner.",
+    "exAr": "هي تتحدث السويدية جيداً مع أصدقائها.",
+    "exEn": "She speaks good Swedish with her friends."
+  },
+  {
+    "sv": "promenerar (promenera)",
+    "ar": "يتمشى / يتنزه سيراً",
+    "en": "walks / strolls",
+    "ex": "De promenerar längs sjön varje kväll.",
+    "exAr": "هم يتمشون على طول البحيرة كل مساء.",
+    "exEn": "They walk along the lake every evening."
+  },
+  {
+    "sv": "pustar ut (pusta ut)",
+    "ar": "يتنفس الصعداء / يرتاح بعد تعب",
+    "en": "breathes a sigh of relief",
+    "ex": "När han hann med tåget kunde han pusta ut.",
+    "exAr": "عندما لحق بالقطار استطاع أن يتنفس الصعداء.",
+    "exEn": "When he caught the train he could breathe a sigh of relief."
+  },
+  {
+    "sv": "regnar (regna)",
+    "ar": "تمطر",
+    "en": "rains",
+    "ex": "Idag regnar det så ta med ett paraply.",
+    "exAr": "اليوم تمطر لذا خذ معك مظلة.",
+    "exEn": "Today it is raining so take an umbrella."
+  },
+  {
+    "sv": "reser (resa)",
+    "ar": "يسافر",
+    "en": "travels",
+    "ex": "Hon reser till sitt hemland på semestern.",
+    "exAr": "هي تسافر إلى وطنها في العطلة.",
+    "exEn": "She travels to her homeland during vacation."
+  },
+  {
+    "sv": "reser sig (resa sig)",
+    "ar": "ينهض / يقف",
+    "en": "stands up / gets up",
+    "ex": "Hon reser sig upp och går hem.",
+    "exAr": "هي تنهض وتذهب إلى المنزل.",
+    "exEn": "She stands up and goes home."
+  },
+  {
+    "sv": "ringer (ringa)",
+    "ar": "يتصل هاتفياً",
+    "en": "calls (by phone)",
+    "ex": "Jag ringer dig ikväll.",
+    "exAr": "سأتصل بك هذا المساء.",
+    "exEn": "I will call you tonight."
+  },
+  {
+    "sv": "ringer på (ringa på)",
+    "ar": "يرن الجرس",
+    "en": "rings the doorbell",
+    "ex": "Hon ringer på dörren hos sin vän.",
+    "exAr": "هي ترن جرس الباب عند صديقتها.",
+    "exEn": "She rings the doorbell at her friend's place."
+  },
+  {
+    "sv": "riskerar (riskera)",
+    "ar": "يخاطر بـ",
+    "en": "risks",
+    "ex": "Om man missar för många lektioner riskerar man betyget.",
+    "exAr": "إذا فوّتّ حصصاً كثيرة فإنك تخاطر بدرجتك.",
+    "exEn": "If you miss too many lessons you risk your grade."
+  },
+  {
+    "sv": "ritar (rita)",
+    "ar": "يرسم",
+    "en": "draws",
+    "ex": "Hon ritar en sol och ett grönt träd.",
+    "exAr": "هي ترسم شمساً وشجرة خضراء.",
+    "exEn": "She draws a sun and a green tree."
+  },
+  {
+    "sv": "räddar (rädda)",
+    "ar": "ينقذ",
+    "en": "saves / rescues",
+    "ex": "Forskare försöker rädda vår planet.",
+    "exAr": "العلماء يحاولون إنقاذ كوكبنا.",
+    "exEn": "Scientists try to save our planet."
+  },
+  {
+    "sv": "saknar (sakna)",
+    "ar": "يفتقد / يشتاق لـ",
+    "en": "misses",
+    "ex": "Han saknar sin familj i hemlandet.",
+    "exAr": "هو يشتاق لعائلته في وطنه.",
+    "exEn": "He misses his family in his homeland."
+  },
+  {
+    "sv": "sitter (sitta)",
+    "ar": "يجلس (في وضعية الجلوس)",
+    "en": "sits / is sitting",
+    "ex": "Vi sitter och pratar i två timmar.",
+    "exAr": "نجلس ونتحدث لمدة ساعتين.",
+    "exEn": "We sit and talk for two hours."
+  },
+  {
+    "sv": "sjunger (sjunga)",
+    "ar": "يغني",
+    "en": "sings",
+    "ex": "Barnen sjunger en sång för sina föräldrar.",
+    "exAr": "الأطفال يغنون أغنية لوالديهم.",
+    "exEn": "The children sing a song for their parents."
+  },
+  {
+    "sv": "skiner (skina)",
+    "ar": "تشرق / تلمع",
+    "en": "shines",
+    "ex": "Det är härligt när solen skiner på morgonen.",
+    "exAr": "من الرائع عندما تشرق الشمس في الصباح.",
+    "exEn": "It is lovely when the sun shines in the morning."
+  },
+  {
+    "sv": "skrattar (skratta)",
+    "ar": "يضحك",
+    "en": "laughs",
+    "ex": "De skrattar åt en rolig film.",
+    "exAr": "هم يضحكون على فيلم مضحك.",
+    "exEn": "They laugh at a funny movie."
+  },
+  {
+    "sv": "skriker (skrika)",
+    "ar": "يصرخ",
+    "en": "shouts / screams",
+    "ex": "Barnen leker och skriker högt.",
+    "exAr": "الأطفال يلعبون ويصرخون بصوت عالٍ.",
+    "exEn": "The children play and shout loudly."
+  },
+  {
+    "sv": "skriver (skriva)",
+    "ar": "يكتب",
+    "en": "writes",
+    "ex": "Hon skriver ett svar i sin bok.",
+    "exAr": "هي تكتب إجابة في دفترها.",
+    "exEn": "She writes an answer in her book."
+  },
+  {
+    "sv": "slutar (sluta)",
+    "ar": "ينتهي / يتوقف",
+    "en": "ends / stops / finishes",
+    "ex": "Jag slutar skolan klockan tre.",
+    "exAr": "أنتهي من المدرسة الساعة الثالثة.",
+    "exEn": "I finish school at three o'clock."
+  },
+  {
+    "sv": "släcker (släcka)",
+    "ar": "يُطفئ (النار)",
+    "en": "extinguishes / puts out",
+    "ex": "Brandmännen släcker elden snabbt.",
+    "exAr": "رجال الإطفاء يطفئون النار بسرعة.",
+    "exEn": "The firefighters put out the fire quickly."
+  },
+  {
+    "sv": "släpper ut (släppa ut)",
+    "ar": "يُطلق / ينبعث منه",
+    "en": "emits / releases",
+    "ex": "Bilar och fabriker släpper ut koldioxid.",
+    "exAr": "السيارات والمصانع تطلق ثاني أكسيد الكربون.",
+    "exEn": "Cars and factories emit carbon dioxide."
+  },
+  {
+    "sv": "slår ut (slå ut)",
+    "ar": "تتفتّح (الأزهار)",
+    "en": "blooms / blossoms",
+    "ex": "Blommorna slår ut i april och maj.",
+    "exAr": "تتفتح الأزهار في أبريل ومايو.",
+    "exEn": "The flowers bloom in April and May."
+  },
+  {
+    "sv": "smälter (smälta)",
+    "ar": "يذوب",
+    "en": "melts",
+    "ex": "Snön smälter när våren kommer.",
+    "exAr": "يذوب الثلج عندما يأتي الربيع.",
+    "exEn": "The snow melts when spring arrives."
+  },
+  {
+    "sv": "snöar (snöa)",
+    "ar": "تثلج",
+    "en": "snows",
+    "ex": "Det snöar mycket i januari.",
+    "exAr": "تثلج كثيراً في شهر يناير.",
+    "exEn": "It snows a lot in January."
+  },
+  {
+    "sv": "solar (sola)",
+    "ar": "يتشمّس",
+    "en": "sunbathes",
+    "ex": "Många ligger på stranden och solar i juli.",
+    "exAr": "الكثيرون يستلقون على الشاطئ ويتشمسون في يوليو.",
+    "exEn": "Many lie on the beach and sunbathe in July."
+  },
+  {
+    "sv": "spelar basket (spela basket)",
+    "ar": "يلعب كرة السلة",
+    "en": "plays basketball",
+    "ex": "Eleverna spelar basket på rasten.",
+    "exAr": "الطلاب يلعبون كرة السلة في الاستراحة.",
+    "exEn": "The students play basketball during the break."
+  },
+  {
+    "sv": "spelar fotboll (spela fotboll)",
+    "ar": "يلعب كرة القدم",
+    "en": "plays football / soccer",
+    "ex": "Barnen spelar fotboll på gården.",
+    "exAr": "الأطفال يلعبون كرة القدم في الفناء.",
+    "exEn": "The children play football in the yard."
+  },
+  {
+    "sv": "sprids (spridas)",
+    "ar": "ينتشر",
+    "en": "spreads",
+    "ex": "Information sprids snabbt på nätet.",
+    "exAr": "تنتشر المعلومات بسرعة على الإنترنت.",
+    "exEn": "Information spreads quickly online."
+  },
+  {
+    "sv": "springer (springa)",
+    "ar": "يركض / يجري",
+    "en": "runs",
+    "ex": "Han springer fem kilometer tre gånger i veckan.",
+    "exAr": "هو يركض خمسة كيلومترات ثلاث مرات في الأسبوع.",
+    "exEn": "He runs five kilometers three times a week."
+  },
+  {
+    "sv": "stannar (stanna)",
+    "ar": "يتوقف / يبقى",
+    "en": "stops / stays",
+    "ex": "Bussen stannar vid varje hållplats.",
+    "exAr": "تتوقف الحافلة عند كل موقف.",
+    "exEn": "The bus stops at every stop."
+  },
+  {
+    "sv": "stiger av (stiga av)",
+    "ar": "ينزل (من الحافلة أو القطار)",
+    "en": "gets off / alights",
+    "ex": "Hon stiger av bussen vid skolan.",
+    "exAr": "هي تنزل من الحافلة عند المدرسة.",
+    "exEn": "She gets off the bus at the school."
+  },
+  {
+    "sv": "stiger på (stiga på)",
+    "ar": "يصعد (إلى الحافلة أو القطار)",
+    "en": "gets on / boards",
+    "ex": "Många elever stiger på bussen på morgonen.",
+    "exAr": "يصعد كثير من الطلاب إلى الحافلة في الصباح.",
+    "exEn": "Many students get on the bus in the morning."
+  },
+  {
+    "sv": "studerar (studera)",
+    "ar": "يدرس",
+    "en": "studies",
+    "ex": "Jag studerar på SFI för att lära mig svenska.",
+    "exAr": "أدرس في SFI لأتعلم اللغة السويدية.",
+    "exEn": "I study at SFI to learn Swedish."
+  },
+  {
+    "sv": "städar (städa)",
+    "ar": "ينظّف",
+    "en": "cleans",
+    "ex": "Han städar lägenheten på lördagen.",
+    "exAr": "هو ينظف الشقة يوم السبت.",
+    "exEn": "He cleans the apartment on Saturday."
+  },
+  {
+    "sv": "ställer (ställa)",
+    "ar": "يضع (بشكل عمودي)",
+    "en": "puts / places (upright)",
+    "ex": "Hon ställer skorna i hallen.",
+    "exAr": "هي تضع الأحذية في المدخل.",
+    "exEn": "She puts the shoes in the hallway."
+  },
+  {
+    "sv": "ställer sig (ställa sig)",
+    "ar": "يقف (في مكان)",
+    "en": "stands up / positions oneself",
+    "ex": "Han ställer sig vid busshållplatsen.",
+    "exAr": "هو يقف عند موقف الحافلات.",
+    "exEn": "He stands at the bus stop."
+  },
+  {
+    "sv": "suckar (sucka)",
+    "ar": "يتنهد",
+    "en": "sighs",
+    "ex": "Hon suckar djupt när det är för högt ljud.",
+    "exAr": "هي تتنهد بعمق عندما يكون الصوت مرتفعاً جداً.",
+    "exEn": "She sighs deeply when it is too loud."
+  },
+  {
+    "sv": "svimmar (svimma)",
+    "ar": "يُغمى عليه",
+    "en": "faints",
+    "ex": "En person svimmar plötsligt på gymmet.",
+    "exAr": "شخص يُغمى عليه فجأة في النادي الرياضي.",
+    "exEn": "A person suddenly faints at the gym."
+  },
+  {
+    "sv": "säger (säga)",
+    "ar": "يقول",
+    "en": "says",
+    "ex": "Läraren säger att vi är duktiga.",
+    "exAr": "يقول المعلم إننا مجتهدون.",
+    "exEn": "The teacher says that we are doing well."
+  },
+  {
+    "sv": "säger till (säga till)",
+    "ar": "ينبّه / يخبر (شخصاً ليفعل شيئاً)",
+    "en": "tells / lets someone know",
+    "ex": "Hon säger till barnen att vara lite tystare.",
+    "exAr": "هي تنبّه الأطفال ليكونوا أكثر هدوءاً.",
+    "exEn": "She tells the children to be a bit quieter."
+  },
+  {
+    "sv": "sätter sig (sätta sig)",
+    "ar": "يجلس (يقوم بالجلوس)",
+    "en": "sits down",
+    "ex": "Hon sätter sig på en stol vid fönstret.",
+    "exAr": "هي تجلس على كرسي بجانب النافذة.",
+    "exEn": "She sits down on a chair by the window."
+  },
+  {
+    "sv": "söker (söka)",
+    "ar": "يبحث عن / يتقدّم بطلب",
+    "en": "searches / applies for",
+    "ex": "Hon söker information om utbildningen.",
+    "exAr": "هي تبحث عن معلومات حول التعليم.",
+    "exEn": "She searches for information about the education."
+  },
+  {
+    "sv": "tackar (tacka)",
+    "ar": "يشكر",
+    "en": "thanks",
+    "ex": "Hon tackar busschauffören för hjälpen.",
+    "exAr": "هي تشكر سائق الحافلة على المساعدة.",
+    "exEn": "She thanks the bus driver for the help."
+  },
+  {
+    "sv": "tar med (ta med)",
+    "ar": "يأخذ معه",
+    "en": "brings / takes along",
+    "ex": "Ta med en bok till lektionen.",
+    "exAr": "أحضر معك كتاباً إلى الدرس.",
+    "exEn": "Bring a book to the lesson."
+  },
+  {
+    "sv": "tar över (ta över)",
+    "ar": "يتولى المهمة",
+    "en": "takes over",
+    "ex": "Personalen i ambulansen tar över arbetet.",
+    "exAr": "طاقم سيارة الإسعاف يتولى المهمة.",
+    "exEn": "The ambulance staff takes over the work."
+  },
+  {
+    "sv": "tittar (titta)",
+    "ar": "ينظر / يشاهد",
+    "en": "looks / watches",
+    "ex": "Hon tittar ut genom fönstret.",
+    "exAr": "هي تنظر من خلال النافذة.",
+    "exEn": "She looks out the window."
+  },
+  {
+    "sv": "trivs (trivas)",
+    "ar": "يشعر بالراحة والانسجام",
+    "en": "enjoys living/being somewhere",
+    "ex": "Vi trivs väldigt bra i vår nya lägenhet.",
+    "exAr": "نشعر براحة كبيرة في شقتنا الجديدة.",
+    "exEn": "We feel very comfortable in our new apartment."
+  },
+  {
+    "sv": "tror (tro)",
+    "ar": "يعتقد / يظن",
+    "en": "believes / thinks",
+    "ex": "Jag tror att det blir soligt imorgon.",
+    "exAr": "أعتقد أن الجو سيكون مشمساً غداً.",
+    "exEn": "I think it will be sunny tomorrow."
+  },
+  {
+    "sv": "trycker (trycka)",
+    "ar": "يضغط",
+    "en": "presses / pushes",
+    "ex": "Hon trycker hårt på bröstet trettio gånger.",
+    "exAr": "هي تضغط بقوة على الصدر ثلاثين مرة.",
+    "exEn": "She presses firmly on the chest thirty times."
+  },
+  {
+    "sv": "träffas (träffas)",
+    "ar": "يلتقي / يتقابل",
+    "en": "meet (each other)",
+    "ex": "Ska vi träffas på kaféet klockan tre?",
+    "exAr": "هل نلتقي في المقهى الساعة الثالثة؟",
+    "exEn": "Shall we meet at the café at three o'clock?"
+  },
+  {
+    "sv": "tränar (träna)",
+    "ar": "يتمرّن / يتدرّب",
+    "en": "exercises / practices",
+    "ex": "Vi tränar på gymmet tillsammans.",
+    "exAr": "نحن نتمرن في النادي الرياضي معاً.",
+    "exEn": "We work out at the gym together."
+  },
+  {
+    "sv": "tycker om (tycka om)",
+    "ar": "يحب / يعجبه",
+    "en": "likes",
+    "ex": "Hon tycker om att läsa böcker.",
+    "exAr": "هي تحب قراءة الكتب.",
+    "exEn": "She likes to read books."
+  },
+  {
+    "sv": "tänker (tänka)",
+    "ar": "يفكّر / ينوي",
+    "en": "thinks / intends",
+    "ex": "Jag tänker studera vidare efter SFI.",
+    "exAr": "أنوي مواصلة الدراسة بعد SFI.",
+    "exEn": "I intend to study further after SFI."
+  },
+  {
+    "sv": "vaknar (vakna)",
+    "ar": "يستيقظ",
+    "en": "wakes up",
+    "ex": "Jag vaknar klockan halv sju varje morgon.",
+    "exAr": "أستيقظ الساعة السادسة والنصف كل صباح.",
+    "exEn": "I wake up at half past six every morning."
+  },
+  {
+    "sv": "vill (vilja)",
+    "ar": "يريد",
+    "en": "wants",
+    "ex": "Jag vill lära mig prata svenska flytande.",
+    "exAr": "أريد أن أتعلم التحدث بالسويدية بطلاقة.",
+    "exEn": "I want to learn to speak Swedish fluently."
+  },
+  {
+    "sv": "väljer (välja)",
+    "ar": "يختار",
+    "en": "chooses",
+    "ex": "Vi väljer att bo nära skolan.",
+    "exAr": "نختار أن نسكن بالقرب من المدرسة.",
+    "exEn": "We choose to live close to the school."
+  },
+  {
+    "sv": "älskar (älska)",
+    "ar": "يحبّ (بعاطفة قوية)",
+    "en": "loves",
+    "ex": "Jag älskar min familj över allt annat.",
+    "exAr": "أحب عائلتي فوق كل شيء.",
+    "exEn": "I love my family above all else."
+  },
+  {
+    "sv": "äter (äta)",
+    "ar": "يأكل",
+    "en": "eats",
+    "ex": "Vi äter middag tillsammans klockan sex.",
+    "exAr": "نتناول العشاء معاً الساعة السادسة.",
+    "exEn": "We eat dinner together at six o'clock."
+  },
+  {
+    "sv": "åker (åka)",
+    "ar": "يسافر / يذهب (بواسطة مركبة)",
+    "en": "goes / travels (by vehicle)",
+    "ex": "Jag åker buss till skolan varje dag.",
+    "exAr": "أذهب بالحافلة إلى المدرسة كل يوم.",
+    "exEn": "I take the bus to school every day."
+  },
+  {
+    "sv": "ökar (öka)",
+    "ar": "يزداد / يرتفع",
+    "en": "increases",
+    "ex": "Intresset för miljöfrågor ökar varje år.",
+    "exAr": "الاهتمام بقضايا البيئة يزداد كل عام.",
+    "exEn": "Interest in environmental issues increases every year."
+  },
+  {
+    "sv": "öppnar (öppna)",
+    "ar": "يفتح",
+    "en": "opens",
+    "ex": "Grannen öppnar dörren och säger hej.",
+    "exAr": "الجار يفتح الباب ويقول مرحباً.",
+    "exEn": "The neighbor opens the door and says hello."
+  }
+]
